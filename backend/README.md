@@ -1,11 +1,36 @@
-# Fases 2 y 3 — cobertura y optimización
+# Backend — datos, cobertura, optimización y API HTTP
 
-El backend aún no publica HTTP. Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista alimenta el algoritmo genético y tres métodos de referencia.
+Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista alimenta el algoritmo genético y tres métodos de referencia. FastAPI expone estas operaciones para un cliente local.
 
 ```powershell
 python -m pip install -r backend/requirements-dev.txt
 python -m pytest backend/tests -q --basetemp=backend/.pytest_tmp
+python -m uvicorn backend.api:app --reload --host 127.0.0.1 --port 8000
 ```
+
+La documentación interactiva estará en `http://127.0.0.1:8000/docs`. CORS permite el frontend local en el puerto 5173. La API no usa servicios externos durante la ejecución.
+
+| Método y ruta | Entrada | Salida principal |
+|---|---|---|
+| `GET /health` | Ninguna | Estado del servicio. |
+| `GET /api/v1/datasets` | Ninguna | Manifiesto, procedencia, hashes, tamaño y parámetros del caso precargado. |
+| `POST /api/v1/scenarios/preview` | `ScenarioInput` | Escenario normalizado, trazabilidad y resumen de matriz; no devuelve la matriz completa. |
+| `POST /api/v1/optimize` | `OptimizeRequest` | AG, aleatorio, voraz y exacto cuando hay a lo sumo 100 000 combinaciones. |
+| `POST /api/v1/experiments/four-runs` | `FourRunsRequest` | Las cuatro configuraciones fijas del plan, más referencias; el endpoint calcula pero no archiva corridas finales. |
+
+Ejemplo mínimo de cuerpo para `POST /api/v1/optimize`:
+
+```json
+{
+  "scenario": {"mode": "preloaded", "k": 8, "radius_km": 35.0},
+  "ga": {"population_size": 50, "generations": 100, "mutation_probability": 0.02, "seed": 42},
+  "random_samples": 50
+}
+```
+
+Para `mode: "manual"`, `scenario` debe contener `targets` y `candidate_sites` (cada uno con `id`, `latitude`, `longitude`), además de `k` y `radius_km`. Los campos adicionales de las celdas y candidatas permiten conservar procedencia, pero sus `data_kind` deben ser `manual`. El caso precargado no acepta listas enviadas por el usuario; solo admite cambiar `k` o el radio experimental. Todos los valores erróneos reciben HTTP 422. Un archivo precargado ausente o con hash incoherente devuelve HTTP 503.
+
+Cada respuesta de preview y optimización incluye `scenario_sha256`, que identifica el escenario **normalizado**, y hashes del caso congelado cuando se usa `preloaded`. `fitness` mide celdas históricas distintas cubiertas geométricamente. Las coordenadas de los sitios seleccionados se obtienen de `scenario.candidate_sites` usando `coverage.selected_site_ids`. Los tiempos son mediciones locales de cada ejecución, no parte determinista de la semilla.
 
 Ejemplo de uso desde la raíz del proyecto:
 
@@ -25,7 +50,7 @@ result = evaluate_chromosome(manual, matrix, [1])
 print(result.model_dump())
 ```
 
-`TargetCell.weight` está fijado en **1** durante la versión inicial. `fitness` expresa **celdas distintas**, `radius_km` es un supuesto experimental y `distances_km` contiene distancia geográfica aproximada por haversine. La matriz comprueba IDs, posiciones y radio antes de evaluar para evitar resultados con datos obsoletos. Un cromosoma con longitud incorrecta, valores distintos de 0/1 o cardinalidad diferente de `K` se rechaza; la reparación corresponde a la fase 3.
+`TargetCell.weight` está fijado en **1** durante la versión inicial. `fitness` expresa **celdas distintas**, `radius_km` es un supuesto experimental y `distances_km` contiene distancia geográfica aproximada por haversine. La matriz comprueba IDs, posiciones y radio antes de evaluar para evitar resultados con datos obsoletos. Un cromosoma con longitud incorrecta, valores distintos de 0/1 o cardinalidad diferente de `K` se rechaza; el optimizador aplica la reparación.
 
 ## Optimización y referencias
 

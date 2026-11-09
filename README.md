@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** caso precargado y núcleo de optimización reproducibles; faltan API HTTP, interfaz y cuatro corridas finales. Los valores de demostración descritos abajo no son resultados de esas corridas.
+**Estado:** caso precargado, núcleo de optimización y API HTTP reproducibles; faltan interfaz y cuatro corridas finales archivadas. Los valores de demostración descritos abajo no son resultados de esas corridas.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -24,7 +24,7 @@ Una celda se considera **cubierta geométricamente** si está dentro de un radio
 
 La temperatura, humedad, precipitación y viento son pertinentes para estudiar condiciones favorables a incendios según [SENAMHI](https://idesep.senamhi.gob.pe/portalidesep/idesep_tema_especificos_vigilancia_incendios.jsp), pero **no son inputs necesarios para optimizar la cobertura geométrica**. Se incorporarán solo si se define y valida un modelo diferente; no se asignarán pesos climáticos arbitrarios.
 
-Los dos modos se normalizarán al **mismo contrato interno**: listas `targets` y `candidate_sites`, parámetros `k` y `radius_km`, y un indicador `mode`. El [esquema del caso precargado](data/README.md#estructura-interna-compartida-por-ambos-modos) ya está congelado; la validación y conversión de entradas manuales se implementarán en la fase 2.
+Los dos modos usan el **mismo contrato interno**: listas `targets` y `candidate_sites`, parámetros `k` y `radius_km`, y un indicador `mode`. El [esquema del caso precargado](data/README.md#estructura-interna-compartida-por-ambos-modos) está congelado; el backend ya valida y convierte entradas manuales.
 
 ## 3. Entradas del usuario
 
@@ -125,13 +125,13 @@ data/      copia original, caso procesado, auditoría y manifiestos de procedenc
 docs/      metodología y resultados del informe académico (por crear)
 ```
 
-**Backend:** Python 3.12+, FastAPI, Pydantic, NumPy y pandas; SciPy para un comparador exacto opcional en instancias pequeñas. **Frontend:** React, TypeScript, Vite, Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend solo presenta entradas y resultados. El mapa base de OpenStreetMap requiere red, pero el algoritmo y el caso congelado deben poder ejecutarse localmente sin servicios pagos. Si se necesita una demo totalmente desconectada, se mostrarán puntos y celdas sobre un plano simple sin teselas externas.
+**Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend planificado:** React, TypeScript, Vite, Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend solo presenta entradas y resultados. El mapa base de OpenStreetMap requiere red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. Si se necesita una demo totalmente desconectada, se mostrarán puntos y celdas sobre un plano simple sin teselas externas.
 
 **Contrato API propuesto** (todavía no implementado): `GET /health`, `GET /api/v1/datasets`, `POST /api/v1/scenarios/preview`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluirán unidades, metadatos y estado observado/derivado/experimental de cada capa.
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1 y 2 están completas; el siguiente paso es 3.1.** La [auditoría de datos](data/audit_report.md) y la [documentación del núcleo de cobertura](backend/README.md) registran los resultados y las limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–4 están completas; el siguiente paso es 5.1, frontend y visualización.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -165,13 +165,13 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 
 ### Fase 4 — Backend HTTP
 
-- [ ] **4.1.** Configurar FastAPI, dependencias y ejecución local del backend; publicar `GET /health`.
-- [ ] **4.2.** Publicar el manifiesto del caso precargado con `GET /api/v1/datasets`.
-- [ ] **4.3.** Implementar `POST /api/v1/scenarios/preview` para validar entradas y devolver celdas, candidatas y matriz de cobertura resumida.
-- [ ] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
-- [ ] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
+- [x] **4.1.** Configurar FastAPI, dependencias y ejecución local del backend; publicar `GET /health`.
+- [x] **4.2.** Publicar el manifiesto del caso precargado con `GET /api/v1/datasets`.
+- [x] **4.3.** Implementar `POST /api/v1/scenarios/preview` para validar entradas y devolver celdas, candidatas y matriz de cobertura resumida.
+- [x] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
+- [x] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
 
-**Fase cerrada cuando:** los dos modos pueden consultar el motor por HTTP y las respuestas incluyen unidades, procedencia y parámetros de la ejecución.
+**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. Pasan 31 pruebas en total, incluidas seis de API. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
 
 ### Fase 5 — Frontend y visualización
 
