@@ -129,7 +129,7 @@ docs/      metodología y resultados del informe académico (por crear)
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **La fase 1 está completa; el siguiente paso es 2.1.** Su [informe de auditoría](data/audit_report.md) registra los hallazgos y las limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1 y 2 están completas; el siguiente paso es 3.1.** La [auditoría de datos](data/audit_report.md) y la [documentación del núcleo de cobertura](backend/README.md) registran los resultados y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -143,13 +143,13 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 
 ### Fase 2 — Modelos y función de cobertura
 
-- [ ] **2.1.** Definir modelos Pydantic para celda objetivo, sitio candidato, escenario y configuración del AG, con unidades explícitas.
-- [ ] **2.2.** Validar coordenadas, IDs únicos, conjuntos no vacíos, radio positivo y `1 ≤ K ≤ M`; rechazar entradas incoherentes con mensajes claros.
-- [ ] **2.3.** Calcular distancias y matriz binaria `aᵢⱼ` con una función determinista. Mantener separado el dato observado del radio experimental.
-- [ ] **2.4.** Implementar fitness por **unión de celdas cubiertas**, más porcentaje de cobertura y lista de celdas no cubiertas.
-- [ ] **2.5.** Probar casos pequeños construidos a mano: dos sitios cubriendo la misma celda, ningún sitio cercano, todos los sitios cercanos y cambios de `K`/radio.
+- [x] **2.1.** Definir modelos Pydantic para celda objetivo, sitio candidato, escenario y configuración del AG, con unidades explícitas. Ambos modos producen el mismo modelo `Scenario`.
+- [x] **2.2.** Validar coordenadas, IDs únicos, conjuntos no vacíos, radio positivo y `1 ≤ K ≤ M`; rechazar entradas incoherentes con mensajes claros.
+- [x] **2.3.** Calcular distancias y matriz binaria `aᵢⱼ` con una función determinista. Mantener separado el dato observado del radio experimental y rechazar matrices obsoletas.
+- [x] **2.4.** Implementar fitness por **unión de celdas cubiertas**, más porcentaje de cobertura y lista de celdas no cubiertas.
+- [x] **2.5.** Probar casos pequeños construidos a mano: dos sitios cubriendo la misma celda, ningún sitio cercano, todos los sitios cercanos y cambios de `K`/radio.
 
-**Fase cerrada cuando:** la cobertura nunca cuenta dos veces una celda y los mismos inputs siempre devuelven el mismo fitness.
+**Fase cerrada:** 19 pruebas de `pytest` verifican contrato, entradas inválidas, solapamiento, cambios de escenario y hash del caso precargado. La cobertura nunca cuenta dos veces una celda y los mismos inputs devuelven el mismo fitness. Comando: `python -m pytest backend/tests -q --basetemp=backend/.pytest_tmp`.
 
 ### Fase 3 — Núcleo de optimización y referencias
 
