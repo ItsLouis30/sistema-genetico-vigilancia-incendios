@@ -5,8 +5,8 @@ import json
 import pytest
 from pydantic import ValidationError
 
-from backend.coverage import build_coverage_matrix, evaluate_chromosome, haversine_km
-from backend.domain import GAConfig, Scenario, load_preloaded_scenario, manual_scenario
+from backend.core.coverage import build_coverage_matrix, evaluate_chromosome, haversine_km
+from backend.core.domain import GAConfig, Scenario, load_preloaded_scenario, manual_scenario
 
 
 def scenario(*, targets=None, sites=None, k=1, radius=20.0):

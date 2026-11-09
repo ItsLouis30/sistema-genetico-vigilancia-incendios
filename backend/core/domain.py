@@ -107,7 +107,7 @@ class Scenario(StrictModel):
 
 
 DEFAULT_SCENARIO = (
-    Path(__file__).resolve().parents[1] / "data" / "processed"
+    Path(__file__).resolve().parents[2] / "data" / "processed"
     / "amazonas_2024_cells10km_candidates60_v1" / "scenario.json"
 )
 

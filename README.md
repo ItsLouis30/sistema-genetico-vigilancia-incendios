@@ -116,18 +116,16 @@ frontend/  React + TypeScript + Vite
    └─ comparación y exportación
           │ HTTP/JSON
 backend/   Python + FastAPI + Pydantic
-   ├─ carga, auditoría y derivación de celdas
-   ├─ matriz de distancias y cobertura
-   ├─ AG, reparación y baselines
-   ├─ servicio de cuatro corridas
-   └─ pruebas con pytest
+   ├─ core/   modelos de dominio, cobertura, AG y métodos de referencia
+   ├─ api/    esquemas de entrada/salida, carga de escenarios y rutas FastAPI
+   └─ tests/  pruebas de contrato, cobertura, optimización y API (estructura conservada)
 data/      copia original, caso procesado, auditoría y manifiestos de procedencia
 docs/      metodología y resultados del informe académico (por crear)
 ```
 
 **Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend planificado:** React, TypeScript, Vite, Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend solo presenta entradas y resultados. El mapa base de OpenStreetMap requiere red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. Si se necesita una demo totalmente desconectada, se mostrarán puntos y celdas sobre un plano simple sin teselas externas.
 
-**Contrato API propuesto** (todavía no implementado): `GET /health`, `GET /api/v1/datasets`, `POST /api/v1/scenarios/preview`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluirán unidades, metadatos y estado observado/derivado/experimental de cada capa.
+**Contrato API implementado:** `GET /health`, `GET /api/v1/datasets`, `POST /api/v1/scenarios/preview`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluyen unidad del fitness, metadatos y estado observado/derivado/experimental de cada capa.
 
 ## 9. Plan de construcción
 

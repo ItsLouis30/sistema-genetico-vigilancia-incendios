@@ -2,6 +2,20 @@
 
 Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista alimenta el algoritmo genético y tres métodos de referencia. FastAPI expone estas operaciones para un cliente local.
 
+## Organización del código
+
+| Carpeta o archivo | Responsabilidad |
+|---|---|
+| `core/domain.py` | Modelos Pydantic y carga validada del escenario congelado. |
+| `core/coverage.py` | Distancia haversine, matriz y fitness sin doble conteo. |
+| `core/optimization.py` | AG, operadores, reparación, historial y tres referencias. |
+| `api/schemas.py` | Contratos de solicitudes, respuestas y advertencia de interpretación. |
+| `api/scenarios.py` | Normalización de ambos modos y trazabilidad de manifiestos y hashes. |
+| `api/app.py` y `api/__init__.py` | FastAPI, CORS, cinco rutas y entrada pública `backend.api:app`. |
+| `tests/` | Pruebas de dominio, cobertura, optimización y API; importan directamente desde `core/` y `api/`. |
+
+Las dependencias van de `api/` hacia `core/`; el motor no importa FastAPI. Los tres módulos reexportadores de la raíz se eliminaron: las pruebas y los ejemplos usan directamente `backend.core`. La entrada de Uvicorn sigue siendo `backend.api:app` mediante `api/__init__.py`.
+
 ```powershell
 python -m pip install -r backend/requirements-dev.txt
 python -m pytest backend/tests -q --basetemp=backend/.pytest_tmp
@@ -35,8 +49,8 @@ Cada respuesta de preview y optimización incluye `scenario_sha256`, que identif
 Ejemplo de uso desde la raíz del proyecto:
 
 ```python
-from backend.domain import load_preloaded_scenario, manual_scenario
-from backend.coverage import build_coverage_matrix, evaluate_chromosome
+from backend.core.domain import load_preloaded_scenario, manual_scenario
+from backend.core.coverage import build_coverage_matrix, evaluate_chromosome
 
 preloaded = load_preloaded_scenario()  # verifica SHA-256 del escenario procesado
 manual = manual_scenario(
@@ -55,9 +69,9 @@ print(result.model_dump())
 ## Optimización y referencias
 
 ```python
-from backend.coverage import build_coverage_matrix
-from backend.domain import GAConfig, load_preloaded_scenario
-from backend.optimization import genetic_optimize, greedy_baseline, random_baseline
+from backend.core.coverage import build_coverage_matrix
+from backend.core.domain import GAConfig, load_preloaded_scenario
+from backend.core.optimization import genetic_optimize, greedy_baseline, random_baseline
 
 scenario = load_preloaded_scenario()
 matrix = build_coverage_matrix(scenario)

@@ -4,9 +4,9 @@ import random
 
 import pytest
 
-from backend.coverage import build_coverage_matrix, evaluate_chromosome
-from backend.domain import GAConfig, load_preloaded_scenario, manual_scenario
-from backend.optimization import (
+from backend.core.coverage import build_coverage_matrix, evaluate_chromosome
+from backend.core.domain import GAConfig, load_preloaded_scenario, manual_scenario
+from backend.core.optimization import (
     _next_generation,
     bit_flip_mutation,
     exhaustive_baseline,
