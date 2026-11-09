@@ -1,0 +1,17 @@
+{
+  "scenario_id": "amazonas_minam_2024_cells10km_candidates60_v1",
+  "raw_manifest_sha256": "608ed5ab493960f76b98dfb5a5cb4905b9bbd1bdb0988e4dfc83da8e7ff4087c",
+  "artifacts": [
+    {
+      "name": "audit.json",
+      "bytes": 1825,
+      "sha256": "5c8ee63d2f9e9d89960c34da0c98f71edc7ecef2dc61337b6467e5ba2321e938"
+    },
+    {
+      "name": "scenario.json",
+      "bytes": 56132,
+      "sha256": "bbb5026389c5d0ee5f32f7b550df5a202dc13a236f9851678667a6a1f54f705a"
+    }
+  ],
+  "software": "Python standard library; data/scripts/build_case.py"
+}

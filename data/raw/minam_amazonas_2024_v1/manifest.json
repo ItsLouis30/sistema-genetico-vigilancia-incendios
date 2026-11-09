@@ -1,0 +1,285 @@
+{
+  "snapshot_id": "minam_amazonas_2024_v1",
+  "retrieved_at_utc": "2026-11-09T05:52:00.262888+00:00",
+  "publisher": "Ministerio del Ambiente (MINAM), Perú",
+  "catalog_url": "https://www.datosabiertos.gob.pe/dataset/informaci%C3%B3n-del-registro-hist%C3%B3rico-de-ocurrencias-de-incendios-en-la-cobertura-vegetal",
+  "catalog_license_label": "Open Data Commons Attribution License (según ficha del catálogo; alcance del servicio ArcGIS por confirmar)",
+  "layer_url": "https://geoservidorperu.minam.gob.pe/arcgis/rest/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/0",
+  "query_url": "https://geoservidorperu.minam.gob.pe/arcgis/rest/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/0/query",
+  "where": "NOMBDEP = 'AMAZONAS' AND FEC_EMERGE LIKE '%2024'",
+  "count_request_params": {
+    "where": "NOMBDEP = 'AMAZONAS' AND FEC_EMERGE LIKE '%2024'",
+    "returnCountOnly": "true",
+    "f": "json"
+  },
+  "page_request_base_params": {
+    "where": "NOMBDEP = 'AMAZONAS' AND FEC_EMERGE LIKE '%2024'",
+    "outFields": "*",
+    "returnGeometry": "true",
+    "outSR": "4326",
+    "orderByFields": "OBJECTID ASC",
+    "f": "json"
+  },
+  "page_size": 1000,
+  "reported_count": 559,
+  "downloaded_count": 559,
+  "response_geometry_out_srid": 4326,
+  "layer_extent_spatial_reference": {
+    "wkid": 32718,
+    "latestWkid": 32718
+  },
+  "field_schema": [
+    {
+      "name": "LOCALIDAD",
+      "type": "esriFieldTypeString",
+      "alias": "LOCALIDAD"
+    },
+    {
+      "name": "INCENDIO",
+      "type": "esriFieldTypeString",
+      "alias": "INCENDIO"
+    },
+    {
+      "name": "IMG_",
+      "type": "esriFieldTypeString",
+      "alias": "IMG_"
+    },
+    {
+      "name": "OBSERVACIO",
+      "type": "esriFieldTypeString",
+      "alias": "OBSERVACIO"
+    },
+    {
+      "name": "FEC_EMERGE",
+      "type": "esriFieldTypeString",
+      "alias": "FEC_EMERGE"
+    },
+    {
+      "name": "MES_N",
+      "type": "esriFieldTypeDouble",
+      "alias": "MES_N"
+    },
+    {
+      "name": "MES_T",
+      "type": "esriFieldTypeString",
+      "alias": "MES_T"
+    },
+    {
+      "name": "COD_EMERGE",
+      "type": "esriFieldTypeString",
+      "alias": "COD_EMERGE"
+    },
+    {
+      "name": "DES_EMERGE",
+      "type": "esriFieldTypeString",
+      "alias": "DES_EMERGE"
+    },
+    {
+      "name": "COOR_X",
+      "type": "esriFieldTypeDouble",
+      "alias": "COOR_X"
+    },
+    {
+      "name": "COOR_Y",
+      "type": "esriFieldTypeDouble",
+      "alias": "COOR_Y"
+    },
+    {
+      "name": "FTE_INF",
+      "type": "esriFieldTypeString",
+      "alias": "FTE_INF"
+    },
+    {
+      "name": "AUTOR",
+      "type": "esriFieldTypeString",
+      "alias": "AUTOR"
+    },
+    {
+      "name": "DES_FUENTE",
+      "type": "esriFieldTypeString",
+      "alias": "DES_FUENTE"
+    },
+    {
+      "name": "DES_DANO",
+      "type": "esriFieldTypeString",
+      "alias": "DES_DANO"
+    },
+    {
+      "name": "ACTIVIDAD",
+      "type": "esriFieldTypeString",
+      "alias": "ACTIVIDAD"
+    },
+    {
+      "name": "IDDIST",
+      "type": "esriFieldTypeString",
+      "alias": "IDDIST"
+    },
+    {
+      "name": "IDDPTO",
+      "type": "esriFieldTypeString",
+      "alias": "IDDPTO"
+    },
+    {
+      "name": "IDPROV",
+      "type": "esriFieldTypeString",
+      "alias": "IDPROV"
+    },
+    {
+      "name": "NOMBDIST",
+      "type": "esriFieldTypeString",
+      "alias": "NOMBDIST"
+    },
+    {
+      "name": "NOMBPROV",
+      "type": "esriFieldTypeString",
+      "alias": "NOMBPROV"
+    },
+    {
+      "name": "NOMBDEP",
+      "type": "esriFieldTypeString",
+      "alias": "NOMBDEP"
+    },
+    {
+      "name": "PATH_ROW",
+      "type": "esriFieldTypeString",
+      "alias": "PATH_ROW"
+    },
+    {
+      "name": "FEC_TERMIN",
+      "type": "esriFieldTypeString",
+      "alias": "FEC_TERMIN"
+    },
+    {
+      "name": "FENOMENO",
+      "type": "esriFieldTypeString",
+      "alias": "FENOMENO"
+    },
+    {
+      "name": "CODIGO_UNI",
+      "type": "esriFieldTypeString",
+      "alias": "CODIGO_UNI"
+    },
+    {
+      "name": "aÑO1",
+      "type": "esriFieldTypeString",
+      "alias": "aÑO1"
+    },
+    {
+      "name": "MES1",
+      "type": "esriFieldTypeString",
+      "alias": "MES1"
+    },
+    {
+      "name": "DIA1",
+      "type": "esriFieldTypeString",
+      "alias": "DIA1"
+    },
+    {
+      "name": "ID_RHI",
+      "type": "esriFieldTypeString",
+      "alias": "ID_RHI"
+    },
+    {
+      "name": "Shape",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape"
+    },
+    {
+      "name": "AñO",
+      "type": "esriFieldTypeDouble",
+      "alias": "AñO"
+    },
+    {
+      "name": "DIA",
+      "type": "esriFieldTypeDouble",
+      "alias": "DIA"
+    },
+    {
+      "name": "ECO_LAYER",
+      "type": "esriFieldTypeString",
+      "alias": "ECO_LAYER"
+    },
+    {
+      "name": "degradacio",
+      "type": "esriFieldTypeString",
+      "alias": "degradacio"
+    },
+    {
+      "name": "Nombre_com",
+      "type": "esriFieldTypeString",
+      "alias": "Nombre_com"
+    },
+    {
+      "name": "Estado_CCC",
+      "type": "esriFieldTypeString",
+      "alias": "Estado_CCC"
+    },
+    {
+      "name": "anp_nomb",
+      "type": "esriFieldTypeString",
+      "alias": "anp_nomb"
+    },
+    {
+      "name": "anp_cate",
+      "type": "esriFieldTypeString",
+      "alias": "anp_cate"
+    },
+    {
+      "name": "REGION_NAT",
+      "type": "esriFieldTypeString",
+      "alias": "REGION_NAT"
+    },
+    {
+      "name": "DEFORESTA",
+      "type": "esriFieldTypeString",
+      "alias": "DEFORESTA"
+    },
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeInteger",
+      "alias": "OBJECTID_1"
+    },
+    {
+      "name": "COB_AFECTA",
+      "type": "esriFieldTypeDouble",
+      "alias": "COB_AFECTA"
+    },
+    {
+      "name": "CULTI_AFEC",
+      "type": "esriFieldTypeDouble",
+      "alias": "CULTI_AFEC"
+    },
+    {
+      "name": "ORIGEN",
+      "type": "esriFieldTypeString",
+      "alias": "ORIGEN"
+    }
+  ],
+  "files": [
+    {
+      "name": "layer_metadata.json",
+      "bytes": 23464,
+      "sha256": "fd3ab0838be9ba8da11001e136181a6ee21318ad54d0a9df7a780186cfd82858"
+    },
+    {
+      "name": "count_response.json",
+      "bytes": 13,
+      "sha256": "29b21241b1842e1c29cb5bb5455fdb5d0c17af037cf656bebecb47f266cea9cd"
+    },
+    {
+      "name": "page_0000.json",
+      "bytes": 648681,
+      "sha256": "404c09a862bf2edb3c1b9ba3bb702f95aacd7cdb3e4fef196c4fab1747ff88c7"
+    }
+  ],
+  "notes": [
+    "Los registros históricos no equivalen necesariamente a incendios independientes.",
+    "La capa puede cambiar; esta instantánea se usa sin acceso a red.",
+    "No se infieren unidades de COB_AFECTA ni validez de sus ceros."
+  ]
+}

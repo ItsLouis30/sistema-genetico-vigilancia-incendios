@@ -1,0 +1,72 @@
+{
+  "row_count": 559,
+  "unique_objectid": 559,
+  "duplicate_objectid_count": 0,
+  "unique_exact_coordinate_pairs": 559,
+  "duplicate_exact_coordinate_count": 0,
+  "missing_by_field": {
+    "OBJECTID": 0,
+    "FEC_EMERGE": 0,
+    "NOMBDEP": 0,
+    "NOMBPROV": 0,
+    "NOMBDIST": 0,
+    "COOR_X": 0,
+    "COOR_Y": 0,
+    "COB_AFECTA": 0
+  },
+  "invalid_date_objectids": [],
+  "invalid_coordinate_objectids": [],
+  "geometry_mismatch_over_10m_objectids": [],
+  "date_min": "2024-03-27",
+  "date_max": "2024-11-26",
+  "records_by_month": {
+    "2024-03": 26,
+    "2024-04": 4,
+    "2024-06": 12,
+    "2024-07": 55,
+    "2024-08": 48,
+    "2024-09": 241,
+    "2024-10": 51,
+    "2024-11": 122
+  },
+  "records_by_province": {
+    "BAGUA": 30,
+    "BONGARA": 75,
+    "CHACHAPOYAS": 147,
+    "CONDORCANQUI": 11,
+    "LUYA": 173,
+    "RODRIGUEZ DE MENDOZA": 37,
+    "UTCUBAMBA": 86
+  },
+  "close_pairs": {
+    "same_day_within_1km": 51,
+    "different_day_within_1km": 50,
+    "same_day_within_5km": 439,
+    "different_day_within_5km": 1167
+  },
+  "longitude_range": [
+    -78.67469379,
+    -77.24735384
+  ],
+  "latitude_range": [
+    -6.96128671,
+    -4.60723906
+  ],
+  "cob_afecta": {
+    "numeric_count": 559,
+    "zero_count": 520,
+    "positive_count": 39,
+    "negative_count": 0,
+    "min": 0.0,
+    "max": 9400.0,
+    "unit": "no confirmada; campo excluido del fitness",
+    "zero_meaning": "ambiguo; no se interpreta como ausencia de daño"
+  },
+  "interpretation_limits": [
+    "IDs y coordenadas exactas únicos no demuestran incendios independientes.",
+    "Pares próximos pueden corresponder al mismo episodio; no se colapsan como si fueran duplicados confirmados.",
+    "El filtro por NOMBDEP no verifica límites administrativos con polígonos."
+  ],
+  "derived_target_count": 129,
+  "derived_candidate_count": 60
+}

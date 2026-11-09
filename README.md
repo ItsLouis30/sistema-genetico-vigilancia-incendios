@@ -17,12 +17,14 @@ Una celda se considera **cubierta geométricamente** si está dentro de un radio
 ## 2. Alcance de la primera versión
 
 - **Región:** Amazonas, Perú.
-- **Caso precargado propuesto:** registros históricos georreferenciados de incendios de 2024 obtenidos del [servicio ArcGIS de MINAM](https://geoservidorperu.minam.gob.pe/arcgis/rest/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/0). En una exploración anterior la consulta devolvió **559 filas**, agrupadas experimentalmente en **129 celdas de aproximadamente 10 km**. Esas cifras deberán reproducirse y registrarse en este proyecto al incorporar el archivo; los datos todavía **no están** en esta carpeta.
-- **Caso final inicial para ensayos:** hasta 60 sitios candidatos derivados de las celdas, elegir `K=8`, radio geométrico experimental `r=35 km`. Son parámetros configurables y sujetos a análisis de sensibilidad, no valores oficiales.
+- **Caso precargado v1:** registros históricos georreferenciados de incendios de 2024 obtenidos del [servicio ArcGIS de MINAM](https://geoservidorperu.minam.gob.pe/arcgis/rest/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/0). La [instantánea y auditoría reproducible](data/README.md) contienen **559 filas** agrupadas experimentalmente en **129 celdas de aproximadamente 10 km**.
+- **Caso inicial para ensayos:** 60 sitios candidatos hipotéticos derivados de las celdas, elegir `K=8`, radio geométrico experimental `r=35 km`. Son parámetros configurables y sujetos a análisis de sensibilidad, no valores oficiales.
 - **Dos modos:** precargado (caso MINAM congelado) y manual (el usuario introduce objetivos y sitios candidatos con coordenadas).
 - **Fuera del alcance v1:** predicción de incendios, índice meteorológico de peligro, detección real, instalación de torres, beneficio económico, hectáreas protegidas y decisiones operativas de respuesta.
 
 La temperatura, humedad, precipitación y viento son pertinentes para estudiar condiciones favorables a incendios según [SENAMHI](https://idesep.senamhi.gob.pe/portalidesep/idesep_tema_especificos_vigilancia_incendios.jsp), pero **no son inputs necesarios para optimizar la cobertura geométrica**. Se incorporarán solo si se define y valida un modelo diferente; no se asignarán pesos climáticos arbitrarios.
+
+Los dos modos se normalizarán al **mismo contrato interno**: listas `targets` y `candidate_sites`, parámetros `k` y `radius_km`, y un indicador `mode`. El [esquema del caso precargado](data/README.md#estructura-interna-compartida-por-ambos-modos) ya está congelado; la validación y conversión de entradas manuales se implementarán en la fase 2.
 
 ## 3. Entradas del usuario
 
@@ -88,7 +90,7 @@ Se mantendrán **constantes** datos, celdas, 60 candidatas, `K=8`, radio, fitnes
 | 3 | 50 | 100 | 0,05 | 42 | Explorar efecto de mayor mutación. |
 | 4 | 50 | 300 | 0,02 | 42 | Explorar efecto de más generaciones. |
 
-En cada corrida se guardarán mejor cobertura, curva de convergencia, tiempo y número de evaluaciones. **La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias.** Las cuatro corridas son demostrativas; para comparar estabilidad se repetirán las configuraciones con varias semillas (propuesta: 20) y se informará dispersión. También se analizarán por separado cambios de `r`, `K` y tamaño de celda, sin mezclarlos con la comparación principal.
+En cada corrida se guardarán mejor cobertura, curva de convergencia, tiempo y número de evaluaciones. Se comparará **calidad y costo computacional**: cobertura final, mejor cobertura alcanzada tras un mismo número de evaluaciones y tiempo por evaluación. Poblaciones mayores y más generaciones consumen más evaluaciones; una mejora en la corrida 2 o 4 **no se atribuirá solo al parámetro cambiado**. **La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias.** Las cuatro corridas son demostrativas; para comparar estabilidad se repetirán las configuraciones con varias semillas (propuesta: 20) y se informará dispersión. También se analizarán por separado cambios de `r`, `K` y tamaño de celda, sin mezclarlos con la comparación principal.
 
 ## 7. Datos, procedencia y controles
 
@@ -117,7 +119,7 @@ backend/   Python + FastAPI + Pydantic
    ├─ AG, reparación y baselines
    ├─ servicio de cuatro corridas
    └─ pruebas con pytest
-data/      copia original, caso procesado y manifiesto de procedencia (por crear)
+data/      copia original, caso procesado, auditoría y manifiestos de procedencia
 docs/      metodología y resultados del informe académico (por crear)
 ```
 
@@ -127,15 +129,15 @@ docs/      metodología y resultados del informe académico (por crear)
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. El siguiente paso es **Fase 1.1**; aún no se ha incorporado el archivo MINAM a este proyecto.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **La fase 1 está completa; el siguiente paso es 2.1.** Su [informe de auditoría](data/audit_report.md) registra los hallazgos y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
-- [ ] **1.1.** Crear `data/raw/`, `data/processed/` y un script de descarga con URL y parámetros de consulta reproducibles. Guardar la respuesta original de MINAM sin modificarla.
-- [ ] **1.2.** Registrar fecha de descarga, SHA-256, entidad responsable, cobertura temporal/geográfica, nombres de campos y condiciones de uso en un manifiesto.
-- [ ] **1.3.** Auditar filas, IDs, fechas, coordenadas, nulos, duplicados exactos y proximidad espacial. Explicar los ceros de `COB_AFECTA` antes de cualquier uso; no convertirlos en daño nulo.
-- [ ] **1.4.** Filtrar Amazonas 2024 y generar celdas objetivo con un algoritmo documentado. Reproducir o explicar cualquier diferencia respecto a las cifras exploratorias de 559 filas y 129 celdas.
-- [ ] **1.5.** Generar y congelar el conjunto de candidatas hipotéticas. Guardar versión, regla de generación y orden estable de sitios; separar claramente `raw` de datos derivados.
+- [x] **1.1.** Crear `data/raw/`, `data/processed/` y un script de descarga con URL y parámetros de consulta reproducibles. Guardar la respuesta original de MINAM sin modificarla.
+- [x] **1.2.** Registrar fecha de descarga, SHA-256, entidad responsable, cobertura temporal/geográfica, nombres de campos y condiciones de uso en un manifiesto. La ficha del catálogo indica licencia; su aplicación específica al servicio ArcGIS queda por confirmar.
+- [x] **1.3.** Auditar filas, IDs, fechas, coordenadas, nulos, duplicados exactos y proximidad espacial. Documentar que los ceros de `COB_AFECTA` son ambiguos y excluir el campo del modelo.
+- [x] **1.4.** Filtrar Amazonas 2024 y generar celdas objetivo con un algoritmo documentado. Se reprodujeron las cifras exploratorias: 559 filas y 129 celdas.
+- [x] **1.5.** Generar y congelar el conjunto de 60 candidatas hipotéticas. Guardar versión, regla de generación y orden estable de sitios; separar claramente `raw` de datos derivados.
 
 **Fase cerrada cuando:** otra persona puede ejecutar los scripts y obtener los mismos hash, recuentos y celdas usando el archivo congelado. El sistema puede leer el caso sin conexión.
 
@@ -155,7 +157,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [ ] **3.2.** Implementar búsqueda exhaustiva para instancias pequeñas y comprobar que su fitness no sea menor que el de aleatorio o voraz.
 - [ ] **3.3.** Implementar torneo, cruce de un punto, mutación bit-flip por gen, reparación aleatoria de cardinalidad y elitismo de dos individuos.
 - [ ] **3.4.** Registrar semilla, mejor individuo por generación, evaluaciones y tiempo; conservar una población de tamaño constante y soluciones factibles.
-- [ ] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución.
+- [ ] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución. Inspeccionar frecuencias de selección de sitios tras la reparación para detectar sesgos inesperados.
 
 **Fase cerrada cuando:** el AG termina, devuelve `K` sitios válidos, su historial se reproduce y se compara honestamente con los tres métodos de referencia en un caso pequeño.
 
@@ -183,7 +185,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 
 - [ ] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
 - [ ] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
-- [ ] **6.3.** Comparar cada corrida con aleatorio y voraz; usar exacto solamente donde el tamaño lo permita. No presentar al AG como superior si empata o queda por debajo.
+- [ ] **6.3.** Comparar cada corrida con aleatorio y voraz; usar exacto solamente donde el tamaño lo permita. Evaluar cobertura frente a **número de evaluaciones y tiempo**, además de cobertura final, porque las cuatro configuraciones tienen costos distintos. No presentar al AG como superior si empata o queda por debajo.
 - [ ] **6.4.** Hacer sensibilidad independiente a tamaño de celda, radio y `K`; registrar cómo cambian cobertura e interpretación.
 - [ ] **6.5.** Si se hacen afirmaciones de estabilidad, repetir con varias semillas y presentar distribución, no solo una ejecución.
 
