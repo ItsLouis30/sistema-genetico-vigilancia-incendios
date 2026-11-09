@@ -127,15 +127,76 @@ docs/      metodología y resultados del informe académico (por crear)
 
 ## 9. Plan de construcción
 
-| Fase | Entregable | Comprobación de salida |
-|---|---|---|
-| 1. Datos | Archivo congelado, manifiesto y auditoría | Hash reproducible; filtros y recuentos explicados; ningún original modificado. |
-| 2. Dominio | Modelos de escenario, celda, sitio y matriz de cobertura | Validación de coordenadas, `K`, radio y casos vacíos. |
-| 3. Optimización | AG, reparación, aleatorio, voraz y exacto pequeño | Toda solución respeta `K`; celdas cubiertas no se duplican; exacto ≥ heurísticas en caso pequeño. |
-| 4. API | Endpoints de vista previa, optimización y corridas | Respuestas consistentes y semillas reproducibles. |
-| 5. Frontend | Dos modos, mapa, tablas y gráficos | El usuario distingue datos reales de supuestos; exportación legible. |
-| 6. Experimento | Cuatro corridas y sensibilidad | Dataset fijo, parámetros trazables, comparación honesta con baselines. |
-| 7. Informe | Secciones académicas 1–10 | Referencias verificadas y conclusiones acordes al fitness. |
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. El siguiente paso es **Fase 1.1**; aún no se ha incorporado el archivo MINAM a este proyecto.
+
+### Fase 1 — Datos y caso precargado
+
+- [ ] **1.1.** Crear `data/raw/`, `data/processed/` y un script de descarga con URL y parámetros de consulta reproducibles. Guardar la respuesta original de MINAM sin modificarla.
+- [ ] **1.2.** Registrar fecha de descarga, SHA-256, entidad responsable, cobertura temporal/geográfica, nombres de campos y condiciones de uso en un manifiesto.
+- [ ] **1.3.** Auditar filas, IDs, fechas, coordenadas, nulos, duplicados exactos y proximidad espacial. Explicar los ceros de `COB_AFECTA` antes de cualquier uso; no convertirlos en daño nulo.
+- [ ] **1.4.** Filtrar Amazonas 2024 y generar celdas objetivo con un algoritmo documentado. Reproducir o explicar cualquier diferencia respecto a las cifras exploratorias de 559 filas y 129 celdas.
+- [ ] **1.5.** Generar y congelar el conjunto de candidatas hipotéticas. Guardar versión, regla de generación y orden estable de sitios; separar claramente `raw` de datos derivados.
+
+**Fase cerrada cuando:** otra persona puede ejecutar los scripts y obtener los mismos hash, recuentos y celdas usando el archivo congelado. El sistema puede leer el caso sin conexión.
+
+### Fase 2 — Modelos y función de cobertura
+
+- [ ] **2.1.** Definir modelos Pydantic para celda objetivo, sitio candidato, escenario y configuración del AG, con unidades explícitas.
+- [ ] **2.2.** Validar coordenadas, IDs únicos, conjuntos no vacíos, radio positivo y `1 ≤ K ≤ M`; rechazar entradas incoherentes con mensajes claros.
+- [ ] **2.3.** Calcular distancias y matriz binaria `aᵢⱼ` con una función determinista. Mantener separado el dato observado del radio experimental.
+- [ ] **2.4.** Implementar fitness por **unión de celdas cubiertas**, más porcentaje de cobertura y lista de celdas no cubiertas.
+- [ ] **2.5.** Probar casos pequeños construidos a mano: dos sitios cubriendo la misma celda, ningún sitio cercano, todos los sitios cercanos y cambios de `K`/radio.
+
+**Fase cerrada cuando:** la cobertura nunca cuenta dos veces una celda y los mismos inputs siempre devuelven el mismo fitness.
+
+### Fase 3 — Núcleo de optimización y referencias
+
+- [ ] **3.1.** Implementar generación aleatoria de cromosomas con exactamente `K` unos y la heurística voraz de **ganancia marginal**.
+- [ ] **3.2.** Implementar búsqueda exhaustiva para instancias pequeñas y comprobar que su fitness no sea menor que el de aleatorio o voraz.
+- [ ] **3.3.** Implementar torneo, cruce de un punto, mutación bit-flip por gen, reparación aleatoria de cardinalidad y elitismo de dos individuos.
+- [ ] **3.4.** Registrar semilla, mejor individuo por generación, evaluaciones y tiempo; conservar una población de tamaño constante y soluciones factibles.
+- [ ] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución.
+
+**Fase cerrada cuando:** el AG termina, devuelve `K` sitios válidos, su historial se reproduce y se compara honestamente con los tres métodos de referencia en un caso pequeño.
+
+### Fase 4 — Backend HTTP
+
+- [ ] **4.1.** Configurar FastAPI, dependencias y ejecución local del backend; publicar `GET /health`.
+- [ ] **4.2.** Publicar el manifiesto del caso precargado con `GET /api/v1/datasets`.
+- [ ] **4.3.** Implementar `POST /api/v1/scenarios/preview` para validar entradas y devolver celdas, candidatas y matriz de cobertura resumida.
+- [ ] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
+- [ ] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
+
+**Fase cerrada cuando:** los dos modos pueden consultar el motor por HTTP y las respuestas incluyen unidades, procedencia y parámetros de la ejecución.
+
+### Fase 5 — Frontend y visualización
+
+- [ ] **5.1.** Configurar React, TypeScript y Vite; conectar el cliente al backend local.
+- [ ] **5.2.** Construir modo precargado y modo manual para agregar/importar objetivos y candidatas; validar antes de ejecutar.
+- [ ] **5.3.** Mostrar mapa de datos observados, celdas derivadas, sitios hipotéticos y radios experimentales con leyenda explícita.
+- [ ] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
+- [ ] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
+
+**Fase cerrada cuando:** un usuario puede crear o cargar un escenario, ejecutar el AG, entender las salidas y repetirlo con la semilla guardada.
+
+### Fase 6 — Experimentos del curso
+
+- [ ] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
+- [ ] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
+- [ ] **6.3.** Comparar cada corrida con aleatorio y voraz; usar exacto solamente donde el tamaño lo permita. No presentar al AG como superior si empata o queda por debajo.
+- [ ] **6.4.** Hacer sensibilidad independiente a tamaño de celda, radio y `K`; registrar cómo cambian cobertura e interpretación.
+- [ ] **6.5.** Si se hacen afirmaciones de estabilidad, repetir con varias semillas y presentar distribución, no solo una ejecución.
+
+**Fase cerrada cuando:** tablas y gráficos se regeneran desde scripts y archivos de configuración versionados.
+
+### Fase 7 — Informe y revisión final
+
+- [ ] **7.1.** Redactar las secciones 1–6 del trabajo con problema, variables, cromosoma, fitness, operadores y población inicial.
+- [ ] **7.2.** Documentar la implementación Python, los datos, los dos modos de entrada y las cuatro corridas.
+- [ ] **7.3.** Redactar conclusiones proporcionales al resultado medido y referencias verificables; separar evidencia de supuestos.
+- [ ] **7.4.** Ejecutar la aplicación desde instrucciones limpias, revisar enlaces, reproducir el caso precargado y preparar la demostración.
+
+**Fase cerrada cuando:** el informe cubre las diez secciones del curso, la demo funciona y ninguna salida confunde cobertura geométrica con vigilancia efectiva.
 
 ## 10. Estructura del trabajo académico
 
