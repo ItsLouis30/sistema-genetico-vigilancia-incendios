@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** planificación. Las carpetas `backend/` y `frontend/` ya existen, pero aún no contienen una aplicación funcional. Los valores de demostración descritos abajo son una especificación experimental, no resultados de las cuatro corridas finales.
+**Estado:** caso precargado y núcleo de optimización reproducibles; faltan API HTTP, interfaz y cuatro corridas finales. Los valores de demostración descritos abajo no son resultados de esas corridas.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -76,6 +76,8 @@ Para calcular el fitness directamente, `yᵢ = min(1, Σⱼ aᵢⱼ xⱼ)`. La d
 | Reparación | Restaurar exactamente `K` activos eligiendo qué bits añadir o quitar con el generador aleatorio de la corrida. Así no se introduce una decisión voraz oculta; se comprueba factibilidad después de reparar. |
 | Elitismo | Conservar los 2 mejores cromosomas sin cruzarlos, mutarlos ni repararlos de nuevo. |
 | Parada | Número máximo de generaciones y registro opcional de estancamiento. |
+
+La reparación es necesaria por la restricción de cardinalidad, pero puede revertir genes aportados por el cruzamiento o la mutación. Elegir uniformemente entre los bits elegibles evita favorecer un índice por construcción; **no demuestra que el proceso genético completo esté libre de sesgos**. Las pruebas actuales inspeccionan frecuencias de adición y eliminación en casos simétricos y preservación de élites. Un estudio posterior podría comparar diversidad de población y cuántos genes modificados por los operadores sobreviven a la reparación.
 
 En una prueba preliminar con **16 candidatas y `K=4`**, la búsqueda exhaustiva y la heurística voraz cubrieron **99 de 129 celdas**, mientras que la mejor de 50 selecciones aleatorias cubrió 94. **No son resultados del AG final**. En ese caso pequeño, el AG solo podrá igualar el óptimo exacto; se reportará honestamente si no mejora al método voraz. Para un escenario de 60 candidatas y 8 selecciones existen `C(60,8)=2 558 620 845` combinaciones, de modo que la enumeración exhaustiva deja de ser una referencia práctica para todas las corridas.
 
@@ -153,13 +155,13 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 
 ### Fase 3 — Núcleo de optimización y referencias
 
-- [ ] **3.1.** Implementar generación aleatoria de cromosomas con exactamente `K` unos y la heurística voraz de **ganancia marginal**.
-- [ ] **3.2.** Implementar búsqueda exhaustiva para instancias pequeñas y comprobar que su fitness no sea menor que el de aleatorio o voraz.
-- [ ] **3.3.** Implementar torneo, cruce de un punto, mutación bit-flip por gen, reparación aleatoria de cardinalidad y elitismo de dos individuos.
-- [ ] **3.4.** Registrar semilla, mejor individuo por generación, evaluaciones y tiempo; conservar una población de tamaño constante y soluciones factibles.
-- [ ] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución. Inspeccionar frecuencias de selección de sitios tras la reparación para detectar sesgos inesperados.
+- [x] **3.1.** Implementar generación aleatoria de cromosomas con exactamente `K` unos y la heurística voraz de **ganancia marginal**.
+- [x] **3.2.** Implementar búsqueda exhaustiva para instancias pequeñas y comprobar que su fitness no sea menor que el de aleatorio o voraz.
+- [x] **3.3.** Implementar torneo, cruce de un punto, mutación bit-flip por gen, reparación aleatoria de cardinalidad y elitismo de dos individuos.
+- [x] **3.4.** Registrar semilla, mejor individuo por generación, evaluaciones y tiempo; conservar una población de tamaño constante y soluciones factibles.
+- [x] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución. Inspeccionar frecuencias de selección de sitios tras la reparación para detectar sesgos inesperados.
 
-**Fase cerrada cuando:** el AG termina, devuelve `K` sitios válidos, su historial se reproduce y se compara honestamente con los tres métodos de referencia en un caso pequeño.
+**Fase cerrada:** 25 pruebas de `pytest` (fases 2 y 3) pasan. En un caso manual pequeño el AG devuelve `K` sitios válidos, su historial se reproduce y se contrasta con aleatorio, voraz y óptimo exhaustivo. El caso precargado pasa una prueba corta de factibilidad, sin ejecutar aún las cuatro corridas finales. Detalles y ejemplo: [backend/README.md](backend/README.md). `evaluations` mide soluciones completas para AG, aleatorio y exacto; en voraz mide ganancias marginales, por lo que esa cifra no es directamente equivalente entre métodos.
 
 ### Fase 4 — Backend HTTP
 
@@ -178,6 +180,8 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [ ] **5.3.** Mostrar mapa de datos observados, celdas derivadas, sitios hipotéticos y radios experimentales con leyenda explícita.
 - [ ] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
 - [ ] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
+
+**Ampliación didáctica opcional:** permitir selección por ruleta en el panel avanzado una vez que el flujo principal funcione. Si se añade, sus probabilidades deben usar fitness no negativo y tratar explícitamente el caso en que todos los individuos tengan fitness cero (selección uniforme). El valor predeterminado seguirá siendo torneo; las cuatro corridas principales mantendrán torneo fijo. Una comparación torneo/ruleta requerirá un experimento separado con varias semillas.
 
 **Fase cerrada cuando:** un usuario puede crear o cargar un escenario, ejecutar el AG, entender las salidas y repetirlo con la semilla guardada.
 

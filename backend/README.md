@@ -1,6 +1,6 @@
-# Fase 2 — contrato y cobertura geométrica
+# Fases 2 y 3 — cobertura y optimización
 
-El backend aún no publica HTTP ni ejecuta un algoritmo genético. Esta fase proporciona el **mismo modelo `Scenario`** para un caso precargado y uno manual, y evalúa un cromosoma binario factible sobre una matriz de cobertura determinista.
+El backend aún no publica HTTP. Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista alimenta el algoritmo genético y tres métodos de referencia.
 
 ```powershell
 python -m pip install -r backend/requirements-dev.txt
@@ -26,3 +26,25 @@ print(result.model_dump())
 ```
 
 `TargetCell.weight` está fijado en **1** durante la versión inicial. `fitness` expresa **celdas distintas**, `radius_km` es un supuesto experimental y `distances_km` contiene distancia geográfica aproximada por haversine. La matriz comprueba IDs, posiciones y radio antes de evaluar para evitar resultados con datos obsoletos. Un cromosoma con longitud incorrecta, valores distintos de 0/1 o cardinalidad diferente de `K` se rechaza; la reparación corresponde a la fase 3.
+
+## Optimización y referencias
+
+```python
+from backend.coverage import build_coverage_matrix
+from backend.domain import GAConfig, load_preloaded_scenario
+from backend.optimization import genetic_optimize, greedy_baseline, random_baseline
+
+scenario = load_preloaded_scenario()
+matrix = build_coverage_matrix(scenario)
+config = GAConfig(population_size=50, generations=100, seed=42)
+ag = genetic_optimize(scenario, matrix, config)
+random_reference = random_baseline(scenario, matrix, samples=50, seed=42)
+greedy_reference = greedy_baseline(scenario, matrix)
+print(ag.coverage.fitness, ag.coverage.coverage_percentage, ag.evaluations)
+```
+
+`exhaustive_baseline` enumera el óptimo únicamente si `C(M,K) <= max_combinations` (100 000 por defecto); rechaza el escenario completo de 60 candidatas y `K=8`. La referencia voraz elige la mayor **ganancia marginal** en cada paso y desempata por orden de sitio. La aleatoria devuelve la mejor de `samples` selecciones factibles; el AG puede empatar o quedar por debajo de ellas.
+
+`OptimizationResult` incluye cromosoma, cobertura, semilla, configuración, evaluaciones, segundos y, para el AG, historial desde la generación 0. `GenerationRecord.best_fitness` es el mejor valor acumulado y `mean_fitness` es la media de la población de esa generación. El tiempo depende del equipo y no será idéntico entre repeticiones. En AG, aleatorio y exacto, cada evaluación corresponde a una solución completa; en voraz se cuenta cada **ganancia marginal** examinada, una unidad de trabajo distinta que no debe compararse como si fuera una evaluación completa.
+
+La población inicial es aleatoria y factible. Torneo de tamaño 3, cruce de un punto, mutación bit-flip y reparación aleatoria conservan exactamente `K` activos. Dos élites se copian intactas a la generación siguiente. La reparación puede deshacer cambios del cruce o la mutación. Muestrea uniformemente entre posiciones activas o inactivas elegibles; las pruebas de frecuencias sobre casos simétricos detectan una preferencia grosera por índice, pero no demuestran ausencia de sesgo en todas las distribuciones producidas por el AG. Las **cuatro corridas finales** pertenecen a la fase experimental posterior. La selección por ruleta se considera una ampliación didáctica opcional, todavía no implementada.
