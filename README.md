@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** caso precargado, núcleo, API y frontend implementados; las [cuatro corridas académicas definitivas](docs/experimentos_finales/v1/informe.md) están archivadas y reproducidas. El estudio de tamaño de celda y la redacción final del informe del curso siguen pendientes.
+**Estado:** sistema y experimentos listos para evaluación comparativa: caso precargado, núcleo, API, frontend, [cuatro corridas académicas](docs/experimentos_finales/v1/informe.md) y [sensibilidad independiente del tamaño de celda](docs/analisis_experimental/cell_size_v1/README.md) reproducidos. La redacción del informe final del curso se deja pendiente por decisión del equipo.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -92,7 +92,7 @@ Se mantuvieron **constantes** datos, celdas, 60 candidatas, `K=8`, radio **20 km
 | 3 | 50 | 100 | 0,05 | 42 | Explorar efecto de mayor mutación. |
 | 4 | 50 | 300 | 0,02 | 42 | Explorar efecto de más generaciones. |
 
-Cada corrida conserva cobertura, sitios, cromosoma, curvas, primera evaluación, tiempo y evaluaciones totales en el [archivo final v1](docs/experimentos_finales/v1/informe.md). Se compararon calidad y costo computacional, y se ejecutaron **20 semillas adicionales por configuración** en un análisis separado. Poblaciones mayores y más generaciones consumen más evaluaciones; una mejora observada con una semilla no se atribuye automáticamente al parámetro cambiado. La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias. Los cambios de radio y `K` se estudiaron aparte; el tamaño de celda queda pendiente.
+Cada corrida conserva cobertura, sitios, cromosoma, curvas, primera evaluación, tiempo y evaluaciones totales en el [archivo final v1](docs/experimentos_finales/v1/informe.md). Se compararon calidad y costo computacional, y se ejecutaron **20 semillas adicionales por configuración** en un análisis separado. Poblaciones mayores y más generaciones consumen más evaluaciones; una mejora observada con una semilla no se atribuye automáticamente al parámetro cambiado. La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias. Los cambios de radio, `K` y tamaño de celda se estudiaron por separado.
 
 ## 7. Datos, procedencia y controles
 
@@ -121,7 +121,7 @@ backend/   Python + FastAPI + Pydantic
    ├─ visualization/  diagrama NetworkX para casos pequeños
    └─ tests/  pruebas de contrato, cobertura, optimización y API (estructura conservada)
 data/      copia original, caso procesado, auditoría y manifiestos de procedencia
-docs/      metodología del grafo; informe académico y resultados finales pendientes
+docs/      metodología del grafo, experimentos versionados y guía de demostración; informe final del curso pendiente
 ```
 
 **Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend implementado:** React, TypeScript, Vite, Tailwind CSS, React-Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend presenta entradas y resultados. Las teselas estándar de OpenStreetMap requieren red y muestran atribución; el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. [Instrucciones del frontend](frontend/README.md) y [decisiones visuales](design/DESIGN.md).
@@ -132,7 +132,7 @@ docs/      metodología del grafo; informe académico y resultados finales pendi
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–5 y las cuatro corridas de la fase 6 están completas; continúa la fase 7 y queda la sensibilidad del tamaño de celda.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran resultados y limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–6 y la preparación técnica de la demostración están completas; queda la redacción del informe final (fase 7).** La [guía de demostración](docs/guia_demostracion.md), la [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran el uso y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -195,19 +195,19 @@ La interfaz también incluye grafo bipartito, historial local y pantalla de cuat
 - [x] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
 - [x] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
 - [x] **6.3.** Comparar cada corrida con aleatorio y voraz; certificar el óptimo con MILP en un análisis separado. Evaluar cobertura frente a **número de evaluaciones y tiempo**, además de cobertura final. No presentar al AG como superior si empata o queda por debajo.
-- [ ] **6.4.** Sensibilidad de radio y `K` completada; falta el estudio independiente del **tamaño de celda**, que generaría otra versión de celdas y candidatas.
+- [x] **6.4.** Sensibilidad de radio y `K`, y [estudio independiente del tamaño de celda](docs/analisis_experimental/cell_size_v1/README.md) con cinco escenarios derivados nuevos y datos originales intactos.
 - [x] **6.5.** Ejecutar 20 semillas adicionales por configuración y presentar distribución, separada de las cuatro corridas principales; evitar afirmaciones estadísticas no probadas.
 
-**Las cuatro corridas y sus tablas y gráficos están cerrados y son reproducibles.** La casilla 6.4 mantiene visible el estudio de tamaño de celda pendiente; no altera el archivo académico v1.
+**Fase 6 cerrada:** las cuatro corridas y sus tablas y gráficos son reproducibles. El estudio de tamaño de celda es independiente y no altera el archivo académico v1.
 
 ### Fase 7 — Informe y revisión final
 
 - [ ] **7.1.** Redactar las secciones 1–6 del trabajo con problema, variables, cromosoma, fitness, operadores y población inicial.
 - [ ] **7.2.** Documentar la implementación Python, los datos, los dos modos de entrada y las cuatro corridas.
 - [ ] **7.3.** Redactar conclusiones proporcionales al resultado medido y referencias verificables; separar evidencia de supuestos.
-- [ ] **7.4.** Ejecutar la aplicación desde instrucciones limpias, revisar enlaces, reproducir el caso precargado y preparar la demostración.
+- [x] **7.4.** Comprobar instalación bloqueada con pnpm, compilar, probar API y navegador, verificar enlaces locales y preparar la [demostración](docs/guia_demostracion.md). La revisión bibliográfica externa corresponde al informe final.
 
-**Fase cerrada cuando:** el informe cubre las diez secciones del curso, la demo funciona y ninguna salida confunde cobertura geométrica con vigilancia efectiva.
+**Fase 7 pendiente a petición del equipo:** falta redactar el informe final con las diez secciones del curso. El sistema y la demo funcionan, y las salidas distinguen cobertura geométrica de vigilancia efectiva.
 
 ## 10. Estructura del trabajo académico
 
@@ -220,4 +220,4 @@ El informe seguirá: **1)** introducción, definición, objetivos e importancia;
 - [CENEPRED — escenario de riesgo ante incendios forestales 2025–2027](https://www.gob.pe/institucion/cenepred/campa%C3%B1as/75059-escenario-de-riesgo-ante-incendios-forestales-plan-multisectorial-2025-2027).
 - [SENAMHI — vigilancia de condiciones favorables a incendios](https://idesep.senamhi.gob.pe/portalidesep/idesep_tema_especificos_vigilancia_incendios.jsp).
 - [Sakellariou, Sfoungaris y Christopoulou (2022) — optimización y visibilidad de torres](https://doi.org/10.1007/s13753-022-00433-2).
-- [Nemhauser, Wolsey y Fisher (1978) — aproximación voraz de funciones submodulares](https://www.cs.cmu.edu/~aarti/Class/10704_Fall16/submod-max.pdf).
+- [Nemhauser, Wolsey y Fisher (1978) — aproximación voraz de funciones submodulares](https://www.cs.cmu.edu/~aarti/Class/10704_Spring15/submod-max.pdf).

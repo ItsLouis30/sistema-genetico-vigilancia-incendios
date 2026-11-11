@@ -1,0 +1,2233 @@
+{
+  "schema_version": "1.0.0",
+  "scenario_id": "amazonas_2024_cells12p5km_candidates60_sensitivity_v1",
+  "mode": "preloaded",
+  "region": "Amazonas, Perú",
+  "targets": [
+    {
+      "id": "T001",
+      "latitude": -6.01156558,
+      "longitude": -78.59119081,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -697,
+        -54
+      ],
+      "source_objectids": [
+        44467,
+        48020
+      ]
+    },
+    {
+      "id": "T002",
+      "latitude": -5.88057991,
+      "longitude": -78.61905976,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -697,
+        -53
+      ],
+      "source_objectids": [
+        44506,
+        44518,
+        44545,
+        44552,
+        48048,
+        48059,
+        48068
+      ]
+    },
+    {
+      "id": "T003",
+      "latitude": -5.81169611,
+      "longitude": -78.64065932,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -697,
+        -52
+      ],
+      "source_objectids": [
+        37210,
+        44560,
+        44561,
+        44565,
+        44572,
+        44589,
+        47178,
+        48073
+      ]
+    },
+    {
+      "id": "T004",
+      "latitude": -6.07611536,
+      "longitude": -78.48603276,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -55
+      ],
+      "source_objectids": [
+        44445,
+        47137,
+        47984,
+        47988
+      ]
+    },
+    {
+      "id": "T005",
+      "latitude": -6.03442469,
+      "longitude": -78.53806086,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -54
+      ],
+      "source_objectids": [
+        37206,
+        37382,
+        39132,
+        44461,
+        44471,
+        47992,
+        48005,
+        48007
+      ]
+    },
+    {
+      "id": "T006",
+      "latitude": -5.85640639,
+      "longitude": -78.53195038,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -53
+      ],
+      "source_objectids": [
+        44546,
+        44547,
+        44548,
+        44550,
+        48054,
+        48067
+      ]
+    },
+    {
+      "id": "T007",
+      "latitude": -5.79695227,
+      "longitude": -78.51949341,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -52
+      ],
+      "source_objectids": [
+        44556,
+        44558,
+        44563,
+        44612,
+        48072,
+        48093
+      ]
+    },
+    {
+      "id": "T008",
+      "latitude": -5.66474517,
+      "longitude": -78.49700339,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -51
+      ],
+      "source_objectids": [
+        44616,
+        44624,
+        44625,
+        44628,
+        48096
+      ]
+    },
+    {
+      "id": "T009",
+      "latitude": -5.56237058,
+      "longitude": -78.50922228,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -50
+      ],
+      "source_objectids": [
+        40749,
+        44633,
+        44643,
+        44647,
+        44652,
+        48111,
+        48115,
+        48122
+      ]
+    },
+    {
+      "id": "T010",
+      "latitude": -5.4724181,
+      "longitude": -78.50127238,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -696,
+        -49
+      ],
+      "source_objectids": [
+        44660,
+        44661,
+        44664,
+        44665,
+        44670,
+        44671,
+        44692,
+        48129,
+        48130
+      ]
+    },
+    {
+      "id": "T011",
+      "latitude": -6.03518625,
+      "longitude": -78.40262426,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -54
+      ],
+      "source_objectids": [
+        39135,
+        39138,
+        47994
+      ]
+    },
+    {
+      "id": "T012",
+      "latitude": -5.85739024,
+      "longitude": -78.4103008,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -53
+      ],
+      "source_objectids": [
+        44538,
+        44542,
+        44543,
+        48064
+      ]
+    },
+    {
+      "id": "T013",
+      "latitude": -5.80903156,
+      "longitude": -78.41445613,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -52
+      ],
+      "source_objectids": [
+        44553,
+        44554,
+        44568,
+        44609,
+        47172
+      ]
+    },
+    {
+      "id": "T014",
+      "latitude": -5.67612217,
+      "longitude": -78.44476398,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -51
+      ],
+      "source_objectids": [
+        37213,
+        40848,
+        44614,
+        47215
+      ]
+    },
+    {
+      "id": "T015",
+      "latitude": -5.55460887,
+      "longitude": -78.44715921,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -50
+      ],
+      "source_objectids": [
+        40748,
+        44655,
+        44657,
+        48110,
+        48114
+      ]
+    },
+    {
+      "id": "T016",
+      "latitude": -5.48972886,
+      "longitude": -78.42853474,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -695,
+        -49
+      ],
+      "source_objectids": [
+        44658,
+        44666,
+        48128
+      ]
+    },
+    {
+      "id": "T017",
+      "latitude": -6.36504624,
+      "longitude": -78.26452855,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -57
+      ],
+      "source_objectids": [
+        37085
+      ]
+    },
+    {
+      "id": "T018",
+      "latitude": -6.24915206,
+      "longitude": -78.31415411,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -56
+      ],
+      "source_objectids": [
+        37100,
+        37104,
+        37105,
+        44344,
+        47090,
+        47935
+      ]
+    },
+    {
+      "id": "T019",
+      "latitude": -6.13226443,
+      "longitude": -78.28959646,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -55
+      ],
+      "source_objectids": [
+        44392,
+        44398
+      ]
+    },
+    {
+      "id": "T020",
+      "latitude": -6.04685531,
+      "longitude": -78.30288584,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -54
+      ],
+      "source_objectids": [
+        37381,
+        37397,
+        44454,
+        47997
+      ]
+    },
+    {
+      "id": "T021",
+      "latitude": -5.85519762,
+      "longitude": -78.26890539,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -53
+      ],
+      "source_objectids": [
+        48063
+      ]
+    },
+    {
+      "id": "T022",
+      "latitude": -5.80204344,
+      "longitude": -78.29550214,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -694,
+        -52
+      ],
+      "source_objectids": [
+        44559,
+        44564,
+        44567,
+        44577,
+        44582,
+        44597
+      ]
+    },
+    {
+      "id": "T023",
+      "latitude": -6.34129166,
+      "longitude": -78.18401344,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -693,
+        -57
+      ],
+      "source_objectids": [
+        37089,
+        37090,
+        37093,
+        37098,
+        44275,
+        44307,
+        44318,
+        47897,
+        47898,
+        47909
+      ]
+    },
+    {
+      "id": "T024",
+      "latitude": -6.26362652,
+      "longitude": -78.18786085,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -693,
+        -56
+      ],
+      "source_objectids": [
+        37103,
+        44329,
+        47062,
+        47063,
+        47064,
+        47065,
+        47066,
+        47067,
+        47923
+      ]
+    },
+    {
+      "id": "T025",
+      "latitude": -6.10504009,
+      "longitude": -78.18905469,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -693,
+        -55
+      ],
+      "source_objectids": [
+        44404,
+        44405,
+        44414,
+        44421,
+        44426,
+        44433,
+        44440,
+        47962,
+        47975
+      ]
+    },
+    {
+      "id": "T026",
+      "latitude": -6.00115051,
+      "longitude": -78.19145719,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -693,
+        -54
+      ],
+      "source_objectids": [
+        44482,
+        44483,
+        44488,
+        44495,
+        44502,
+        44503,
+        47991,
+        48003
+      ]
+    },
+    {
+      "id": "T027",
+      "latitude": -5.89459288,
+      "longitude": -78.20338252,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -693,
+        -53
+      ],
+      "source_objectids": [
+        44509,
+        44522,
+        44532,
+        44544,
+        44549,
+        48035,
+        48036,
+        48047,
+        48051,
+        48057,
+        48058,
+        48060
+      ]
+    },
+    {
+      "id": "T028",
+      "latitude": -6.65313682,
+      "longitude": -78.02455725,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -60
+      ],
+      "source_objectids": [
+        44110
+      ]
+    },
+    {
+      "id": "T029",
+      "latitude": -6.54436746,
+      "longitude": -78.06293162,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -59
+      ],
+      "source_objectids": [
+        44140,
+        44176,
+        46962,
+        46967,
+        47857,
+        47862,
+        47864,
+        47866
+      ]
+    },
+    {
+      "id": "T030",
+      "latitude": -6.43391134,
+      "longitude": -78.04792119,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -58
+      ],
+      "source_objectids": [
+        44233,
+        44249,
+        44264,
+        44267,
+        47878
+      ]
+    },
+    {
+      "id": "T031",
+      "latitude": -6.36692347,
+      "longitude": -78.03237106,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -57
+      ],
+      "source_objectids": [
+        44270,
+        44272,
+        44298,
+        44316
+      ]
+    },
+    {
+      "id": "T032",
+      "latitude": -6.25161962,
+      "longitude": -78.06959759,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -56
+      ],
+      "source_objectids": [
+        44338,
+        44340,
+        44349
+      ]
+    },
+    {
+      "id": "T033",
+      "latitude": -6.15441751,
+      "longitude": -78.05981447,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -55
+      ],
+      "source_objectids": [
+        44373,
+        44381,
+        47951,
+        47956,
+        47958
+      ]
+    },
+    {
+      "id": "T034",
+      "latitude": -6.01888564,
+      "longitude": -78.09224737,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -54
+      ],
+      "source_objectids": [
+        37109,
+        44463,
+        44485,
+        44504,
+        48002
+      ]
+    },
+    {
+      "id": "T035",
+      "latitude": -5.92226775,
+      "longitude": -78.08180112,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -53
+      ],
+      "source_objectids": [
+        37121,
+        37122,
+        39146,
+        39147,
+        39148,
+        39149,
+        39150,
+        44510,
+        44513,
+        44524,
+        44533,
+        47165,
+        48033,
+        48039,
+        48043,
+        48044,
+        48046
+      ]
+    },
+    {
+      "id": "T036",
+      "latitude": -5.59183309,
+      "longitude": -78.03724318,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -50
+      ],
+      "source_objectids": [
+        44636
+      ]
+    },
+    {
+      "id": "T037",
+      "latitude": -4.90257771,
+      "longitude": -78.06872642,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -44
+      ],
+      "source_objectids": [
+        44763,
+        44764
+      ]
+    },
+    {
+      "id": "T038",
+      "latitude": -4.77423761,
+      "longitude": -78.03350506,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -43
+      ],
+      "source_objectids": [
+        44767
+      ]
+    },
+    {
+      "id": "T039",
+      "latitude": -4.70510776,
+      "longitude": -78.05885798,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -692,
+        -42
+      ],
+      "source_objectids": [
+        40879
+      ]
+    },
+    {
+      "id": "T040",
+      "latitude": -6.91199856,
+      "longitude": -77.93059868,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -62
+      ],
+      "source_objectids": [
+        43844,
+        43878,
+        47774
+      ]
+    },
+    {
+      "id": "T041",
+      "latitude": -6.83709731,
+      "longitude": -77.93660034,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -61
+      ],
+      "source_objectids": [
+        43931,
+        43940,
+        47787,
+        47788
+      ]
+    },
+    {
+      "id": "T042",
+      "latitude": -6.65356351,
+      "longitude": -77.94808636,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -60
+      ],
+      "source_objectids": [
+        44116,
+        44118,
+        46914,
+        47837,
+        47839
+      ]
+    },
+    {
+      "id": "T043",
+      "latitude": -6.57031153,
+      "longitude": -77.96425108,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -59
+      ],
+      "source_objectids": [
+        40650,
+        40652,
+        40653,
+        44122,
+        44155,
+        44172,
+        46921,
+        46968,
+        46974,
+        46975,
+        47849,
+        47850,
+        47851,
+        47858,
+        47861,
+        47863
+      ]
+    },
+    {
+      "id": "T044",
+      "latitude": -6.47535158,
+      "longitude": -77.9520808,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -58
+      ],
+      "source_objectids": [
+        39040,
+        40672,
+        40674,
+        44228,
+        47867,
+        47869,
+        47876,
+        47877,
+        47881
+      ]
+    },
+    {
+      "id": "T045",
+      "latitude": -6.34846516,
+      "longitude": -77.96645148,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -57
+      ],
+      "source_objectids": [
+        37377,
+        39076,
+        39081,
+        39084,
+        39087,
+        40684,
+        40686,
+        40687,
+        40688,
+        40689,
+        40691,
+        40693,
+        44277,
+        44284,
+        44317,
+        44321,
+        44325
+      ]
+    },
+    {
+      "id": "T046",
+      "latitude": -6.21331304,
+      "longitude": -77.96234073,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -56
+      ],
+      "source_objectids": [
+        39091,
+        39093,
+        39094,
+        44331,
+        44343,
+        44354,
+        44363,
+        44369,
+        44370,
+        44372,
+        47925
+      ]
+    },
+    {
+      "id": "T047",
+      "latitude": -6.1226571,
+      "longitude": -77.96030608,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -55
+      ],
+      "source_objectids": [
+        39110,
+        40708,
+        40711,
+        44378,
+        44399,
+        44411,
+        44437,
+        44450,
+        47954,
+        47960,
+        47970,
+        47976
+      ]
+    },
+    {
+      "id": "T048",
+      "latitude": -5.99945364,
+      "longitude": -77.97372517,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -54
+      ],
+      "source_objectids": [
+        37115,
+        37116,
+        37117,
+        37118,
+        37119,
+        39131,
+        39141,
+        39142,
+        39144,
+        39145,
+        44453,
+        44458,
+        44460,
+        44465,
+        44474,
+        44477,
+        47999,
+        48004,
+        48009,
+        48010,
+        48011,
+        48012,
+        48014,
+        48017,
+        48018,
+        48021,
+        48022,
+        48023,
+        48024,
+        48025,
+        48026,
+        48028,
+        48031
+      ]
+    },
+    {
+      "id": "T049",
+      "latitude": -5.91184934,
+      "longitude": -77.96869133,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -53
+      ],
+      "source_objectids": [
+        37120,
+        39153,
+        39154,
+        39155,
+        44507,
+        44517,
+        44521
+      ]
+    },
+    {
+      "id": "T050",
+      "latitude": -5.7751056,
+      "longitude": -77.9408527,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -52
+      ],
+      "source_objectids": [
+        44569,
+        44570,
+        44578,
+        44580,
+        48088,
+        48090,
+        48091
+      ]
+    },
+    {
+      "id": "T051",
+      "latitude": -5.61819355,
+      "longitude": -77.96732328,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -51
+      ],
+      "source_objectids": [
+        47222
+      ]
+    },
+    {
+      "id": "T052",
+      "latitude": -4.76941781,
+      "longitude": -77.99148429,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -691,
+        -43
+      ],
+      "source_objectids": [
+        44766,
+        44768,
+        44769
+      ]
+    },
+    {
+      "id": "T053",
+      "latitude": -6.92883394,
+      "longitude": -77.86072081,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -62
+      ],
+      "source_objectids": [
+        43838,
+        43859,
+        43862,
+        47767,
+        47769,
+        47775
+      ]
+    },
+    {
+      "id": "T054",
+      "latitude": -6.80624262,
+      "longitude": -77.86459837,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -61
+      ],
+      "source_objectids": [
+        43923,
+        44026
+      ]
+    },
+    {
+      "id": "T055",
+      "latitude": -6.65795234,
+      "longitude": -77.82641789,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -60
+      ],
+      "source_objectids": [
+        44088,
+        44098,
+        44100,
+        44120,
+        46908,
+        47841
+      ]
+    },
+    {
+      "id": "T056",
+      "latitude": -6.5665832,
+      "longitude": -77.83247482,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -59
+      ],
+      "source_objectids": [
+        39009,
+        39010,
+        40936,
+        44138,
+        44141,
+        44143,
+        44157,
+        44184,
+        46966
+      ]
+    },
+    {
+      "id": "T057",
+      "latitude": -6.46306554,
+      "longitude": -77.85560219,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -58
+      ],
+      "source_objectids": [
+        39065,
+        40868,
+        47007,
+        47868,
+        47871,
+        47880,
+        47885,
+        47891
+      ]
+    },
+    {
+      "id": "T058",
+      "latitude": -6.35127663,
+      "longitude": -77.86355534,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -57
+      ],
+      "source_objectids": [
+        37378,
+        37379,
+        37396,
+        39079,
+        40676,
+        40677,
+        40679,
+        40683,
+        40690,
+        40692,
+        40694,
+        40695,
+        44296,
+        44299,
+        44322,
+        44323,
+        44324,
+        47022,
+        47901
+      ]
+    },
+    {
+      "id": "T059",
+      "latitude": -6.22766466,
+      "longitude": -77.87370667,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -56
+      ],
+      "source_objectids": [
+        37108,
+        37383,
+        37430,
+        37431,
+        37432,
+        39090,
+        40698,
+        40700,
+        40703,
+        40705,
+        44352,
+        44358,
+        44366,
+        47931,
+        47932,
+        47944
+      ]
+    },
+    {
+      "id": "T060",
+      "latitude": -6.11438514,
+      "longitude": -77.8446031,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -55
+      ],
+      "source_objectids": [
+        37157,
+        37162,
+        39100,
+        39102,
+        40706,
+        40710,
+        40825,
+        44401,
+        44406,
+        44409,
+        44418,
+        44423,
+        44425,
+        44438,
+        44443,
+        44447,
+        47122
+      ]
+    },
+    {
+      "id": "T061",
+      "latitude": -6.03064793,
+      "longitude": -77.84539601,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -54
+      ],
+      "source_objectids": [
+        37113,
+        37114,
+        44452,
+        44468,
+        44472,
+        44473,
+        44497,
+        47993,
+        47995
+      ]
+    },
+    {
+      "id": "T062",
+      "latitude": -5.91116779,
+      "longitude": -77.81600575,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -53
+      ],
+      "source_objectids": [
+        39151,
+        39152,
+        44514,
+        44520,
+        44529
+      ]
+    },
+    {
+      "id": "T063",
+      "latitude": -5.7686828,
+      "longitude": -77.85893388,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -52
+      ],
+      "source_objectids": [
+        40724,
+        40726,
+        40728,
+        44593,
+        47177,
+        47182
+      ]
+    },
+    {
+      "id": "T064",
+      "latitude": -4.74191071,
+      "longitude": -77.83345016,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -690,
+        -43
+      ],
+      "source_objectids": [
+        44770,
+        44771
+      ]
+    },
+    {
+      "id": "T065",
+      "latitude": -6.94138295,
+      "longitude": -77.76198943,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -62
+      ],
+      "source_objectids": [
+        43816,
+        43832,
+        43851
+      ]
+    },
+    {
+      "id": "T066",
+      "latitude": -6.82970618,
+      "longitude": -77.77811569,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -61
+      ],
+      "source_objectids": [
+        43924,
+        43953
+      ]
+    },
+    {
+      "id": "T067",
+      "latitude": -6.65330989,
+      "longitude": -77.74927273,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -60
+      ],
+      "source_objectids": [
+        44096,
+        44115
+      ]
+    },
+    {
+      "id": "T068",
+      "latitude": -6.55696583,
+      "longitude": -77.75994433,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -59
+      ],
+      "source_objectids": [
+        39006,
+        39007,
+        39008,
+        39016,
+        39019,
+        39021,
+        39022,
+        39027,
+        44171,
+        44180,
+        47853,
+        47854,
+        47855,
+        47859
+      ]
+    },
+    {
+      "id": "T069",
+      "latitude": -6.50449183,
+      "longitude": -77.77529733,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -58
+      ],
+      "source_objectids": [
+        39033,
+        47873
+      ]
+    },
+    {
+      "id": "T070",
+      "latitude": -6.30968403,
+      "longitude": -77.74010546,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -57
+      ],
+      "source_objectids": [
+        37380,
+        44791,
+        44792,
+        44793,
+        47039,
+        47051,
+        47916
+      ]
+    },
+    {
+      "id": "T071",
+      "latitude": -6.23258027,
+      "longitude": -77.76635166,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -56
+      ],
+      "source_objectids": [
+        39092,
+        40701,
+        40702,
+        40704,
+        44330,
+        44334,
+        44335,
+        47071,
+        47930,
+        47933,
+        47942
+      ]
+    },
+    {
+      "id": "T072",
+      "latitude": -6.10241444,
+      "longitude": -77.75306771,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -55
+      ],
+      "source_objectids": [
+        37205,
+        44379,
+        44424,
+        44432,
+        44435,
+        44442,
+        44790
+      ]
+    },
+    {
+      "id": "T073",
+      "latitude": -6.02366054,
+      "longitude": -77.75042619,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -54
+      ],
+      "source_objectids": [
+        37110,
+        44476,
+        44481
+      ]
+    },
+    {
+      "id": "T074",
+      "latitude": -5.88859265,
+      "longitude": -77.7618739,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -53
+      ],
+      "source_objectids": [
+        44511,
+        44530,
+        44541
+      ]
+    },
+    {
+      "id": "T075",
+      "latitude": -4.60897745,
+      "longitude": -77.72603126,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -689,
+        -42
+      ],
+      "source_objectids": [
+        44774,
+        44776
+      ]
+    },
+    {
+      "id": "T076",
+      "latitude": -6.51580981,
+      "longitude": -77.59261154,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -59
+      ],
+      "source_objectids": [
+        46978
+      ]
+    },
+    {
+      "id": "T077",
+      "latitude": -6.47657578,
+      "longitude": -77.63727535,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -58
+      ],
+      "source_objectids": [
+        40669,
+        40670,
+        46988,
+        46996
+      ]
+    },
+    {
+      "id": "T078",
+      "latitude": -6.31449422,
+      "longitude": -77.6459515,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -57
+      ],
+      "source_objectids": [
+        44328,
+        47037,
+        47040,
+        47044,
+        47047,
+        47048
+      ]
+    },
+    {
+      "id": "T079",
+      "latitude": -6.24281724,
+      "longitude": -77.64808784,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -56
+      ],
+      "source_objectids": [
+        44333,
+        47080
+      ]
+    },
+    {
+      "id": "T080",
+      "latitude": -6.11516965,
+      "longitude": -77.61927833,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -55
+      ],
+      "source_objectids": [
+        39103,
+        39104,
+        39108,
+        39109,
+        39127,
+        44391,
+        44403,
+        44408,
+        44416,
+        44434,
+        44439,
+        44449
+      ]
+    },
+    {
+      "id": "T081",
+      "latitude": -6.0241215,
+      "longitude": -77.64087792,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -688,
+        -54
+      ],
+      "source_objectids": [
+        37111,
+        37112,
+        39137
+      ]
+    },
+    {
+      "id": "T082",
+      "latitude": -6.57749846,
+      "longitude": -77.51895325,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -687,
+        -59
+      ],
+      "source_objectids": [
+        40646,
+        40657,
+        40659,
+        40859,
+        46918,
+        46928
+      ]
+    },
+    {
+      "id": "T083",
+      "latitude": -6.4661325,
+      "longitude": -77.5026522,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -687,
+        -58
+      ],
+      "source_objectids": [
+        44215,
+        44218,
+        46998
+      ]
+    },
+    {
+      "id": "T084",
+      "latitude": -6.34326245,
+      "longitude": -77.52334252,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -687,
+        -57
+      ],
+      "source_objectids": [
+        47020,
+        47056
+      ]
+    },
+    {
+      "id": "T085",
+      "latitude": -6.27163432,
+      "longitude": -77.47071669,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -687,
+        -56
+      ],
+      "source_objectids": [
+        47061
+      ]
+    },
+    {
+      "id": "T086",
+      "latitude": -6.1122777,
+      "longitude": -77.52524998,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -687,
+        -55
+      ],
+      "source_objectids": [
+        39111,
+        39115,
+        39121,
+        39122,
+        39126,
+        44375,
+        44396,
+        44402
+      ]
+    },
+    {
+      "id": "T087",
+      "latitude": -6.6374822,
+      "longitude": -77.44969108,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -686,
+        -60
+      ],
+      "source_objectids": [
+        40639
+      ]
+    },
+    {
+      "id": "T088",
+      "latitude": -6.52098624,
+      "longitude": -77.38762773,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -686,
+        -59
+      ],
+      "source_objectids": [
+        46977
+      ]
+    },
+    {
+      "id": "T089",
+      "latitude": -6.46212314,
+      "longitude": -77.39919195,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -686,
+        -58
+      ],
+      "source_objectids": [
+        44192,
+        44196,
+        44234,
+        44242,
+        44246,
+        44262,
+        44801,
+        46982,
+        46989,
+        47018
+      ]
+    },
+    {
+      "id": "T090",
+      "latitude": -6.21175404,
+      "longitude": -77.2478666,
+      "weight": 1,
+      "data_kind": "derived_from_observed_records",
+      "grid_index": [
+        -685,
+        -56
+      ],
+      "source_objectids": [
+        47073,
+        47083
+      ]
+    }
+  ],
+  "candidate_sites": [
+    {
+      "id": "S001",
+      "latitude": -5.81169611,
+      "longitude": -78.64065932,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T003",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S002",
+      "latitude": -4.60897745,
+      "longitude": -77.72603126,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T075",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S003",
+      "latitude": -6.6374822,
+      "longitude": -77.44969108,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T087",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S004",
+      "latitude": -5.91116779,
+      "longitude": -77.81600575,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T062",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S005",
+      "latitude": -6.36504624,
+      "longitude": -78.26452855,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T017",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S006",
+      "latitude": -6.91199856,
+      "longitude": -77.93059868,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T040",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S007",
+      "latitude": -6.21175404,
+      "longitude": -77.2478666,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T090",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S008",
+      "latitude": -4.90257771,
+      "longitude": -78.06872642,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T037",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S009",
+      "latitude": -6.46306554,
+      "longitude": -77.85560219,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T057",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S010",
+      "latitude": -5.59183309,
+      "longitude": -78.03724318,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T036",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S011",
+      "latitude": -5.48972886,
+      "longitude": -78.42853474,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T016",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S012",
+      "latitude": -6.00115051,
+      "longitude": -78.19145719,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T026",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S013",
+      "latitude": -6.34326245,
+      "longitude": -77.52334252,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T084",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S014",
+      "latitude": -6.07611536,
+      "longitude": -78.48603276,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T004",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S015",
+      "latitude": -6.21331304,
+      "longitude": -77.96234073,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T046",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S016",
+      "latitude": -6.65313682,
+      "longitude": -78.02455725,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T028",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S017",
+      "latitude": -6.11516965,
+      "longitude": -77.61927833,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T080",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S018",
+      "latitude": -5.85739024,
+      "longitude": -78.4103008,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T012",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S019",
+      "latitude": -6.65330989,
+      "longitude": -77.74927273,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T067",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S020",
+      "latitude": -4.70510776,
+      "longitude": -78.05885798,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T039",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S021",
+      "latitude": -6.43391134,
+      "longitude": -78.04792119,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T030",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S022",
+      "latitude": -6.30968403,
+      "longitude": -77.74010546,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T070",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S023",
+      "latitude": -5.66474517,
+      "longitude": -78.49700339,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T008",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S024",
+      "latitude": -6.51580981,
+      "longitude": -77.59261154,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T076",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S025",
+      "latitude": -5.7751056,
+      "longitude": -77.9408527,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T050",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S026",
+      "latitude": -5.99945364,
+      "longitude": -77.97372517,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T048",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S027",
+      "latitude": -6.82970618,
+      "longitude": -77.77811569,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T066",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S028",
+      "latitude": -6.46212314,
+      "longitude": -77.39919195,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T089",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S029",
+      "latitude": -4.74191071,
+      "longitude": -77.83345016,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T064",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S030",
+      "latitude": -6.13226443,
+      "longitude": -78.28959646,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T019",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S031",
+      "latitude": -6.11438514,
+      "longitude": -77.8446031,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T060",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S032",
+      "latitude": -5.85519762,
+      "longitude": -78.26890539,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T021",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S033",
+      "latitude": -5.92226775,
+      "longitude": -78.08180112,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T035",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S034",
+      "latitude": -6.02366054,
+      "longitude": -77.75042619,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T073",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S035",
+      "latitude": -6.26362652,
+      "longitude": -78.18786085,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T024",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S036",
+      "latitude": -6.01156558,
+      "longitude": -78.59119081,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T001",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S037",
+      "latitude": -5.79695227,
+      "longitude": -78.51949341,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T007",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S038",
+      "latitude": -6.24915206,
+      "longitude": -78.31415411,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T018",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S039",
+      "latitude": -6.34846516,
+      "longitude": -77.96645148,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T045",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S040",
+      "latitude": -6.15441751,
+      "longitude": -78.05981447,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T033",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S041",
+      "latitude": -6.24281724,
+      "longitude": -77.64808784,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T079",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S042",
+      "latitude": -6.94138295,
+      "longitude": -77.76198943,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T065",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S043",
+      "latitude": -6.54436746,
+      "longitude": -78.06293162,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T029",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S044",
+      "latitude": -6.5665832,
+      "longitude": -77.83247482,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T056",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S045",
+      "latitude": -6.10504009,
+      "longitude": -78.18905469,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T025",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S046",
+      "latitude": -5.56237058,
+      "longitude": -78.50922228,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T009",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S047",
+      "latitude": -6.35127663,
+      "longitude": -77.86355534,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T058",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S048",
+      "latitude": -6.4661325,
+      "longitude": -77.5026522,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T083",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S049",
+      "latitude": -6.57031153,
+      "longitude": -77.96425108,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T043",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S050",
+      "latitude": -6.25161962,
+      "longitude": -78.06959759,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T032",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S051",
+      "latitude": -6.01888564,
+      "longitude": -78.09224737,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T034",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S052",
+      "latitude": -6.47535158,
+      "longitude": -77.9520808,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T044",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S053",
+      "latitude": -6.0241215,
+      "longitude": -77.64087792,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T081",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S054",
+      "latitude": -6.1122777,
+      "longitude": -77.52524998,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T086",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S055",
+      "latitude": -4.76941781,
+      "longitude": -77.99148429,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T052",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S056",
+      "latitude": -6.03518625,
+      "longitude": -78.40262426,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T011",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S057",
+      "latitude": -6.57749846,
+      "longitude": -77.51895325,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T082",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S058",
+      "latitude": -6.1226571,
+      "longitude": -77.96030608,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T047",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S059",
+      "latitude": -6.22766466,
+      "longitude": -77.87370667,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T059",
+      "site_feasibility": "not_validated"
+    },
+    {
+      "id": "S060",
+      "latitude": -6.80624262,
+      "longitude": -77.86459837,
+      "data_kind": "experimental_candidate",
+      "derived_from_target_id": "T054",
+      "site_feasibility": "not_validated"
+    }
+  ],
+  "parameters": {
+    "cell_size_km": 12.5,
+    "k": 8,
+    "radius_km": 20.0
+  },
+  "derivation": {
+    "grid": "x=111.32*lon*cos(-6°), y=111.32*lat; floor(x/12.5), floor(y/12.5)",
+    "target_point": "media de coordenadas de registros dentro de cada celda",
+    "candidate_rule": "farthest-first determinista entre centroides de celdas; primer sitio=min(longitud,latitud,id)",
+    "coverage_semantics": "geométrica experimental; no visibilidad ni detección"
+  },
+  "source_snapshot_id": "minam_amazonas_2024_v1",
+  "source_query": "NOMBDEP = 'AMAZONAS' AND FEC_EMERGE LIKE '%2024'",
+  "observed_record_count": 559
+}

@@ -1,0 +1,346 @@
+{
+  "analysis_version": "cell_size_v1",
+  "status": "separate_sensitivity_not_final_four_runs",
+  "raw_manifest_sha256": "608ed5ab493960f76b98dfb5a5cb4905b9bbd1bdb0988e4dfc83da8e7ff4087c",
+  "frozen_scenario_sha256": "bbb5026389c5d0ee5f32f7b550df5a202dc13a236f9851678667a6a1f54f705a",
+  "cell_sizes_km": [
+    5.0,
+    7.5,
+    10.0,
+    12.5,
+    15.0
+  ],
+  "fixed": {
+    "k": 8,
+    "radius_km": 20.0,
+    "candidate_count": 60,
+    "ga": {
+      "population_size": 50,
+      "generations": 100,
+      "mutation_probability": 0.02,
+      "crossover_probability": 0.8,
+      "seed": 42,
+      "tournament_size": 3,
+      "elite_count": 2
+    }
+  },
+  "record_count": 559,
+  "rows": [
+    {
+      "cell_size_km": 5.0,
+      "scenario_id": "amazonas_2024_cells5km_candidates60_sensitivity_v1",
+      "target_count": 284,
+      "candidate_count": 60,
+      "k": 8,
+      "radius_km": 20.0,
+      "individually_reachable_targets": 284,
+      "matrix_edges": 1208,
+      "methods": {
+        "genetic_base": {
+          "fitness_cells": 213,
+          "cell_coverage_pct": 75.0,
+          "record_points_within_radius": 432,
+          "record_point_coverage_pct": 77.28085867620752,
+          "selected_site_ids": [
+            "S017",
+            "S029",
+            "S032",
+            "S034",
+            "S041",
+            "S042",
+            "S048",
+            "S051"
+          ],
+          "evaluations": 5050
+        },
+        "greedy": {
+          "fitness_cells": 210,
+          "cell_coverage_pct": 73.94366197183099,
+          "record_points_within_radius": 417,
+          "record_point_coverage_pct": 74.59749552772809,
+          "selected_site_ids": [
+            "S005",
+            "S017",
+            "S021",
+            "S032",
+            "S034",
+            "S041",
+            "S042",
+            "S051"
+          ],
+          "evaluations": 452
+        },
+        "random_50": {
+          "fitness_cells": 172,
+          "cell_coverage_pct": 60.563380281690144,
+          "record_points_within_radius": 364,
+          "record_point_coverage_pct": 65.11627906976744,
+          "selected_site_ids": [
+            "S008",
+            "S024",
+            "S026",
+            "S029",
+            "S034",
+            "S042",
+            "S043",
+            "S056"
+          ],
+          "evaluations": 50
+        }
+      }
+    },
+    {
+      "cell_size_km": 7.5,
+      "scenario_id": "amazonas_2024_cells7p5km_candidates60_sensitivity_v1",
+      "target_count": 179,
+      "candidate_count": 60,
+      "k": 8,
+      "radius_km": 20.0,
+      "individually_reachable_targets": 179,
+      "matrix_edges": 763,
+      "methods": {
+        "genetic_base": {
+          "fitness_cells": 127,
+          "cell_coverage_pct": 70.94972067039106,
+          "record_points_within_radius": 420,
+          "record_point_coverage_pct": 75.13416815742397,
+          "selected_site_ids": [
+            "S012",
+            "S016",
+            "S027",
+            "S037",
+            "S046",
+            "S047",
+            "S056",
+            "S058"
+          ],
+          "evaluations": 5050
+        },
+        "greedy": {
+          "fitness_cells": 129,
+          "cell_coverage_pct": 72.06703910614524,
+          "record_points_within_radius": 428,
+          "record_point_coverage_pct": 76.56529516994634,
+          "selected_site_ids": [
+            "S012",
+            "S016",
+            "S018",
+            "S027",
+            "S037",
+            "S040",
+            "S047",
+            "S058"
+          ],
+          "evaluations": 452
+        },
+        "random_50": {
+          "fitness_cells": 106,
+          "cell_coverage_pct": 59.21787709497207,
+          "record_points_within_radius": 332,
+          "record_point_coverage_pct": 59.391771019677996,
+          "selected_site_ids": [
+            "S007",
+            "S013",
+            "S016",
+            "S022",
+            "S026",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations": 50
+        }
+      }
+    },
+    {
+      "cell_size_km": 10.0,
+      "scenario_id": "amazonas_2024_cells10km_candidates60_sensitivity_v1",
+      "target_count": 129,
+      "candidate_count": 60,
+      "k": 8,
+      "radius_km": 20.0,
+      "individually_reachable_targets": 129,
+      "matrix_edges": 560,
+      "methods": {
+        "genetic_base": {
+          "fitness_cells": 96,
+          "cell_coverage_pct": 74.4186046511628,
+          "record_points_within_radius": 422,
+          "record_point_coverage_pct": 75.49194991055457,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations": 5050
+        },
+        "greedy": {
+          "fitness_cells": 96,
+          "cell_coverage_pct": 74.4186046511628,
+          "record_points_within_radius": 422,
+          "record_point_coverage_pct": 75.49194991055457,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations": 452
+        },
+        "random_50": {
+          "fitness_cells": 74,
+          "cell_coverage_pct": 57.36434108527132,
+          "record_points_within_radius": 356,
+          "record_point_coverage_pct": 63.685152057245084,
+          "selected_site_ids": [
+            "S001",
+            "S017",
+            "S019",
+            "S025",
+            "S030",
+            "S051",
+            "S056",
+            "S060"
+          ],
+          "evaluations": 50
+        }
+      }
+    },
+    {
+      "cell_size_km": 12.5,
+      "scenario_id": "amazonas_2024_cells12p5km_candidates60_sensitivity_v1",
+      "target_count": 90,
+      "candidate_count": 60,
+      "k": 8,
+      "radius_km": 20.0,
+      "individually_reachable_targets": 90,
+      "matrix_edges": 380,
+      "methods": {
+        "genetic_base": {
+          "fitness_cells": 64,
+          "cell_coverage_pct": 71.11111111111111,
+          "record_points_within_radius": 412,
+          "record_point_coverage_pct": 73.7030411449016,
+          "selected_site_ids": [
+            "S012",
+            "S027",
+            "S031",
+            "S035",
+            "S037",
+            "S041",
+            "S048",
+            "S052"
+          ],
+          "evaluations": 5050
+        },
+        "greedy": {
+          "fitness_cells": 64,
+          "cell_coverage_pct": 71.11111111111111,
+          "record_points_within_radius": 412,
+          "record_point_coverage_pct": 73.7030411449016,
+          "selected_site_ids": [
+            "S012",
+            "S027",
+            "S031",
+            "S035",
+            "S037",
+            "S041",
+            "S048",
+            "S052"
+          ],
+          "evaluations": 452
+        },
+        "random_50": {
+          "fitness_cells": 52,
+          "cell_coverage_pct": 57.77777777777778,
+          "record_points_within_radius": 376,
+          "record_point_coverage_pct": 67.26296958855099,
+          "selected_site_ids": [
+            "S013",
+            "S016",
+            "S027",
+            "S031",
+            "S037",
+            "S051",
+            "S052",
+            "S059"
+          ],
+          "evaluations": 50
+        }
+      }
+    },
+    {
+      "cell_size_km": 15.0,
+      "scenario_id": "amazonas_2024_cells15km_candidates60_sensitivity_v1",
+      "target_count": 76,
+      "candidate_count": 60,
+      "k": 8,
+      "radius_km": 20.0,
+      "individually_reachable_targets": 76,
+      "matrix_edges": 326,
+      "methods": {
+        "genetic_base": {
+          "fitness_cells": 53,
+          "cell_coverage_pct": 69.73684210526316,
+          "record_points_within_radius": 387,
+          "record_point_coverage_pct": 69.23076923076923,
+          "selected_site_ids": [
+            "S028",
+            "S029",
+            "S034",
+            "S036",
+            "S040",
+            "S053",
+            "S054",
+            "S058"
+          ],
+          "evaluations": 5050
+        },
+        "greedy": {
+          "fitness_cells": 54,
+          "cell_coverage_pct": 71.05263157894737,
+          "record_points_within_radius": 381,
+          "record_point_coverage_pct": 68.15742397137745,
+          "selected_site_ids": [
+            "S013",
+            "S024",
+            "S025",
+            "S029",
+            "S034",
+            "S036",
+            "S040",
+            "S053"
+          ],
+          "evaluations": 452
+        },
+        "random_50": {
+          "fitness_cells": 41,
+          "cell_coverage_pct": 53.94736842105263,
+          "record_points_within_radius": 330,
+          "record_point_coverage_pct": 59.03398926654741,
+          "selected_site_ids": [
+            "S015",
+            "S021",
+            "S036",
+            "S044",
+            "S045",
+            "S050",
+            "S054",
+            "S055"
+          ],
+          "evaluations": 50
+        }
+      }
+    }
+  ],
+  "interpretation": "Cada escala regenera celdas y candidatos; el fitness absoluto cambia de unidad discretizada. La cobertura de puntos históricos es un diagnóstico geométrico, no detección."
+}

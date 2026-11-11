@@ -1,0 +1,13 @@
+{
+  "analysis_version": "cell_size_v1",
+  "files_sha256": {
+    "reproduce.py": "0a150cb4892c84456617135b30d0449711fb75dd95f1a5b999bb98c574792a79",
+    "results.json": "d524bf251e457bbfbe0b543a82d194d46aaa3c5c4c60a55bb069e8b65351f829",
+    "sensitivity.png": "483ae28e16b0a2769ad81e858f4839f8bdf88b04c33dbe258f9b84e966eee942",
+    "scenarios/cells10km.json": "b96f7949cc1abb566c0c2d69e16740125b7d4e989279832a0354aad30d5e4816",
+    "scenarios/cells12p5km.json": "1b8198f841ce523eaf5741fe0422eddf8c99954dab9daaf24d43a698b686848b",
+    "scenarios/cells15km.json": "32770f592279b0faeadd3796f0610b79dba21fc92f10ca5ee75dcabee3c20d17",
+    "scenarios/cells5km.json": "295ca97316f600fc2c334c6531ba98ca66fe242dc05e128f87242a6e931330b0",
+    "scenarios/cells7p5km.json": "7374c93140068cfce01438d5b66d67a27b7df0ae5ff3045af29afca48c117818"
+  }
+}

@@ -64,7 +64,7 @@ with sync_playwright() as playwright:
     page.locator(".graph-svg").wait_for(timeout=20000)
     page.get_by_role("button", name="Cuatro corridas").click()
     page.get_by_role("button", name="Ejecutar cuatro corridas").click()
-    page.get_by_role("heading", name="Configuraciones y resultados").wait_for(timeout=30000)
+    page.get_by_role("heading", name="Qué muestran estos resultados").wait_for(timeout=30000)
     page.get_by_role("button", name="Historial").click()
     assert page.locator(".data-table tbody tr").count() == 3
     assert not errors, errors
