@@ -99,6 +99,43 @@ class FourRunsResponse(ApiModel):
     interpretation: str
 
 
+class HistoricalRecord(ApiModel):
+    object_id: int
+    latitude: float
+    longitude: float
+    recorded_date: str | None
+
+
+class HistoricalRecordsResponse(ApiModel):
+    source_snapshot_id: str
+    source: Literal["MINAM"] = "MINAM"
+    year: Literal[2024] = 2024
+    coordinate_system: Literal["WGS84"] = "WGS84"
+    records: tuple[HistoricalRecord, ...]
+    note: str
+
+
+class GraphNodeView(ApiModel):
+    key: str
+    id: str
+    kind: Literal["site", "target"]
+
+
+class GraphEdgeView(ApiModel):
+    site_id: str
+    target_id: str
+
+
+class GraphPreviewResponse(ApiModel):
+    available: bool
+    node_count: int
+    edge_count: int
+    nodes: tuple[GraphNodeView, ...]
+    edges: tuple[GraphEdgeView, ...]
+    reason: str | None
+    note: str
+
+
 INTERPRETATION = (
     "Cobertura geométrica de celdas históricas con un radio experimental; "
     "no demuestra visibilidad, detección ni incendios evitados."

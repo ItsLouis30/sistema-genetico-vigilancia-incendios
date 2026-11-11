@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import math
+import hashlib
+import json
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from ..core.coverage import build_coverage_matrix
 from ..core.domain import GAConfig, Scenario
+from ..core.graph import build_coverage_graph, verify_graph_matches_matrix
 from ..core.optimization import (
     OptimizationResult, exhaustive_baseline, genetic_optimize, greedy_baseline,
     random_baseline,
@@ -16,9 +19,11 @@ from ..core.optimization import (
 from .scenarios import load_scenario, read_preloaded_manifest
 from .schemas import (
     CoverageSummary, ExperimentRun, FourRunsRequest, FourRunsResponse,
-    INTERPRETATION, OptimizeRequest, OptimizeResponse, PreviewResponse,
-    ScenarioInput,
+    GraphEdgeView, GraphNodeView, GraphPreviewResponse, HistoricalRecord,
+    HistoricalRecordsResponse, INTERPRETATION, OptimizeRequest, OptimizeResponse,
+    PreviewResponse, ScenarioInput,
 )
+from ..core.domain import DEFAULT_SCENARIO
 
 app = FastAPI(title="Vigilancia exploratoria de incendios — ODS 13", version="0.4.0")
 app.add_middleware(
@@ -63,6 +68,30 @@ def datasets() -> dict:
     }
 
 
+@app.get("/api/v1/datasets/records", response_model=HistoricalRecordsResponse)
+def historical_records() -> HistoricalRecordsResponse:
+    try:
+        _, raw = read_preloaded_manifest()
+        path = DEFAULT_SCENARIO.parents[2] / "raw" / "minam_amazonas_2024_v1" / "page_0000.json"
+        content = path.read_bytes()
+        entry = next(item for item in raw["files"] if item["name"] == path.name)
+        if hashlib.sha256(content).hexdigest() != entry["sha256"]:
+            raise ValueError("La página de registros no coincide con el manifiesto original")
+        features = json.loads(content)["features"]
+    except (OSError, ValueError, KeyError, StopIteration, json.JSONDecodeError) as error:
+        raise HTTPException(status_code=503, detail=f"Registros históricos no disponibles: {error}") from error
+    return HistoricalRecordsResponse(
+        source_snapshot_id=raw["snapshot_id"],
+        records=tuple(HistoricalRecord(
+            object_id=feature["attributes"]["OBJECTID"],
+            latitude=feature["geometry"]["y"],
+            longitude=feature["geometry"]["x"],
+            recorded_date=feature["attributes"].get("FEC_EMERGE"),
+        ) for feature in features),
+        note="Registros históricos; no representan necesariamente incendios independientes.",
+    )
+
+
 @app.post("/api/v1/scenarios/preview", response_model=PreviewResponse)
 def preview(source: ScenarioInput) -> PreviewResponse:
     scenario, trace = load_scenario(source)
@@ -87,6 +116,27 @@ def preview(source: ScenarioInput) -> PreviewResponse:
             },
         ),
         interpretation=INTERPRETATION,
+    )
+
+
+@app.post("/api/v1/scenarios/graph", response_model=GraphPreviewResponse)
+def graph_preview(source: ScenarioInput) -> GraphPreviewResponse:
+    scenario, _ = load_scenario(source)
+    matrix = build_coverage_matrix(scenario)
+    graph = build_coverage_graph(matrix)
+    verify_graph_matches_matrix(graph, matrix)
+    readable = graph.number_of_nodes() <= 40 and graph.number_of_edges() <= 120
+    return GraphPreviewResponse(
+        available=readable,
+        node_count=graph.number_of_nodes(),
+        edge_count=graph.number_of_edges(),
+        nodes=tuple(GraphNodeView(key=f"{kind}:{identifier}", id=identifier, kind=kind)
+                    for kind, identifier in graph.nodes) if readable else (),
+        edges=tuple(GraphEdgeView(site_id=left[1] if left[0] == "site" else right[1],
+                                  target_id=right[1] if right[0] == "target" else left[1])
+                    for left, right in graph.edges) if readable else (),
+        reason=None if readable else "El grafo completo es demasiado denso; use el mapa geográfico.",
+        note="Aristas derivadas de la matriz de cobertura, sin nuevos cálculos geográficos.",
     )
 
 

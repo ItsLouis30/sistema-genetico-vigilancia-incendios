@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** caso precargado, núcleo de optimización y API HTTP reproducibles; faltan interfaz y cuatro corridas finales archivadas. Los valores de demostración descritos abajo no son resultados de esas corridas.
+**Estado:** caso precargado, núcleo, API y frontend implementados; faltan la revisión visual local y las cuatro corridas finales archivadas del informe. Los valores de demostración descritos abajo no son resultados de esas corridas.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -124,15 +124,15 @@ data/      copia original, caso procesado, auditoría y manifiestos de procedenc
 docs/      metodología del grafo; informe académico y resultados finales pendientes
 ```
 
-**Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend planificado:** React, TypeScript, Vite, Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend solo presenta entradas y resultados. El mapa base de OpenStreetMap requiere red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. Si se necesita una demo totalmente desconectada, se mostrarán puntos y celdas sobre un plano simple sin teselas externas.
+**Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend implementado:** React, TypeScript, Vite, Tailwind CSS, React-Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend presenta entradas y resultados. Las teselas CARTO/OSM requieren red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. [Instrucciones del frontend](frontend/README.md).
 
-**Contrato API implementado:** `GET /health`, `GET /api/v1/datasets`, `POST /api/v1/scenarios/preview`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluyen unidad del fitness, metadatos y estado observado/derivado/experimental de cada capa.
+**Contrato API implementado:** `GET /health`, `GET /api/v1/datasets`, `GET /api/v1/datasets/records`, `POST /api/v1/scenarios/preview`, `POST /api/v1/scenarios/graph`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluyen unidad del fitness, metadatos y estado observado/derivado/experimental de cada capa.
 
 **Complemento didáctico de grafos:** la matriz de cobertura genera un [grafo bipartito NetworkX](docs/grafo_bipartito.md) de sitios candidatos y celdas objetivo. Cada arista corresponde exactamente a un `True` de la matriz; se comprueba con pruebas de consistencia. El diagrama es para escenarios pequeños y no altera cromosoma, fitness ni operadores del AG.
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–4 están completas; el siguiente paso es 5.1, frontend y visualización.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–4 están completas; la fase 5 está implementada y requiere revisión visual en un navegador local.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -172,15 +172,17 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
 - [x] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
 
-**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. La suite actual suma 35 pruebas, incluidas seis de API y cuatro del grafo. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
+**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. La suite actual suma 36 pruebas, incluidas siete de API y cuatro del grafo. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
 
 ### Fase 5 — Frontend y visualización
 
-- [ ] **5.1.** Configurar React, TypeScript y Vite; conectar el cliente al backend local.
-- [ ] **5.2.** Construir modo precargado y modo manual para agregar/importar objetivos y candidatas; validar antes de ejecutar.
-- [ ] **5.3.** Mostrar mapa de datos observados, celdas derivadas, sitios hipotéticos y radios experimentales con leyenda explícita.
-- [ ] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
-- [ ] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
+- [x] **5.1.** Configurar React, TypeScript y Vite; conectar el cliente tipado al backend local.
+- [x] **5.2.** Construir modo precargado y modo manual para agregar/importar objetivos y candidatas; validar antes de ejecutar.
+- [x] **5.3.** Mostrar mapa de datos observados, celdas derivadas, sitios hipotéticos y radios experimentales con leyenda explícita.
+- [x] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
+- [x] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
+
+La interfaz también incluye grafo bipartito, historial local y pantalla de cuatro corridas. La compilación y las pruebas del backend pasan; la inspección visual desktop/tablet sigue pendiente porque el navegador integrado de este entorno no alcanza el servidor local.
 
 **Ampliación didáctica opcional:** permitir selección por ruleta en el panel avanzado una vez que el flujo principal funcione. Si se añade, sus probabilidades deben usar fitness no negativo y tratar explícitamente el caso en que todos los individuos tengan fitness cero (selección uniforme). El valor predeterminado seguirá siendo torneo; las cuatro corridas principales mantendrán torneo fijo. Una comparación torneo/ruleta requerirá un experimento separado con varias semillas.
 

@@ -12,7 +12,7 @@ Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista a
 | `core/graph.py` | Grafo bipartito NetworkX derivado de la matriz, con verificación de equivalencia. |
 | `api/schemas.py` | Contratos de solicitudes, respuestas y advertencia de interpretación. |
 | `api/scenarios.py` | Normalización de ambos modos y trazabilidad de manifiestos y hashes. |
-| `api/app.py` y `api/__init__.py` | FastAPI, CORS, cinco rutas y entrada pública `backend.api:app`. |
+| `api/app.py` y `api/__init__.py` | FastAPI, CORS, siete rutas y entrada pública `backend.api:app`. |
 | `tests/` | Pruebas de dominio, cobertura, optimización y API; importan directamente desde `core/` y `api/`. |
 | `visualization/` | Figura bipartita didáctica solo para casos pequeños y un ejemplo sintético reproducible. |
 
@@ -32,7 +32,9 @@ La documentación interactiva estará en `http://127.0.0.1:8000/docs`. CORS perm
 |---|---|---|
 | `GET /health` | Ninguna | Estado del servicio. |
 | `GET /api/v1/datasets` | Ninguna | Manifiesto, procedencia, hashes, tamaño y parámetros del caso precargado. |
+| `GET /api/v1/datasets/records` | Ninguna | Coordenadas de registros MINAM del archivo congelado, verificadas contra SHA-256. |
 | `POST /api/v1/scenarios/preview` | `ScenarioInput` | Escenario normalizado, trazabilidad y resumen de matriz; no devuelve la matriz completa. |
+| `POST /api/v1/scenarios/graph` | `ScenarioInput` | Nodos y aristas derivados de la matriz para escenarios pequeños; resumen de tamaño para escenarios densos. |
 | `POST /api/v1/optimize` | `OptimizeRequest` | AG, aleatorio, voraz y exacto cuando hay a lo sumo 100 000 combinaciones. |
 | `POST /api/v1/experiments/four-runs` | `FourRunsRequest` | Las cuatro configuraciones fijas del plan, más referencias; el endpoint calcula pero no archiva corridas finales. |
 

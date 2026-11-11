@@ -124,3 +124,25 @@ def test_invalid_requests_return_422_not_server_error():
         "scenario": manual_input(), "ga": {"mutation_probability": 2.0},
     })
     assert bad_ga.status_code == 422
+
+
+def test_historical_records_and_graph_preview():
+    records = client.get("/api/v1/datasets/records")
+    assert records.status_code == 200
+    assert len(records.json()["records"]) == 559
+    assert records.json()["source_snapshot_id"] == "minam_amazonas_2024_v1"
+
+    graph = client.post("/api/v1/scenarios/graph", json=manual_input())
+    assert graph.status_code == 200
+    body = graph.json()
+    assert body["available"] is True
+    assert body["node_count"] == 7
+    assert body["edge_count"] == len(body["edges"])
+    assert {node["kind"] for node in body["nodes"]} == {"site", "target"}
+    assert all(edge["site_id"].startswith("S") for edge in body["edges"])
+
+    full = client.post("/api/v1/scenarios/graph", json={"mode": "preloaded"})
+    assert full.status_code == 200
+    assert full.json()["available"] is False
+    assert full.json()["node_count"] == 189
+    assert full.json()["edges"] == []
