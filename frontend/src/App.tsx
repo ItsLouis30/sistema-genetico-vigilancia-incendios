@@ -10,6 +10,8 @@ import { Experiments } from './pages/Experiments'
 import { History, type SavedRun } from './pages/History'
 import type { DatasetInfo, FourRunsResponse, GAConfig, GraphPreviewResponse, HistoricalRecord, ManualDraft, Mode, OptimizeResponse, PreviewResponse, ScenarioInput } from './types/api'
 import { validateGa } from './utils/validation'
+import { validateScenario } from './utils/validation'
+import { X } from 'lucide-react'
 
 const pages: View[] = ['overview', 'scenario', 'optimization', 'comparison', 'graph', 'experiments', 'history']
 const initialView = (): View => { const value = location.hash.slice(1) as View; return pages.includes(value) ? value : 'overview' }
@@ -35,9 +37,10 @@ export default function App() {
   const [busy, setBusy] = useState<'scenario' | 'optimize' | 'experiment' | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [help, setHelp] = useState(false)
+  const [scenarioDrawer, setScenarioDrawer] = useState(false)
   const requestId = useRef(0)
 
-  const navigate = (page: View) => { location.hash = page; setView(page); setError(null) }
+  const navigate = (page: View) => { location.hash = page; setView(page); setScenarioDrawer(false); setError(null) }
   useEffect(() => { const change = () => setView(initialView()); window.addEventListener('hashchange', change); return () => window.removeEventListener('hashchange', change) }, [])
   useEffect(() => {
     if (!help) return
@@ -45,6 +48,12 @@ export default function App() {
     window.addEventListener('keydown', closeOnEscape)
     return () => window.removeEventListener('keydown', closeOnEscape)
   }, [help])
+  useEffect(() => {
+    if (!scenarioDrawer) return
+    const closeOnEscape = (event: KeyboardEvent) => { if (event.key === 'Escape') setScenarioDrawer(false) }
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [scenarioDrawer])
   useEffect(() => {
     const timer = window.setInterval(() => {
       api.health().then(() => setConnection('online')).catch(() => setConnection('offline'))
@@ -56,16 +65,17 @@ export default function App() {
     setHistory(next)
     try { localStorage.setItem('vigia_runs_v1', JSON.stringify(next)) } catch { setError('La ejecución terminó, pero el navegador no pudo guardar el historial local.') }
   }
-  const apply = async (source: ScenarioInput) => {
+  const apply = async (source: ScenarioInput): Promise<boolean> => {
     const current = ++requestId.current
     setBusy('scenario'); setError(null); setOptimization(null); setExperiment(null); setGraph(null); setInput(null)
     try {
       const response = await api.preview(source)
-      if (current !== requestId.current) return
+      if (current !== requestId.current) return false
       setPreview(response); setInput(source); setConnection('online'); setGraphLoading(true)
       try { const g = await api.graph(source); if (current === requestId.current) setGraph(g) }
       catch (e) { if (current === requestId.current) setError(`Vista de grafo: ${message(e)}`) }
-    } catch (e) { if (current === requestId.current) { setPreview(null); setError(message(e)); if (message(e).includes('No se pudo conectar')) setConnection('offline') } }
+      return true
+    } catch (e) { if (current === requestId.current) { setPreview(null); setError(message(e)); if (message(e).includes('No se pudo conectar')) setConnection('offline') }; return false }
     finally { if (current === requestId.current) { setBusy(null); setGraphLoading(false) } }
   }
   useEffect(() => {
@@ -82,17 +92,35 @@ export default function App() {
     })
     return () => { active = false }
   }, [])
-  const optimize = async (config: GAConfig) => {
-    if (!input) return
+  const optimizeFromOverview = async (configOverride?: GAConfig): Promise<boolean> => {
+    if (!input || !preview) { setError('Primero carga o valida un escenario.'); return false }
+    const spatial = validateScenario('preloaded', manual, k, radius)
+    const genetic = configOverride ? { value: configOverride, errors: [] } : validateGa(ga)
+    const errors = [...spatial.errors, ...genetic.errors]
+    const count = preview.scenario.candidate_sites.length
+    if (spatial.value && spatial.value.k && spatial.value.k > count) errors.push(`K no puede superar los ${count} sitios candidatos del escenario activo.`)
+    if (errors.length || !spatial.value || !genetic.value) { setError(errors.join(' ')); return false }
+    const nextSource: ScenarioInput = input.mode === 'preloaded'
+      ? { mode: 'preloaded', k: spatial.value.k, radius_km: spatial.value.radius_km }
+      : { ...input, k: spatial.value.k!, radius_km: spatial.value.radius_km! }
     setBusy('optimize'); setError(null)
-    try { const response = await api.optimize(input, config); setOptimization(response); setConnection('online'); navigate('optimization'); save('optimización', response) }
-    catch (e) { setError(message(e)); if (message(e).includes('No se pudo conectar')) setConnection('offline') }
+    try {
+      const nextPreview = await api.preview(nextSource)
+      const response = await api.optimize(nextSource, genetic.value)
+      setPreview(nextPreview); setInput(nextSource); setOptimization(response); setExperiment(null); setConnection('online')
+      setGraphLoading(true)
+      try { setGraph(await api.graph(nextSource)) }
+      catch (e) { setGraph(null); setError(`Vista de grafo: ${message(e)}`) }
+      finally { setGraphLoading(false) }
+      save('optimización', response)
+      return true
+    } catch (e) { setError(message(e)); if (message(e).includes('No se pudo conectar')) setConnection('offline'); return false }
     finally { setBusy(null) }
   }
-  const optimizeFromOverview = () => {
-    const checked = validateGa(ga)
-    if (checked.value) void optimize(checked.value)
-    else { navigate('optimization'); setError(checked.errors.join(' ')) }
+  const optimize = async (config: GAConfig) => { if (await optimizeFromOverview(config)) navigate('overview') }
+  const applyFromEditor = async (source: ScenarioInput) => {
+    const applied = await apply(source)
+    if (applied) navigate('overview')
   }
   const fourRuns = async () => {
     if (!input) return
@@ -105,13 +133,14 @@ export default function App() {
   const scenarioName = preview?.scenario.mode === 'manual' ? preview.scenario.scenario_id ?? 'Escenario manual' : 'Amazonas · 2024'
   return <Layout active={view} onNavigate={navigate} onHelp={() => setHelp(true)} connection={connection} scenarioName={scenarioName} origin={preview?.scenario.mode === 'manual' ? 'Entrada manual' : 'MINAM · 2024'}>
     {error && <div style={{ marginBottom: 16 }}><Notice tone="error">{error} <button className="button small ghost" onClick={() => setError(null)} style={{ marginLeft: 9 }}>Cerrar</button></Notice></div>}
-    {view === 'overview' && <Overview preview={preview} records={records} result={optimization} onNavigate={navigate} onOptimize={optimizeFromOverview} optimizing={busy === 'optimize'} />}
-    {view === 'scenario' && <ScenarioEditor dataset={dataset} preview={preview?.scenario.mode === mode ? preview : null} loading={busy === 'scenario'} onApply={apply} mode={mode} setMode={setMode} manual={manual} setManual={setManual} k={k} setK={setK} radius={radius} setRadius={setRadius} />}
+    {view === 'overview' && <Overview preview={preview} records={records} result={optimization} onNavigate={navigate} onOpenScenario={() => setScenarioDrawer(true)} onOptimize={optimizeFromOverview} optimizing={busy === 'optimize'} k={k} setK={setK} radius={radius} setRadius={setRadius} ga={ga} setGa={setGa} />}
+    {view === 'scenario' && <ScenarioEditor dataset={dataset} preview={preview?.scenario.mode === mode ? preview : null} loading={busy === 'scenario'} onApply={applyFromEditor} mode={mode} setMode={setMode} manual={manual} setManual={setManual} k={k} setK={setK} radius={radius} setRadius={setRadius} />}
     {view === 'optimization' && <Optimization draft={ga} setDraft={setGa} result={optimization} onRun={optimize} running={busy === 'optimize'} ready={!!input} k={preview?.scenario.parameters.k ?? null} radiusKm={preview?.scenario.parameters.radius_km ?? null} onScenario={() => navigate('scenario')} />}
     {view === 'comparison' && <Comparison result={optimization} />}
     {view === 'graph' && <Graph graph={graph} result={optimization} loading={graphLoading} />}
     {view === 'experiments' && <Experiments result={experiment} onRun={fourRuns} running={busy === 'experiment'} ready={!!input} />}
     {view === 'history' && <History entries={history} onClear={clearHistory} />}
+    {scenarioDrawer && <div className="drawer-backdrop" onMouseDown={event => { if (event.target === event.currentTarget) setScenarioDrawer(false) }}><aside className="scenario-drawer" role="dialog" aria-modal="true" aria-label="Configurar escenario"><div className="drawer-toolbar"><strong>Datos del escenario</strong><button type="button" aria-label="Cerrar configuración" onClick={() => setScenarioDrawer(false)} autoFocus><X size={18} /></button></div><div className="drawer-content"><ScenarioEditor dataset={dataset} preview={preview?.scenario.mode === mode ? preview : null} loading={busy === 'scenario'} onApply={applyFromEditor} mode={mode} setMode={setMode} manual={manual} setManual={setManual} k={k} setK={setK} radius={radius} setRadius={setRadius} /></div></aside></div>}
     {help && <div className="help-backdrop" role="presentation" onMouseDown={e => { if (e.target === e.currentTarget) setHelp(false) }}><div className="help-dialog" role="dialog" aria-modal="true" aria-labelledby="help-title"><h2 id="help-title">Guía metodológica</h2><p>El sistema selecciona exactamente K sitios candidatos para maximizar el número de celdas objetivo distintas alcanzadas por un radio geodésico experimental.</p><ul><li><strong>Observado:</strong> registros históricos MINAM de 2024.</li><li><strong>Derivado:</strong> celdas objetivo generadas a partir de esos registros.</li><li><strong>Experimental:</strong> sitios candidatos, K y radio.</li><li><strong>Fitness:</strong> conteo de celdas únicas cubiertas. Una celda cubierta por varios sitios se cuenta una vez.</li></ul><p>La cobertura geométrica no demuestra visibilidad real, detección de incendios ni reducción del riesgo.</p><button className="button primary" onClick={() => setHelp(false)} autoFocus>Cerrar ayuda</button></div></div>}
   </Layout>
 }

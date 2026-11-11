@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** caso precargado, núcleo, API y frontend implementados; faltan la revisión visual local y las cuatro corridas finales archivadas del informe. Los valores de demostración descritos abajo no son resultados de esas corridas.
+**Estado:** caso precargado, núcleo, API y frontend implementados y revisados visualmente; faltan las cuatro corridas finales archivadas del informe. Los valores de demostración descritos abajo no son resultados de esas corridas.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -124,7 +124,7 @@ data/      copia original, caso procesado, auditoría y manifiestos de procedenc
 docs/      metodología del grafo; informe académico y resultados finales pendientes
 ```
 
-**Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend implementado:** React, TypeScript, Vite, Tailwind CSS, React-Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend presenta entradas y resultados. Las teselas CARTO/OSM requieren red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. [Instrucciones del frontend](frontend/README.md).
+**Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend implementado:** React, TypeScript, Vite, Tailwind CSS, React-Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend presenta entradas y resultados. Las teselas estándar de OpenStreetMap requieren red y muestran atribución; el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. [Instrucciones del frontend](frontend/README.md) y [decisiones visuales](design/DESIGN.md).
 
 **Contrato API implementado:** `GET /health`, `GET /api/v1/datasets`, `GET /api/v1/datasets/records`, `POST /api/v1/scenarios/preview`, `POST /api/v1/scenarios/graph`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluyen unidad del fitness, metadatos y estado observado/derivado/experimental de cada capa.
 
@@ -132,7 +132,7 @@ docs/      metodología del grafo; informe académico y resultados finales pendi
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–4 están completas; la fase 5 está implementada y requiere revisión visual en un navegador local.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–5 están completas; sigue la fase 6, experimentos finales del curso.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -182,7 +182,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
 - [x] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
 
-La interfaz también incluye grafo bipartito, historial local y pantalla de cuatro corridas. La compilación y las pruebas del backend pasan; la inspección visual desktop/tablet sigue pendiente porque el navegador integrado de este entorno no alcanza el servidor local.
+La interfaz también incluye grafo bipartito, historial local y pantalla de cuatro corridas. La compilación, las pruebas del backend y una prueba funcional de navegador pasan. El rediseño se revisó a 1440 px y 1024 px con [capturas antes/después](design/DESIGN.md). La prueba de cuatro corridas usó un escenario manual pequeño y no constituye el experimento final del caso Amazonas.
 
 **Ampliación didáctica opcional:** permitir selección por ruleta en el panel avanzado una vez que el flujo principal funcione. Si se añade, sus probabilidades deben usar fitness no negativo y tratar explícitamente el caso en que todos los individuos tengan fitness cero (selección uniforme). El valor predeterminado seguirá siendo torneo; las cuatro corridas principales mantendrán torneo fijo. Una comparación torneo/ruleta requerirá un experimento separado con varias semillas.
 

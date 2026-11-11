@@ -5,3 +5,7 @@ __pycache__/
 frontend/node_modules/
 frontend/dist/
 frontend/*.tsbuildinfo
+frontend/.capture-profile/
+frontend/.capture-profile-test/
+frontend/.capture-edge-test/
+.visual-qa-tools/

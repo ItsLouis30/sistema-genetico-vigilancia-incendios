@@ -1,12 +1,12 @@
 import {
-  Activity, ChartNoAxesCombined, CircleHelp, Clock3, Dna, GitCompareArrows,
-  MapPinned, Network, PanelLeftClose, SlidersHorizontal,
+  ChartNoAxesCombined, CircleHelp, Clock3, Dna, GitCompareArrows,
+  MapPinned, Network, SlidersHorizontal, Trees,
 } from 'lucide-react'
 import type { ReactNode } from 'react'
 
 export type View = 'overview' | 'scenario' | 'optimization' | 'comparison' | 'graph' | 'experiments' | 'history'
 
-const navigation: { id: View; label: string; icon: typeof Activity }[] = [
+const navigation: { id: View; label: string; icon: typeof Trees }[] = [
   { id: 'overview', label: 'Panel general', icon: MapPinned },
   { id: 'scenario', label: 'Escenario', icon: SlidersHorizontal },
   { id: 'optimization', label: 'Optimización', icon: Dna },
@@ -29,21 +29,18 @@ interface Props {
 export function Layout({ active, onNavigate, onHelp, connection, scenarioName, origin, children }: Props) {
   return <div className="app-shell">
     <aside className="sidebar" aria-label="Navegación principal">
-      <div className="brand"><div className="brand-mark"><Activity size={19} strokeWidth={2.2} /></div>
-        <div className="brand-copy"><strong>Vigía Forestal</strong><span>ODS 13 · Amazonas</span></div>
-      </div>
+      <div className="brand" title="Vigía Forestal"><div className="brand-mark"><Trees size={22} strokeWidth={1.8} /></div></div>
       <nav className="side-nav">
         {navigation.map(({ id, label, icon: Icon }) =>
           <button key={id} type="button" className={`nav-item ${active === id ? 'active' : ''}`}
-            aria-current={active === id ? 'page' : undefined} title={label}
-            onClick={() => onNavigate(id)}><Icon size={18} /><span>{label}</span></button>)}
+            aria-current={active === id ? 'page' : undefined} aria-label={label} title={label}
+            onClick={() => onNavigate(id)}><Icon size={19} strokeWidth={1.8} /><span>{label}</span></button>)}
       </nav>
-      <div className="sidebar-foot"><div className="sidebar-foot-icon"><PanelLeftClose size={17} /></div>
-        <span>UNMSM · Sistemas Inteligentes<br />Prototipo académico</span></div>
+      <div className="sidebar-foot" title="UNMSM · Sistemas Inteligentes"><span>UNMSM</span></div>
     </aside>
     <div className="main-shell">
       <header className="topbar">
-        <div className="topbar-title"><span className="topbar-app">Sistema genético de vigilancia forestal</span>
+        <div className="topbar-title"><span className="topbar-app">Vigía Forestal</span>
           <span className="topbar-separator" aria-hidden="true" />
           <span className="topbar-scenario" title={scenarioName}>{scenarioName}</span>
         </div>
@@ -55,7 +52,7 @@ export function Layout({ active, onNavigate, onHelp, connection, scenarioName, o
           <button type="button" className="icon-button" title="Ayuda metodológica" aria-label="Abrir ayuda metodológica" onClick={onHelp}><CircleHelp size={19} /></button>
         </div>
       </header>
-      <main id="main-content" className="main-content">{children}</main>
+      <main id="main-content" className={`main-content ${active === 'overview' ? 'workspace-view' : ''}`}>{children}</main>
     </div>
   </div>
 }
