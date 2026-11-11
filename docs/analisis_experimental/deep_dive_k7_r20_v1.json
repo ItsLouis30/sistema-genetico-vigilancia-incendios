@@ -1,0 +1,728 @@
+{
+  "analysis_version": "deep_dive_v1",
+  "purpose": "exploratory_not_final_course_runs",
+  "scenario_sha256": "bbb5026389c5d0ee5f32f7b550df5a202dc13a236f9851678667a6a1f54f705a",
+  "k": 7,
+  "radius_km": 20,
+  "greedy_fitness": 88,
+  "exact_milp": {
+    "proven_optimal": true,
+    "fitness": 89,
+    "selected_site_ids": [
+      "S033",
+      "S034",
+      "S037",
+      "S043",
+      "S047",
+      "S050",
+      "S056"
+    ],
+    "solver_status": 0,
+    "mip_gap": 0.0
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "repetitions": [
+    {
+      "seed": 0,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 87,
+          "generation_first_best": 22,
+          "evaluations_first_best_upper_bound": 1150,
+          "selected_site_ids": [
+            "S004",
+            "S017",
+            "S029",
+            "S034",
+            "S037",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 88,
+          "generation_first_best": 69,
+          "evaluations_first_best_upper_bound": 7000,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S051",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 88,
+          "generation_first_best": 45,
+          "evaluations_first_best_upper_bound": 2300,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S051",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 192,
+          "evaluations_first_best_upper_bound": 9650,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 89,
+          "generation_first_best": 27,
+          "evaluations_first_best_upper_bound": 1400,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 88,
+          "generation_first_best": 31,
+          "evaluations_first_best_upper_bound": 3200,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 86,
+          "generation_first_best": 32,
+          "evaluations_first_best_upper_bound": 1650,
+          "selected_site_ids": [
+            "S004",
+            "S019",
+            "S023",
+            "S037",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 27,
+          "evaluations_first_best_upper_bound": 1400,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 89,
+          "generation_first_best": 42,
+          "evaluations_first_best_upper_bound": 2150,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 89,
+          "generation_first_best": 33,
+          "evaluations_first_best_upper_bound": 3400,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 88,
+          "generation_first_best": 85,
+          "evaluations_first_best_upper_bound": 4300,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 42,
+          "evaluations_first_best_upper_bound": 2150,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 88,
+          "generation_first_best": 28,
+          "evaluations_first_best_upper_bound": 1450,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 88,
+          "generation_first_best": 34,
+          "evaluations_first_best_upper_bound": 3500,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 87,
+          "generation_first_best": 98,
+          "evaluations_first_best_upper_bound": 4950,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 88,
+          "generation_first_best": 28,
+          "evaluations_first_best_upper_bound": 1450,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 89,
+          "generation_first_best": 59,
+          "evaluations_first_best_upper_bound": 3000,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 89,
+          "generation_first_best": 34,
+          "evaluations_first_best_upper_bound": 3500,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 86,
+          "generation_first_best": 55,
+          "evaluations_first_best_upper_bound": 2800,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S029",
+            "S031",
+            "S037",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 59,
+          "evaluations_first_best_upper_bound": 3000,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 87,
+          "generation_first_best": 19,
+          "evaluations_first_best_upper_bound": 1000,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S039",
+            "S040",
+            "S043",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 89,
+          "generation_first_best": 39,
+          "evaluations_first_best_upper_bound": 4000,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 86,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 2600,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S039",
+            "S043",
+            "S046",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 88,
+          "generation_first_best": 103,
+          "evaluations_first_best_upper_bound": 5200,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 88,
+          "generation_first_best": 55,
+          "evaluations_first_best_upper_bound": 2800,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 88,
+          "generation_first_best": 17,
+          "evaluations_first_best_upper_bound": 1800,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 88,
+          "generation_first_best": 49,
+          "evaluations_first_best_upper_bound": 2500,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 88,
+          "generation_first_best": 55,
+          "evaluations_first_best_upper_bound": 2800,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 88,
+          "generation_first_best": 31,
+          "evaluations_first_best_upper_bound": 1600,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 89,
+          "generation_first_best": 55,
+          "evaluations_first_best_upper_bound": 5600,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 86,
+          "generation_first_best": 72,
+          "evaluations_first_best_upper_bound": 3650,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S039",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 242,
+          "evaluations_first_best_upper_bound": 12150,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 89,
+          "generation_first_best": 46,
+          "evaluations_first_best_upper_bound": 2350,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 88,
+          "generation_first_best": 33,
+          "evaluations_first_best_upper_bound": 3400,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 86,
+          "generation_first_best": 97,
+          "evaluations_first_best_upper_bound": 4900,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S048"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 89,
+          "generation_first_best": 46,
+          "evaluations_first_best_upper_bound": 2350,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "runs": [
+        {
+          "run": 1,
+          "fitness": 87,
+          "generation_first_best": 68,
+          "evaluations_first_best_upper_bound": 3450,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S031",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 2,
+          "fitness": 89,
+          "generation_first_best": 72,
+          "evaluations_first_best_upper_bound": 7300,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100
+        },
+        {
+          "run": 3,
+          "fitness": 88,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 2600,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050
+        },
+        {
+          "run": 4,
+          "fitness": 88,
+          "generation_first_best": 108,
+          "evaluations_first_best_upper_bound": 5450,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050
+        }
+      ]
+    }
+  ],
+  "note": "MILP uses scipy.optimize.milp only for analysis; no backend algorithm or API change"
+}

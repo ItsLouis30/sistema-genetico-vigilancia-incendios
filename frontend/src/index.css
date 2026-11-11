@@ -386,3 +386,40 @@ button:disabled { opacity: .46; cursor: not-allowed; }
 @media (max-width: 1050px) { .quick-config-fields { gap: 10px 8px; } }
 @media (max-width: 800px) { .insight-panel .coverage-hero { margin-top: 0; } .quick-config { margin-top: 0; } }
 @media (max-width: 700px) { .drawer-content { padding: 16px 14px 80px; } .scenario-drawer { width: 100vw; } }
+
+/* Lectura experimental: calidad, costo y trazabilidad antes de la tabla. */
+.experiment-context { margin: -2px 0 16px; color: var(--color-muted); font-size: 11px; line-height: 1.5; }
+.experiment-context span { padding: 0 5px; color: var(--color-line); }
+.experiment-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-bottom: 18px; padding: 17px 0; border-top: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); }
+.experiment-highlights > div { min-width: 0; padding: 0 20px; border-right: 1px solid var(--color-line); }
+.experiment-highlights > div:first-child { padding-left: 0; }
+.experiment-highlights > div:last-child { border-right: 0; }
+.experiment-highlights span { display: block; color: var(--color-muted); font-size: 10px; }
+.experiment-highlights strong { display: block; margin: 4px 0 2px; color: var(--color-ink); font-size: clamp(21px, 2.7vw, 33px); line-height: 1.18; font-weight: 730; font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+.experiment-highlights strong small { font-size: 12px; font-weight: 550; letter-spacing: 0; color: var(--color-muted); }
+.experiment-highlights p { margin: 0; color: var(--color-sage); font-size: 10px; }
+.experiment-interpretation { margin-bottom: 17px; padding-left: 13px; border-left: 2px solid var(--color-sage); }
+.experiment-interpretation h2 { margin: 0 0 6px; font-size: 12px; }
+.experiment-interpretation p { margin: 0; max-width: 105ch; color: var(--color-muted); font-size: 11px; line-height: 1.6; }
+.experiment-interpretation .experiment-references { margin-top: 5px; color: var(--color-slateblue); }
+.experiment-chart .panel-heading { flex-wrap: wrap; }
+.experiment-chart-controls { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.experiment-chart-controls button { padding: 5px 9px; border: 1px solid transparent; border-radius: 5px; background: transparent; color: var(--color-muted); font-size: 10px; }
+.experiment-chart-controls button.active { border-color: var(--color-line); background: var(--color-raised); color: var(--color-ink); }
+.experiment-chart-controls label { display: inline-flex; align-items: center; gap: 6px; margin-left: 8px; color: var(--color-muted); font-size: 10px; cursor: pointer; }
+.experiment-chart-controls input { accent-color: var(--color-sage); }
+.experiment-chart-note { margin: 4px 18px 14px; color: var(--color-muted); font-size: 10px; line-height: 1.6; }
+.experiment-table, .experiment-sites { margin-top: 14px; }
+.experiment-cell-note { display: block; margin-top: 3px; color: var(--color-muted); font-size: 9px; white-space: nowrap; }
+.experiment-site-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; padding: 16px 17px 9px; }
+.experiment-site-grid > div { min-width: 0; padding: 0 13px; border-right: 1px solid var(--color-line); }
+.experiment-site-grid > div:first-child { padding-left: 0; }
+.experiment-site-grid > div:last-child { border-right: 0; }
+.experiment-site-grid h3 { display: flex; align-items: center; gap: 7px; margin: 0 0 12px; font-size: 10px; font-weight: 700; }
+.experiment-site-grid h3 i { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+.experiment-site-grid > div > div { display: flex; flex-wrap: wrap; gap: 5px; }
+.experiment-site-grid span { padding: 4px 6px; border-radius: 4px; background: var(--color-raised); color: var(--color-muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+.experiment-site-grid span.common { color: var(--color-sage); }
+.experiment-caution { margin-top: 14px; }
+@media (max-width: 1050px) { .experiment-site-grid { grid-template-columns: 1fr 1fr; gap: 17px 0; } .experiment-site-grid > div:nth-child(2) { border-right: 0; } .experiment-site-grid > div:nth-child(3) { padding-left: 0; } }
+@media (max-width: 700px) { .experiment-highlights { grid-template-columns: 1fr; gap: 13px; } .experiment-highlights > div { padding: 0 0 11px; border-right: 0; border-bottom: 1px solid var(--color-line); } .experiment-highlights > div:last-child { border-bottom: 0; } .experiment-site-grid { grid-template-columns: 1fr; } .experiment-site-grid > div { padding: 0; border-right: 0; } }

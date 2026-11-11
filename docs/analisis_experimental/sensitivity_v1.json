@@ -1,0 +1,5577 @@
+{
+  "analysis_version": "sensitivity_v1",
+  "purpose": "exploratory_not_final_course_runs",
+  "scenario_id": "amazonas_minam_2024_cells10km_candidates60_v1",
+  "scenario_sha256": "bbb5026389c5d0ee5f32f7b550df5a202dc13a236f9851678667a6a1f54f705a",
+  "target_count": 129,
+  "candidate_count": 60,
+  "fitness_unit": "distinct_target_cells",
+  "note": "evaluations_first_best_upper_bound is end-of-generation count, not exact within-generation evaluation; greedy evaluation counts marginal gains",
+  "rows": [
+    {
+      "k": 2,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 9,
+        "coverage_pct": 6.976744186046512,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S005",
+          "S012"
+        ],
+        "evaluations_total": 119,
+        "elapsed_seconds": 0.0005642999999508902
+      },
+      "random_50": {
+        "fitness": 7,
+        "coverage_pct": 5.426356589147287,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S006",
+          "S038"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001063000000158354
+      },
+      "exact": {
+        "fitness": 9,
+        "coverage_pct": 6.976744186046512,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S005",
+          "S012"
+        ],
+        "evaluations_total": 1770,
+        "elapsed_seconds": 0.016651899999942543
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 9,
+          "coverage_pct": 6.976744186046512,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S012",
+            "S052"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1349936000001435,
+          "generation_first_best": 3,
+          "evaluations_first_best_upper_bound": 200,
+          "initial_best_fitness": 7,
+          "initial_mean_fitness": 5.36,
+          "final_mean_fitness": 7.42
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 9,
+          "coverage_pct": 6.976744186046512,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S012",
+            "S047"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26411240000015823,
+          "generation_first_best": 2,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 8,
+          "initial_mean_fitness": 5.49,
+          "final_mean_fitness": 8.02
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 9,
+          "coverage_pct": 6.976744186046512,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S012",
+            "S030"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13706169999977647,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 350,
+          "initial_best_fitness": 7,
+          "initial_mean_fitness": 5.36,
+          "final_mean_fitness": 6.34
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 9,
+          "coverage_pct": 6.976744186046512,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S012",
+            "S052"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39492440000003626,
+          "generation_first_best": 3,
+          "evaluations_first_best_upper_bound": 200,
+          "initial_best_fitness": 7,
+          "initial_mean_fitness": 5.36,
+          "final_mean_fitness": 7.56
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 13,
+        "coverage_pct": 10.077519379844961,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S012"
+        ],
+        "evaluations_total": 177,
+        "elapsed_seconds": 0.0005821999998261163
+      },
+      "random_50": {
+        "fitness": 11,
+        "coverage_pct": 8.527131782945736,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S010",
+          "S017",
+          "S030"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0010969999998451385
+      },
+      "exact": {
+        "fitness": 13,
+        "coverage_pct": 10.077519379844961,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S012"
+        ],
+        "evaluations_total": 34220,
+        "elapsed_seconds": 0.3321365000001606
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 13,
+          "coverage_pct": 10.077519379844961,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S006",
+            "S012",
+            "S031"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13740869999992356,
+          "generation_first_best": 1,
+          "evaluations_first_best_upper_bound": 100,
+          "initial_best_fitness": 11,
+          "initial_mean_fitness": 8.14,
+          "final_mean_fitness": 11.34
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 13,
+          "coverage_pct": 10.077519379844961,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S006",
+            "S012",
+            "S047"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2645980999996027,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 12,
+          "initial_mean_fitness": 8.18,
+          "final_mean_fitness": 11.38
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 13,
+          "coverage_pct": 10.077519379844961,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S021"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.135461899999882,
+          "generation_first_best": 2,
+          "evaluations_first_best_upper_bound": 150,
+          "initial_best_fitness": 11,
+          "initial_mean_fitness": 8.14,
+          "final_mean_fitness": 9.68
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 13,
+          "coverage_pct": 10.077519379844961,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S006",
+            "S012",
+            "S031"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39501849999987826,
+          "generation_first_best": 1,
+          "evaluations_first_best_upper_bound": 100,
+          "initial_best_fitness": 11,
+          "initial_mean_fitness": 8.14,
+          "final_mean_fitness": 11.48
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 17,
+        "coverage_pct": 13.178294573643411,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S012"
+        ],
+        "evaluations_total": 234,
+        "elapsed_seconds": 0.0005812999997942825
+      },
+      "random_50": {
+        "fitness": 14,
+        "coverage_pct": 10.852713178294573,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S010",
+          "S017",
+          "S030",
+          "S042"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001135700000304496
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S010",
+            "S012",
+            "S031",
+            "S033"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13168050000012954,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 250,
+          "initial_best_fitness": 14,
+          "initial_mean_fitness": 10.82,
+          "final_mean_fitness": 15.88
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S047",
+            "S052"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27070709999998144,
+          "generation_first_best": 3,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 15,
+          "initial_mean_fitness": 10.99,
+          "final_mean_fitness": 15.2
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S006",
+            "S012",
+            "S023",
+            "S032"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13620609999998123,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 350,
+          "initial_best_fitness": 14,
+          "initial_mean_fitness": 10.82,
+          "final_mean_fitness": 13.44
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S010",
+            "S012",
+            "S031",
+            "S033"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3938773999998375,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 250,
+          "initial_best_fitness": 14,
+          "initial_mean_fitness": 10.82,
+          "final_mean_fitness": 14.96
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 21,
+        "coverage_pct": 16.27906976744186,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S012",
+          "S021"
+        ],
+        "evaluations_total": 290,
+        "elapsed_seconds": 0.0006303000000116299
+      },
+      "random_50": {
+        "fitness": 17,
+        "coverage_pct": 13.178294573643411,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S006",
+          "S007",
+          "S023",
+          "S025",
+          "S055"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011631999996097875
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 21,
+          "coverage_pct": 16.27906976744186,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S012",
+            "S021",
+            "S032",
+            "S033",
+            "S034"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1343511000000035,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 17,
+          "initial_mean_fitness": 13.42,
+          "final_mean_fitness": 19.1
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 21,
+          "coverage_pct": 16.27906976744186,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S005",
+            "S006",
+            "S010",
+            "S012",
+            "S047"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27457479999975476,
+          "generation_first_best": 3,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 17,
+          "initial_mean_fitness": 13.65,
+          "final_mean_fitness": 18.71
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 21,
+          "coverage_pct": 16.27906976744186,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S023",
+            "S034",
+            "S047"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1347915000001194,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 350,
+          "initial_best_fitness": 17,
+          "initial_mean_fitness": 13.42,
+          "final_mean_fitness": 16.84
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 21,
+          "coverage_pct": 16.27906976744186,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S012",
+            "S021",
+            "S032",
+            "S033",
+            "S034"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39572039999984554,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 17,
+          "initial_mean_fitness": 13.42,
+          "final_mean_fitness": 18.98
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 25,
+        "coverage_pct": 19.37984496124031,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S012",
+          "S021",
+          "S023"
+        ],
+        "evaluations_total": 345,
+        "elapsed_seconds": 0.0006481000000349013
+      },
+      "random_50": {
+        "fitness": 19,
+        "coverage_pct": 14.728682170542635,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S009",
+          "S010",
+          "S016",
+          "S017",
+          "S036",
+          "S048"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.00118190000011964
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S010",
+            "S012",
+            "S031",
+            "S034",
+            "S036",
+            "S047"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1318169000001035,
+          "generation_first_best": 10,
+          "evaluations_first_best_upper_bound": 550,
+          "initial_best_fitness": 19,
+          "initial_mean_fitness": 16.08,
+          "final_mean_fitness": 23.12
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S005",
+            "S006",
+            "S012",
+            "S023",
+            "S033",
+            "S052"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27147699999977704,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 22,
+          "initial_mean_fitness": 16.23,
+          "final_mean_fitness": 22.74
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S005",
+            "S010",
+            "S012",
+            "S023",
+            "S030",
+            "S034"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13545830000020942,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 19,
+          "initial_mean_fitness": 16.08,
+          "final_mean_fitness": 20.76
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S010",
+            "S012",
+            "S031",
+            "S034",
+            "S036",
+            "S047"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39618509999991147,
+          "generation_first_best": 10,
+          "evaluations_first_best_upper_bound": 550,
+          "initial_best_fitness": 19,
+          "initial_mean_fitness": 16.08,
+          "final_mean_fitness": 22.84
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 29,
+        "coverage_pct": 22.48062015503876,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S012",
+          "S021",
+          "S023",
+          "S031"
+        ],
+        "evaluations_total": 399,
+        "elapsed_seconds": 0.0006720000001223525
+      },
+      "random_50": {
+        "fitness": 23,
+        "coverage_pct": 17.829457364341085,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S010",
+          "S017",
+          "S026",
+          "S030",
+          "S032",
+          "S042",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012138000001868932
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 29,
+          "coverage_pct": 22.48062015503876,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S030",
+            "S032",
+            "S033",
+            "S036",
+            "S052"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13335910000023432,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 23,
+          "initial_mean_fitness": 18.74,
+          "final_mean_fitness": 27.36
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 29,
+          "coverage_pct": 22.48062015503876,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S023",
+            "S033",
+            "S036",
+            "S047",
+            "S052"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2750109000003249,
+          "generation_first_best": 7,
+          "evaluations_first_best_upper_bound": 800,
+          "initial_best_fitness": 24,
+          "initial_mean_fitness": 18.67,
+          "final_mean_fitness": 26.29
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 29,
+          "coverage_pct": 22.48062015503876,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S006",
+            "S010",
+            "S012",
+            "S030",
+            "S034",
+            "S036",
+            "S052"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.140106900000319,
+          "generation_first_best": 26,
+          "evaluations_first_best_upper_bound": 1350,
+          "initial_best_fitness": 23,
+          "initial_mean_fitness": 18.74,
+          "final_mean_fitness": 23.06
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 29,
+          "coverage_pct": 22.48062015503876,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S005",
+            "S012",
+            "S030",
+            "S032",
+            "S033",
+            "S036",
+            "S052"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4086910999999418,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 23,
+          "initial_mean_fitness": 18.74,
+          "final_mean_fitness": 26.86
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "radius_km": 10,
+      "reachable_target_upper_bound": 128,
+      "greedy": {
+        "fitness": 33,
+        "coverage_pct": 25.58139534883721,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S012",
+          "S021",
+          "S023",
+          "S031",
+          "S032"
+        ],
+        "evaluations_total": 452,
+        "elapsed_seconds": 0.0015635999998266925
+      },
+      "random_50": {
+        "fitness": 26,
+        "coverage_pct": 20.155038759689923,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S001",
+          "S017",
+          "S030",
+          "S034",
+          "S036",
+          "S044",
+          "S047",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0016209999998864077
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S010",
+            "S012",
+            "S031",
+            "S033",
+            "S034",
+            "S036",
+            "S047"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1421811999998681,
+          "generation_first_best": 11,
+          "evaluations_first_best_upper_bound": 600,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 21.58,
+          "final_mean_fitness": 30.9
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S006",
+            "S012",
+            "S023",
+            "S030",
+            "S031",
+            "S033",
+            "S052"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.276689400000123,
+          "generation_first_best": 13,
+          "evaluations_first_best_upper_bound": 1400,
+          "initial_best_fitness": 28,
+          "initial_mean_fitness": 21.35,
+          "final_mean_fitness": 29.97
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S010",
+            "S012",
+            "S021",
+            "S023",
+            "S032",
+            "S033",
+            "S036"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.14083240000036312,
+          "generation_first_best": 28,
+          "evaluations_first_best_upper_bound": 1450,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 21.58,
+          "final_mean_fitness": 27.08
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S010",
+            "S012",
+            "S031",
+            "S033",
+            "S034",
+            "S036",
+            "S047"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4065605000000687,
+          "generation_first_best": 11,
+          "evaluations_first_best_upper_bound": 600,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 21.58,
+          "final_mean_fitness": 30.36
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 17,
+        "coverage_pct": 13.178294573643411,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S012",
+          "S029"
+        ],
+        "evaluations_total": 119,
+        "elapsed_seconds": 0.0005571000001509674
+      },
+      "random_50": {
+        "fitness": 15,
+        "coverage_pct": 11.627906976744185,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S052",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001063000000158354
+      },
+      "exact": {
+        "fitness": 17,
+        "coverage_pct": 13.178294573643411,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S012",
+          "S029"
+        ],
+        "evaluations_total": 1770,
+        "elapsed_seconds": 0.016818699999930686
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S045",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13132369999993898,
+          "generation_first_best": 1,
+          "evaluations_first_best_upper_bound": 100,
+          "initial_best_fitness": 15,
+          "initial_mean_fitness": 10.48,
+          "final_mean_fitness": 14.9
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2656421000001501,
+          "generation_first_best": 1,
+          "evaluations_first_best_upper_bound": 200,
+          "initial_best_fitness": 15,
+          "initial_mean_fitness": 10.7,
+          "final_mean_fitness": 14.2
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S029",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13391189999993003,
+          "generation_first_best": 2,
+          "evaluations_first_best_upper_bound": 150,
+          "initial_best_fitness": 15,
+          "initial_mean_fitness": 10.48,
+          "final_mean_fitness": 12.14
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 17,
+          "coverage_pct": 13.178294573643411,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S045",
+            "S057"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3881765999999516,
+          "generation_first_best": 1,
+          "evaluations_first_best_upper_bound": 100,
+          "initial_best_fitness": 15,
+          "initial_mean_fitness": 10.48,
+          "final_mean_fitness": 13.54
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 25,
+        "coverage_pct": 19.37984496124031,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S012",
+          "S029",
+          "S040"
+        ],
+        "evaluations_total": 177,
+        "elapsed_seconds": 0.0005860999999640626
+      },
+      "random_50": {
+        "fitness": 21,
+        "coverage_pct": 16.27906976744186,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S014",
+          "S021",
+          "S046"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0010981999998875835
+      },
+      "exact": {
+        "fitness": 25,
+        "coverage_pct": 19.37984496124031,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S012",
+          "S029",
+          "S040"
+        ],
+        "evaluations_total": 34220,
+        "elapsed_seconds": 0.3314894000000095
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S036",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1308708999999908,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 21,
+          "initial_mean_fitness": 15.82,
+          "final_mean_fitness": 22.16
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S012",
+            "S045",
+            "S057"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26574140000002444,
+          "generation_first_best": 2,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 22,
+          "initial_mean_fitness": 15.9,
+          "final_mean_fitness": 21.5
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S040",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13524710000001505,
+          "generation_first_best": 7,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 21,
+          "initial_mean_fitness": 15.82,
+          "final_mean_fitness": 19.28
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 25,
+          "coverage_pct": 19.37984496124031,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S036",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38742690000026414,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 21,
+          "initial_mean_fitness": 15.82,
+          "final_mean_fitness": 21.22
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 32,
+        "coverage_pct": 24.8062015503876,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S012",
+          "S017",
+          "S029",
+          "S040"
+        ],
+        "evaluations_total": 234,
+        "elapsed_seconds": 0.0006202999998095038
+      },
+      "random_50": {
+        "fitness": 28,
+        "coverage_pct": 21.705426356589147,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S017",
+          "S034",
+          "S036",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011507999997775187
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S036",
+            "S040",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12950649999993402,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 750,
+          "initial_best_fitness": 28,
+          "initial_mean_fitness": 20.42,
+          "final_mean_fitness": 28.88
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S012",
+            "S036",
+            "S040",
+            "S047"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2670023000000583,
+          "generation_first_best": 21,
+          "evaluations_first_best_upper_bound": 2200,
+          "initial_best_fitness": 28,
+          "initial_mean_fitness": 21.05,
+          "final_mean_fitness": 28.71
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 32,
+          "coverage_pct": 24.8062015503876,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S045",
+            "S052",
+            "S056",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13710700000001452,
+          "generation_first_best": 18,
+          "evaluations_first_best_upper_bound": 950,
+          "initial_best_fitness": 28,
+          "initial_mean_fitness": 20.42,
+          "final_mean_fitness": 24.78
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 33,
+          "coverage_pct": 25.58139534883721,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S036",
+            "S040",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3955654000001232,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 750,
+          "initial_best_fitness": 28,
+          "initial_mean_fitness": 20.42,
+          "final_mean_fitness": 28.24
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 39,
+        "coverage_pct": 30.232558139534884,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S012",
+          "S017",
+          "S029",
+          "S034",
+          "S040"
+        ],
+        "evaluations_total": 290,
+        "elapsed_seconds": 0.0006316999997579842
+      },
+      "random_50": {
+        "fitness": 32,
+        "coverage_pct": 24.8062015503876,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S006",
+          "S016",
+          "S037",
+          "S047",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011773000001085165
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 40,
+          "coverage_pct": 31.007751937984494,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13483129999985977,
+          "generation_first_best": 75,
+          "evaluations_first_best_upper_bound": 3800,
+          "initial_best_fitness": 32,
+          "initial_mean_fitness": 25.1,
+          "final_mean_fitness": 35.4
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 40,
+          "coverage_pct": 31.007751937984494,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S012",
+            "S036",
+            "S040",
+            "S047",
+            "S052"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2698233999999502,
+          "generation_first_best": 12,
+          "evaluations_first_best_upper_bound": 1300,
+          "initial_best_fitness": 35,
+          "initial_mean_fitness": 26.0,
+          "final_mean_fitness": 33.88
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 40,
+          "coverage_pct": 31.007751937984494,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S012",
+            "S036",
+            "S040",
+            "S047",
+            "S052"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13520199999993565,
+          "generation_first_best": 18,
+          "evaluations_first_best_upper_bound": 950,
+          "initial_best_fitness": 32,
+          "initial_mean_fitness": 25.1,
+          "final_mean_fitness": 29.92
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 40,
+          "coverage_pct": 31.007751937984494,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39402130000007674,
+          "generation_first_best": 75,
+          "evaluations_first_best_upper_bound": 3800,
+          "initial_best_fitness": 32,
+          "initial_mean_fitness": 25.1,
+          "final_mean_fitness": 35.62
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 46,
+        "coverage_pct": 35.65891472868217,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S012",
+          "S017",
+          "S029",
+          "S034",
+          "S040",
+          "S052"
+        ],
+        "evaluations_total": 345,
+        "elapsed_seconds": 0.0006676000002698856
+      },
+      "random_50": {
+        "fitness": 40,
+        "coverage_pct": 31.007751937984494,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S001",
+          "S017",
+          "S036",
+          "S044",
+          "S047",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012038999998367217
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 47,
+          "coverage_pct": 36.434108527131784,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13370160000022224,
+          "generation_first_best": 13,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 40,
+          "initial_mean_fitness": 30.2,
+          "final_mean_fitness": 42.1
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 46,
+          "coverage_pct": 35.65891472868217,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S006",
+            "S045",
+            "S052",
+            "S056",
+            "S057",
+            "S058"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2703131999996913,
+          "generation_first_best": 30,
+          "evaluations_first_best_upper_bound": 3100,
+          "initial_best_fitness": 40,
+          "initial_mean_fitness": 30.73,
+          "final_mean_fitness": 39.64
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 47,
+          "coverage_pct": 36.434108527131784,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13583939999989525,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 2600,
+          "initial_best_fitness": 40,
+          "initial_mean_fitness": 30.2,
+          "final_mean_fitness": 37.36
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 47,
+          "coverage_pct": 36.434108527131784,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39356180000004315,
+          "generation_first_best": 13,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 40,
+          "initial_mean_fitness": 30.2,
+          "final_mean_fitness": 42.52
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 52,
+        "coverage_pct": 40.310077519379846,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S012",
+          "S017",
+          "S029",
+          "S034",
+          "S040",
+          "S052",
+          "S060"
+        ],
+        "evaluations_total": 399,
+        "elapsed_seconds": 0.0007100000002537854
+      },
+      "random_50": {
+        "fitness": 44,
+        "coverage_pct": 34.10852713178294,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S013",
+          "S020",
+          "S026",
+          "S043",
+          "S045",
+          "S046",
+          "S047"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012335000001257868
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 53,
+          "coverage_pct": 41.08527131782946,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S006",
+            "S020",
+            "S034",
+            "S045",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1350511999999071,
+          "generation_first_best": 13,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 44,
+          "initial_mean_fitness": 35.12,
+          "final_mean_fitness": 47.52
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 53,
+          "coverage_pct": 41.08527131782946,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S040",
+            "S045",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2741273000001456,
+          "generation_first_best": 27,
+          "evaluations_first_best_upper_bound": 2800,
+          "initial_best_fitness": 44,
+          "initial_mean_fitness": 35.15,
+          "final_mean_fitness": 46.82
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 53,
+          "coverage_pct": 41.08527131782946,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S012",
+            "S034",
+            "S036",
+            "S040",
+            "S047",
+            "S052",
+            "S053"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13578529999995226,
+          "generation_first_best": 39,
+          "evaluations_first_best_upper_bound": 2000,
+          "initial_best_fitness": 44,
+          "initial_mean_fitness": 35.12,
+          "final_mean_fitness": 39.92
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 53,
+          "coverage_pct": 41.08527131782946,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S006",
+            "S020",
+            "S034",
+            "S045",
+            "S047",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4023986000001969,
+          "generation_first_best": 13,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 44,
+          "initial_mean_fitness": 35.12,
+          "final_mean_fitness": 46.16
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "radius_km": 15,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 57,
+        "coverage_pct": 44.18604651162791,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S004",
+          "S012",
+          "S017",
+          "S029",
+          "S034",
+          "S040",
+          "S052",
+          "S060"
+        ],
+        "evaluations_total": 452,
+        "elapsed_seconds": 0.0007174000002123648
+      },
+      "random_50": {
+        "fitness": 47,
+        "coverage_pct": 36.434108527131784,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S001",
+          "S017",
+          "S030",
+          "S034",
+          "S036",
+          "S044",
+          "S047",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001244099999894388
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 59,
+          "coverage_pct": 45.736434108527135,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S006",
+            "S034",
+            "S036",
+            "S045",
+            "S047",
+            "S052",
+            "S053",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13560869999992065,
+          "generation_first_best": 33,
+          "evaluations_first_best_upper_bound": 1700,
+          "initial_best_fitness": 47,
+          "initial_mean_fitness": 38.98,
+          "final_mean_fitness": 52.48
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 59,
+          "coverage_pct": 45.736434108527135,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S006",
+            "S012",
+            "S034",
+            "S043",
+            "S045",
+            "S052",
+            "S057",
+            "S058"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27865490000021964,
+          "generation_first_best": 57,
+          "evaluations_first_best_upper_bound": 5800,
+          "initial_best_fitness": 51,
+          "initial_mean_fitness": 39.56,
+          "final_mean_fitness": 51.73
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 58,
+          "coverage_pct": 44.96124031007752,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S012",
+            "S016",
+            "S033",
+            "S034",
+            "S036",
+            "S040",
+            "S047",
+            "S052"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.14182889999983672,
+          "generation_first_best": 80,
+          "evaluations_first_best_upper_bound": 4050,
+          "initial_best_fitness": 47,
+          "initial_mean_fitness": 38.98,
+          "final_mean_fitness": 47.08
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 59,
+          "coverage_pct": 45.736434108527135,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S006",
+            "S034",
+            "S036",
+            "S045",
+            "S047",
+            "S052",
+            "S053",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.40904920000002676,
+          "generation_first_best": 33,
+          "evaluations_first_best_upper_bound": 1700,
+          "initial_best_fitness": 47,
+          "initial_mean_fitness": 38.98,
+          "final_mean_fitness": 52.96
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 32,
+        "coverage_pct": 24.8062015503876,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 119,
+        "elapsed_seconds": 0.0006500999998024781
+      },
+      "random_50": {
+        "fitness": 26,
+        "coverage_pct": 20.155038759689923,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S033",
+          "S039"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0010926999998446263
+      },
+      "exact": {
+        "fitness": 32,
+        "coverage_pct": 24.8062015503876,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 1770,
+        "elapsed_seconds": 0.016315899999881367
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 32,
+          "coverage_pct": 24.8062015503876,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12895479999997406,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 17.24,
+          "final_mean_fitness": 26.0
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 32,
+          "coverage_pct": 24.8062015503876,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2641045000000304,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 17.77,
+          "final_mean_fitness": 25.22
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 32,
+          "coverage_pct": 24.8062015503876,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13568220000024667,
+          "generation_first_best": 23,
+          "evaluations_first_best_upper_bound": 1200,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 17.24,
+          "final_mean_fitness": 23.16
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 32,
+          "coverage_pct": 24.8062015503876,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38571330000013404,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 26,
+          "initial_mean_fitness": 17.24,
+          "final_mean_fitness": 26.1
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 45,
+        "coverage_pct": 34.883720930232556,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 177,
+        "elapsed_seconds": 0.0006063000000722241
+      },
+      "random_50": {
+        "fitness": 34,
+        "coverage_pct": 26.356589147286822,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S037",
+          "S057",
+          "S059"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011659999995572434
+      },
+      "exact": {
+        "fitness": 45,
+        "coverage_pct": 34.883720930232556,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 34220,
+        "elapsed_seconds": 0.3306763000000501
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 45,
+          "coverage_pct": 34.883720930232556,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13028050000002622,
+          "generation_first_best": 15,
+          "evaluations_first_best_upper_bound": 800,
+          "initial_best_fitness": 34,
+          "initial_mean_fitness": 25.26,
+          "final_mean_fitness": 37.7
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 45,
+          "coverage_pct": 34.883720930232556,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2636248000003434,
+          "generation_first_best": 8,
+          "evaluations_first_best_upper_bound": 900,
+          "initial_best_fitness": 42,
+          "initial_mean_fitness": 25.89,
+          "final_mean_fitness": 37.64
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 45,
+          "coverage_pct": 34.883720930232556,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.16241869999976188,
+          "generation_first_best": 26,
+          "evaluations_first_best_upper_bound": 1350,
+          "initial_best_fitness": 34,
+          "initial_mean_fitness": 25.26,
+          "final_mean_fitness": 32.84
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 45,
+          "coverage_pct": 34.883720930232556,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4018735999998171,
+          "generation_first_best": 15,
+          "evaluations_first_best_upper_bound": 800,
+          "initial_best_fitness": 34,
+          "initial_mean_fitness": 25.26,
+          "final_mean_fitness": 39.52
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 57,
+        "coverage_pct": 44.18604651162791,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S023",
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 234,
+        "elapsed_seconds": 0.0006490999999186897
+      },
+      "random_50": {
+        "fitness": 48,
+        "coverage_pct": 37.2093023255814,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S017",
+          "S034",
+          "S036",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001494000000093365
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 57,
+          "coverage_pct": 44.18604651162791,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S023",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.130225800000062,
+          "generation_first_best": 7,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 48,
+          "initial_mean_fitness": 32.84,
+          "final_mean_fitness": 48.2
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 57,
+          "coverage_pct": 44.18604651162791,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2676499999997759,
+          "generation_first_best": 10,
+          "evaluations_first_best_upper_bound": 1100,
+          "initial_best_fitness": 48,
+          "initial_mean_fitness": 33.95,
+          "final_mean_fitness": 48.03
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 56,
+          "coverage_pct": 43.41085271317829,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S056",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1369579999995949,
+          "generation_first_best": 15,
+          "evaluations_first_best_upper_bound": 800,
+          "initial_best_fitness": 48,
+          "initial_mean_fitness": 32.84,
+          "final_mean_fitness": 40.8
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 57,
+          "coverage_pct": 44.18604651162791,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S023",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39320379999981014,
+          "generation_first_best": 7,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 48,
+          "initial_mean_fitness": 32.84,
+          "final_mean_fitness": 50.1
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 69,
+        "coverage_pct": 53.48837209302326,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S023",
+          "S034",
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 290,
+        "elapsed_seconds": 0.0006719999996676052
+      },
+      "random_50": {
+        "fitness": 51,
+        "coverage_pct": 39.53488372093023,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S020",
+          "S033",
+          "S041",
+          "S054",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011915999998564075
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 69,
+          "coverage_pct": 53.48837209302326,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13093810000009398,
+          "generation_first_best": 17,
+          "evaluations_first_best_upper_bound": 900,
+          "initial_best_fitness": 51,
+          "initial_mean_fitness": 40.0,
+          "final_mean_fitness": 59.48
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 69,
+          "coverage_pct": 53.48837209302326,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26577439999982744,
+          "generation_first_best": 8,
+          "evaluations_first_best_upper_bound": 900,
+          "initial_best_fitness": 56,
+          "initial_mean_fitness": 41.37,
+          "final_mean_fitness": 58.07
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 68,
+          "coverage_pct": 52.713178294573645,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13424469999972644,
+          "generation_first_best": 74,
+          "evaluations_first_best_upper_bound": 3750,
+          "initial_best_fitness": 51,
+          "initial_mean_fitness": 40.0,
+          "final_mean_fitness": 50.22
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 69,
+          "coverage_pct": 53.48837209302326,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3922397000001183,
+          "generation_first_best": 17,
+          "evaluations_first_best_upper_bound": 900,
+          "initial_best_fitness": 51,
+          "initial_mean_fitness": 40.0,
+          "final_mean_fitness": 59.38
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 79,
+        "coverage_pct": 61.24031007751938,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S023",
+          "S034",
+          "S037",
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 345,
+        "elapsed_seconds": 0.0007488999999623047
+      },
+      "random_50": {
+        "fitness": 63,
+        "coverage_pct": 48.83720930232558,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S009",
+          "S031",
+          "S035",
+          "S043",
+          "S050",
+          "S058"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012334000002738321
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 80,
+          "coverage_pct": 62.01550387596899,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1313466999999946,
+          "generation_first_best": 56,
+          "evaluations_first_best_upper_bound": 2850,
+          "initial_best_fitness": 63,
+          "initial_mean_fitness": 47.0,
+          "final_mean_fitness": 69.66
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 80,
+          "coverage_pct": 62.01550387596899,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2662086000000272,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 5200,
+          "initial_best_fitness": 63,
+          "initial_mean_fitness": 48.05,
+          "final_mean_fitness": 66.25
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 79,
+          "coverage_pct": 61.24031007751938,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13710390000005646,
+          "generation_first_best": 90,
+          "evaluations_first_best_upper_bound": 4550,
+          "initial_best_fitness": 63,
+          "initial_mean_fitness": 47.0,
+          "final_mean_fitness": 59.32
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 80,
+          "coverage_pct": 62.01550387596899,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39830110000002605,
+          "generation_first_best": 56,
+          "evaluations_first_best_upper_bound": 2850,
+          "initial_best_fitness": 63,
+          "initial_mean_fitness": 47.0,
+          "final_mean_fitness": 70.38
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 88,
+        "coverage_pct": 68.21705426356588,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S023",
+          "S030",
+          "S034",
+          "S037",
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 399,
+        "elapsed_seconds": 0.0009961000000657805
+      },
+      "random_50": {
+        "fitness": 69,
+        "coverage_pct": 53.48837209302326,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S014",
+          "S028",
+          "S034",
+          "S035",
+          "S039",
+          "S049",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0017194000001836685
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 88,
+          "coverage_pct": 68.21705426356588,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1307798000002549,
+          "generation_first_best": 65,
+          "evaluations_first_best_upper_bound": 3300,
+          "initial_best_fitness": 69,
+          "initial_mean_fitness": 53.68,
+          "final_mean_fitness": 77.82
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 89,
+          "coverage_pct": 68.9922480620155,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26907189999974435,
+          "generation_first_best": 55,
+          "evaluations_first_best_upper_bound": 5600,
+          "initial_best_fitness": 69,
+          "initial_mean_fitness": 54.37,
+          "final_mean_fitness": 75.31
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 86,
+          "coverage_pct": 66.66666666666667,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S017",
+            "S029",
+            "S031",
+            "S037",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13453759999993053,
+          "generation_first_best": 38,
+          "evaluations_first_best_upper_bound": 1950,
+          "initial_best_fitness": 69,
+          "initial_mean_fitness": 53.68,
+          "final_mean_fitness": 64.74
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 88,
+          "coverage_pct": 68.21705426356588,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4048771999996461,
+          "generation_first_best": 65,
+          "evaluations_first_best_upper_bound": 3300,
+          "initial_best_fitness": 69,
+          "initial_mean_fitness": 53.68,
+          "final_mean_fitness": 76.94
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "radius_km": 20,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 96,
+        "coverage_pct": 74.4186046511628,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S004",
+          "S023",
+          "S030",
+          "S034",
+          "S037",
+          "S039",
+          "S043",
+          "S056"
+        ],
+        "evaluations_total": 452,
+        "elapsed_seconds": 0.001268900000013673
+      },
+      "random_50": {
+        "fitness": 74,
+        "coverage_pct": 57.36434108527132,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S001",
+          "S017",
+          "S019",
+          "S025",
+          "S030",
+          "S051",
+          "S056",
+          "S060"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0013061999998171814
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 96,
+          "coverage_pct": 74.4186046511628,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1340531999999257,
+          "generation_first_best": 46,
+          "evaluations_first_best_upper_bound": 2350,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 58.46,
+          "final_mean_fitness": 85.72
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 97,
+          "coverage_pct": 75.1937984496124,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27153439999983675,
+          "generation_first_best": 22,
+          "evaluations_first_best_upper_bound": 2300,
+          "initial_best_fitness": 79,
+          "initial_mean_fitness": 60.3,
+          "final_mean_fitness": 82.59
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 94,
+          "coverage_pct": 72.86821705426357,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S015",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1371054000001095,
+          "generation_first_best": 63,
+          "evaluations_first_best_upper_bound": 3200,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 58.46,
+          "final_mean_fitness": 72.34
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 96,
+          "coverage_pct": 74.4186046511628,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39741589999994176,
+          "generation_first_best": 46,
+          "evaluations_first_best_upper_bound": 2350,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 58.46,
+          "final_mean_fitness": 84.62
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 41,
+        "coverage_pct": 31.782945736434108,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S034",
+          "S057"
+        ],
+        "evaluations_total": 119,
+        "elapsed_seconds": 0.0006238000005396316
+      },
+      "random_50": {
+        "fitness": 38,
+        "coverage_pct": 29.45736434108527,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S028",
+          "S045"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001113700000132667
+      },
+      "exact": {
+        "fitness": 43,
+        "coverage_pct": 33.333333333333336,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S036",
+          "S054"
+        ],
+        "evaluations_total": 1770,
+        "elapsed_seconds": 0.016894599999432103
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 43,
+          "coverage_pct": 33.333333333333336,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13468460000058258,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 250,
+          "initial_best_fitness": 38,
+          "initial_mean_fitness": 25.58,
+          "final_mean_fitness": 35.86
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 43,
+          "coverage_pct": 33.333333333333336,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.28299320000041917,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 40,
+          "initial_mean_fitness": 26.1,
+          "final_mean_fitness": 35.26
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 43,
+          "coverage_pct": 33.333333333333336,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13761109999995824,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 300,
+          "initial_best_fitness": 38,
+          "initial_mean_fitness": 25.58,
+          "final_mean_fitness": 29.6
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 43,
+          "coverage_pct": 33.333333333333336,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4090204999993148,
+          "generation_first_best": 4,
+          "evaluations_first_best_upper_bound": 250,
+          "initial_best_fitness": 38,
+          "initial_mean_fitness": 25.58,
+          "final_mean_fitness": 34.92
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 59,
+        "coverage_pct": 45.736434108527135,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 177,
+        "elapsed_seconds": 0.0006532999996125
+      },
+      "random_50": {
+        "fitness": 50,
+        "coverage_pct": 38.75968992248062,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S006",
+          "S019",
+          "S036"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011757000002035056
+      },
+      "exact": {
+        "fitness": 61,
+        "coverage_pct": 47.286821705426355,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S034",
+          "S036",
+          "S054"
+        ],
+        "evaluations_total": 34220,
+        "elapsed_seconds": 0.3293541000002733
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 61,
+          "coverage_pct": 47.286821705426355,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13364270000056422,
+          "generation_first_best": 22,
+          "evaluations_first_best_upper_bound": 1150,
+          "initial_best_fitness": 50,
+          "initial_mean_fitness": 36.08,
+          "final_mean_fitness": 52.78
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 61,
+          "coverage_pct": 47.286821705426355,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26513059999979305,
+          "generation_first_best": 6,
+          "evaluations_first_best_upper_bound": 700,
+          "initial_best_fitness": 56,
+          "initial_mean_fitness": 37.1,
+          "final_mean_fitness": 49.59
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 61,
+          "coverage_pct": 47.286821705426355,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13577249999980268,
+          "generation_first_best": 24,
+          "evaluations_first_best_upper_bound": 1250,
+          "initial_best_fitness": 50,
+          "initial_mean_fitness": 36.08,
+          "final_mean_fitness": 43.9
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 61,
+          "coverage_pct": 47.286821705426355,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S034",
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39337150000028487,
+          "generation_first_best": 22,
+          "evaluations_first_best_upper_bound": 1150,
+          "initial_best_fitness": 50,
+          "initial_mean_fitness": 36.08,
+          "final_mean_fitness": 51.86
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 74,
+        "coverage_pct": 57.36434108527132,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S026",
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 234,
+        "elapsed_seconds": 0.0006857999997009756
+      },
+      "random_50": {
+        "fitness": 66,
+        "coverage_pct": 51.16279069767442,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S017",
+          "S034",
+          "S036",
+          "S056"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0011955999998463085
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 78,
+          "coverage_pct": 60.46511627906977,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S026",
+            "S034",
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13542450000022654,
+          "generation_first_best": 10,
+          "evaluations_first_best_upper_bound": 550,
+          "initial_best_fitness": 66,
+          "initial_mean_fitness": 46.1,
+          "final_mean_fitness": 63.18
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 78,
+          "coverage_pct": 60.46511627906977,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S026",
+            "S034",
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27050860000053945,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 1500,
+          "initial_best_fitness": 66,
+          "initial_mean_fitness": 47.26,
+          "final_mean_fitness": 62.2
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 75,
+          "coverage_pct": 58.13953488372093,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S045",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1343235000003915,
+          "generation_first_best": 43,
+          "evaluations_first_best_upper_bound": 2200,
+          "initial_best_fitness": 66,
+          "initial_mean_fitness": 46.1,
+          "final_mean_fitness": 57.12
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 78,
+          "coverage_pct": 60.46511627906977,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S026",
+            "S034",
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39361709999957384,
+          "generation_first_best": 10,
+          "evaluations_first_best_upper_bound": 550,
+          "initial_best_fitness": 66,
+          "initial_mean_fitness": 46.1,
+          "final_mean_fitness": 65.76
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 87,
+        "coverage_pct": 67.44186046511628,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S023",
+          "S026",
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 290,
+        "elapsed_seconds": 0.000680600000123377
+      },
+      "random_50": {
+        "fitness": 74,
+        "coverage_pct": 57.36434108527132,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S006",
+          "S019",
+          "S025",
+          "S036",
+          "S054"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012384000001475215
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 91,
+          "coverage_pct": 70.54263565891473,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S020",
+            "S026",
+            "S034",
+            "S040",
+            "S048"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13339519999954064,
+          "generation_first_best": 16,
+          "evaluations_first_best_upper_bound": 850,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 55.02,
+          "final_mean_fitness": 74.38
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 91,
+          "coverage_pct": 70.54263565891473,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S026",
+            "S034",
+            "S036",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26732040000024426,
+          "generation_first_best": 32,
+          "evaluations_first_best_upper_bound": 3300,
+          "initial_best_fitness": 77,
+          "initial_mean_fitness": 56.4,
+          "final_mean_fitness": 77.14
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 91,
+          "coverage_pct": 70.54263565891473,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S026",
+            "S034",
+            "S036",
+            "S040",
+            "S048"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1344400999996651,
+          "generation_first_best": 90,
+          "evaluations_first_best_upper_bound": 4550,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 55.02,
+          "final_mean_fitness": 66.78
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 91,
+          "coverage_pct": 70.54263565891473,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S020",
+            "S026",
+            "S034",
+            "S040",
+            "S048"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.40415350000057515,
+          "generation_first_best": 16,
+          "evaluations_first_best_upper_bound": 850,
+          "initial_best_fitness": 74,
+          "initial_mean_fitness": 55.02,
+          "final_mean_fitness": 80.86
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 97,
+        "coverage_pct": 75.1937984496124,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S005",
+          "S023",
+          "S026",
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 345,
+        "elapsed_seconds": 0.0007192000002760324
+      },
+      "random_50": {
+        "fitness": 87,
+        "coverage_pct": 67.44186046511628,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S009",
+          "S031",
+          "S035",
+          "S043",
+          "S050",
+          "S058"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012558999997054343
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 99,
+          "coverage_pct": 76.74418604651163,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S021",
+            "S022",
+            "S034",
+            "S035",
+            "S045",
+            "S055"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13668179999967833,
+          "generation_first_best": 12,
+          "evaluations_first_best_upper_bound": 650,
+          "initial_best_fitness": 87,
+          "initial_mean_fitness": 63.5,
+          "final_mean_fitness": 84.98
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 101,
+          "coverage_pct": 78.29457364341086,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S023",
+            "S026",
+            "S034",
+            "S035",
+            "S036",
+            "S054"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2732743999995364,
+          "generation_first_best": 40,
+          "evaluations_first_best_upper_bound": 4100,
+          "initial_best_fitness": 87,
+          "initial_mean_fitness": 64.51,
+          "final_mean_fitness": 85.58
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 100,
+          "coverage_pct": 77.51937984496124,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S023",
+            "S026",
+            "S032",
+            "S034",
+            "S036",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13618159999987256,
+          "generation_first_best": 27,
+          "evaluations_first_best_upper_bound": 1400,
+          "initial_best_fitness": 87,
+          "initial_mean_fitness": 63.5,
+          "final_mean_fitness": 74.16
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 99,
+          "coverage_pct": 76.74418604651163,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S021",
+            "S022",
+            "S034",
+            "S035",
+            "S045",
+            "S055"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3977965000003678,
+          "generation_first_best": 12,
+          "evaluations_first_best_upper_bound": 650,
+          "initial_best_fitness": 87,
+          "initial_mean_fitness": 63.5,
+          "final_mean_fitness": 87.06
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 104,
+        "coverage_pct": 80.62015503875969,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S005",
+          "S021",
+          "S023",
+          "S026",
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 399,
+        "elapsed_seconds": 0.000798199999735516
+      },
+      "random_50": {
+        "fitness": 89,
+        "coverage_pct": 68.9922480620155,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S013",
+          "S024",
+          "S037",
+          "S040",
+          "S046",
+          "S056",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0018827999992936384
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 107,
+          "coverage_pct": 82.94573643410853,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13400590000037482,
+          "generation_first_best": 32,
+          "evaluations_first_best_upper_bound": 1650,
+          "initial_best_fitness": 89,
+          "initial_mean_fitness": 70.62,
+          "final_mean_fitness": 91.9
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 107,
+          "coverage_pct": 82.94573643410853,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S019",
+            "S037",
+            "S040",
+            "S043",
+            "S048",
+            "S049",
+            "S058"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27449559999968187,
+          "generation_first_best": 83,
+          "evaluations_first_best_upper_bound": 8400,
+          "initial_best_fitness": 91,
+          "initial_mean_fitness": 71.22,
+          "final_mean_fitness": 92.75
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 104,
+          "coverage_pct": 80.62015503875969,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S019",
+            "S023",
+            "S035",
+            "S036",
+            "S037",
+            "S039",
+            "S054"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13688430000001972,
+          "generation_first_best": 74,
+          "evaluations_first_best_upper_bound": 3750,
+          "initial_best_fitness": 89,
+          "initial_mean_fitness": 70.62,
+          "final_mean_fitness": 82.7
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 107,
+          "coverage_pct": 82.94573643410853,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S034",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S052",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4008254999998826,
+          "generation_first_best": 32,
+          "evaluations_first_best_upper_bound": 1650,
+          "initial_best_fitness": 89,
+          "initial_mean_fitness": 70.62,
+          "final_mean_fitness": 91.48
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "radius_km": 25,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 110,
+        "coverage_pct": 85.27131782945736,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S005",
+          "S010",
+          "S021",
+          "S023",
+          "S026",
+          "S034",
+          "S048",
+          "S057"
+        ],
+        "evaluations_total": 452,
+        "elapsed_seconds": 0.0007558999996035709
+      },
+      "random_50": {
+        "fitness": 93,
+        "coverage_pct": 72.09302325581395,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S005",
+          "S009",
+          "S032",
+          "S035",
+          "S049",
+          "S050",
+          "S053",
+          "S054"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0013186000005589449
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 112,
+          "coverage_pct": 86.82170542635659,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S020",
+            "S026",
+            "S032",
+            "S033",
+            "S034",
+            "S042",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13455249999969965,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 93,
+          "initial_mean_fitness": 75.0,
+          "final_mean_fitness": 100.74
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 113,
+          "coverage_pct": 87.59689922480621,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S019",
+            "S035",
+            "S037",
+            "S039",
+            "S040",
+            "S049",
+            "S056"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2721658999998908,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 5200,
+          "initial_best_fitness": 100,
+          "initial_mean_fitness": 77.35,
+          "final_mean_fitness": 99.13
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 113,
+          "coverage_pct": 87.59689922480621,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S019",
+            "S021",
+            "S035",
+            "S036",
+            "S037",
+            "S042",
+            "S049",
+            "S058"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13589599999977509,
+          "generation_first_best": 73,
+          "evaluations_first_best_upper_bound": 3700,
+          "initial_best_fitness": 93,
+          "initial_mean_fitness": 75.0,
+          "final_mean_fitness": 88.86
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 112,
+          "coverage_pct": 86.82170542635659,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S020",
+            "S026",
+            "S032",
+            "S033",
+            "S034",
+            "S042",
+            "S050",
+            "S056"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3997368999998798,
+          "generation_first_best": 9,
+          "evaluations_first_best_upper_bound": 500,
+          "initial_best_fitness": 93,
+          "initial_mean_fitness": 75.0,
+          "final_mean_fitness": 98.28
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 71,
+        "coverage_pct": 55.03875968992248,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S014",
+          "S016"
+        ],
+        "evaluations_total": 119,
+        "elapsed_seconds": 0.0006477999995695427
+      },
+      "random_50": {
+        "fitness": 64,
+        "coverage_pct": 49.6124031007752,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S028",
+          "S045"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0013399999998000567
+      },
+      "exact": {
+        "fitness": 71,
+        "coverage_pct": 55.03875968992248,
+        "selected_count": 2,
+        "selected_site_ids": [
+          "S014",
+          "S016"
+        ],
+        "evaluations_total": 1770,
+        "elapsed_seconds": 0.016364499999326654
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 71,
+          "coverage_pct": 55.03875968992248,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S014",
+            "S016"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13152389999959269,
+          "generation_first_best": 44,
+          "evaluations_first_best_upper_bound": 2250,
+          "initial_best_fitness": 64,
+          "initial_mean_fitness": 42.54,
+          "final_mean_fitness": 56.06
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 71,
+          "coverage_pct": 55.03875968992248,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S014",
+            "S016"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26908520000051794,
+          "generation_first_best": 5,
+          "evaluations_first_best_upper_bound": 600,
+          "initial_best_fitness": 64,
+          "initial_mean_fitness": 42.9,
+          "final_mean_fitness": 58.89
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 71,
+          "coverage_pct": 55.03875968992248,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S014",
+            "S016"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1385494000005565,
+          "generation_first_best": 7,
+          "evaluations_first_best_upper_bound": 400,
+          "initial_best_fitness": 64,
+          "initial_mean_fitness": 42.54,
+          "final_mean_fitness": 49.84
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 71,
+          "coverage_pct": 55.03875968992248,
+          "selected_count": 2,
+          "selected_site_ids": [
+            "S014",
+            "S016"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3852073999996719,
+          "generation_first_best": 44,
+          "evaluations_first_best_upper_bound": 2250,
+          "initial_best_fitness": 64,
+          "initial_mean_fitness": 42.54,
+          "final_mean_fitness": 59.64
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 93,
+        "coverage_pct": 72.09302325581395,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S014",
+          "S016",
+          "S034"
+        ],
+        "evaluations_total": 177,
+        "elapsed_seconds": 0.0006744000002072426
+      },
+      "random_50": {
+        "fitness": 80,
+        "coverage_pct": 62.01550387596899,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S011",
+          "S035",
+          "S047"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001192099999570928
+      },
+      "exact": {
+        "fitness": 94,
+        "coverage_pct": 72.86821705426357,
+        "selected_count": 3,
+        "selected_site_ids": [
+          "S016",
+          "S034",
+          "S057"
+        ],
+        "evaluations_total": 34220,
+        "elapsed_seconds": 0.3276925999998639
+      },
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 94,
+          "coverage_pct": 72.86821705426357,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S016",
+            "S034",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13866430000052787,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 750,
+          "initial_best_fitness": 80,
+          "initial_mean_fitness": 57.74,
+          "final_mean_fitness": 79.4
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 94,
+          "coverage_pct": 72.86821705426357,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S016",
+            "S034",
+            "S057"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27985739999985526,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 1500,
+          "initial_best_fitness": 87,
+          "initial_mean_fitness": 58.52,
+          "final_mean_fitness": 76.86
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 94,
+          "coverage_pct": 72.86821705426357,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S016",
+            "S034",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13867299999947136,
+          "generation_first_best": 75,
+          "evaluations_first_best_upper_bound": 3800,
+          "initial_best_fitness": 80,
+          "initial_mean_fitness": 57.74,
+          "final_mean_fitness": 66.18
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 94,
+          "coverage_pct": 72.86821705426357,
+          "selected_count": 3,
+          "selected_site_ids": [
+            "S016",
+            "S034",
+            "S057"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3914809999996578,
+          "generation_first_best": 14,
+          "evaluations_first_best_upper_bound": 750,
+          "initial_best_fitness": 80,
+          "initial_mean_fitness": 57.74,
+          "final_mean_fitness": 79.66
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 108,
+        "coverage_pct": 83.72093023255815,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S014",
+          "S016",
+          "S026",
+          "S034"
+        ],
+        "evaluations_total": 234,
+        "elapsed_seconds": 0.0007599999999001739
+      },
+      "random_50": {
+        "fitness": 91,
+        "coverage_pct": 70.54263565891473,
+        "selected_count": 4,
+        "selected_site_ids": [
+          "S035",
+          "S044",
+          "S049",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012628000004042406
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 108,
+          "coverage_pct": 83.72093023255815,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S014",
+            "S016",
+            "S026",
+            "S034"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.14046909999979107,
+          "generation_first_best": 41,
+          "evaluations_first_best_upper_bound": 2100,
+          "initial_best_fitness": 91,
+          "initial_mean_fitness": 69.88,
+          "final_mean_fitness": 91.6
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 108,
+          "coverage_pct": 83.72093023255815,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S014",
+            "S016",
+            "S026",
+            "S034"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2799030000005587,
+          "generation_first_best": 11,
+          "evaluations_first_best_upper_bound": 1200,
+          "initial_best_fitness": 95,
+          "initial_mean_fitness": 71.29,
+          "final_mean_fitness": 90.28
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 105,
+          "coverage_pct": 81.3953488372093,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S016",
+            "S026",
+            "S034",
+            "S057"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1418572000002314,
+          "generation_first_best": 56,
+          "evaluations_first_best_upper_bound": 2850,
+          "initial_best_fitness": 91,
+          "initial_mean_fitness": 69.88,
+          "final_mean_fitness": 76.82
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 108,
+          "coverage_pct": 83.72093023255815,
+          "selected_count": 4,
+          "selected_site_ids": [
+            "S014",
+            "S016",
+            "S026",
+            "S034"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38908989999981713,
+          "generation_first_best": 41,
+          "evaluations_first_best_upper_bound": 2100,
+          "initial_best_fitness": 91,
+          "initial_mean_fitness": 69.88,
+          "final_mean_fitness": 88.9
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 115,
+        "coverage_pct": 89.14728682170542,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S014",
+          "S016",
+          "S026",
+          "S027",
+          "S034"
+        ],
+        "evaluations_total": 290,
+        "elapsed_seconds": 0.0007022999998298474
+      },
+      "random_50": {
+        "fitness": 99,
+        "coverage_pct": 76.74418604651163,
+        "selected_count": 5,
+        "selected_site_ids": [
+          "S006",
+          "S019",
+          "S025",
+          "S036",
+          "S054"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0013447000001178822
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 119,
+          "coverage_pct": 92.24806201550388,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S043",
+            "S050"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13238910000018222,
+          "generation_first_best": 67,
+          "evaluations_first_best_upper_bound": 3400,
+          "initial_best_fitness": 99,
+          "initial_mean_fitness": 79.28,
+          "final_mean_fitness": 101.18
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 119,
+          "coverage_pct": 92.24806201550388,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S005",
+            "S016",
+            "S019",
+            "S026",
+            "S050"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26872029999958613,
+          "generation_first_best": 39,
+          "evaluations_first_best_upper_bound": 4000,
+          "initial_best_fitness": 103,
+          "initial_mean_fitness": 81.15,
+          "final_mean_fitness": 98.26
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 119,
+          "coverage_pct": 92.24806201550388,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S005",
+            "S016",
+            "S019",
+            "S026",
+            "S050"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13530619999983173,
+          "generation_first_best": 51,
+          "evaluations_first_best_upper_bound": 2600,
+          "initial_best_fitness": 99,
+          "initial_mean_fitness": 79.28,
+          "final_mean_fitness": 92.34
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 119,
+          "coverage_pct": 92.24806201550388,
+          "selected_count": 5,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S043",
+            "S050"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3950535000003583,
+          "generation_first_best": 67,
+          "evaluations_first_best_upper_bound": 3400,
+          "initial_best_fitness": 99,
+          "initial_mean_fitness": 79.28,
+          "final_mean_fitness": 102.62
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 121,
+        "coverage_pct": 93.7984496124031,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S005",
+          "S014",
+          "S016",
+          "S026",
+          "S027",
+          "S034"
+        ],
+        "evaluations_total": 345,
+        "elapsed_seconds": 0.0008390000002691522
+      },
+      "random_50": {
+        "fitness": 113,
+        "coverage_pct": 87.59689922480621,
+        "selected_count": 6,
+        "selected_site_ids": [
+          "S009",
+          "S031",
+          "S035",
+          "S043",
+          "S050",
+          "S058"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.001382700000249315
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 126,
+          "coverage_pct": 97.67441860465117,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S042",
+            "S043",
+            "S050"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13834999999926367,
+          "generation_first_best": 69,
+          "evaluations_first_best_upper_bound": 3500,
+          "initial_best_fitness": 113,
+          "initial_mean_fitness": 87.7,
+          "final_mean_fitness": 114.28
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 126,
+          "coverage_pct": 97.67441860465117,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S005",
+            "S016",
+            "S019",
+            "S026",
+            "S027",
+            "S050"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2817211999999927,
+          "generation_first_best": 59,
+          "evaluations_first_best_upper_bound": 6000,
+          "initial_best_fitness": 113,
+          "initial_mean_fitness": 88.89,
+          "final_mean_fitness": 108.87
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 124,
+          "coverage_pct": 96.12403100775194,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S019",
+            "S026",
+            "S035",
+            "S040",
+            "S042",
+            "S043"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.14122060000045167,
+          "generation_first_best": 77,
+          "evaluations_first_best_upper_bound": 3900,
+          "initial_best_fitness": 113,
+          "initial_mean_fitness": 87.7,
+          "final_mean_fitness": 98.78
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 126,
+          "coverage_pct": 97.67441860465117,
+          "selected_count": 6,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S042",
+            "S043",
+            "S050"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4063513999999486,
+          "generation_first_best": 69,
+          "evaluations_first_best_upper_bound": 3500,
+          "initial_best_fitness": 113,
+          "initial_mean_fitness": 87.7,
+          "final_mean_fitness": 114.38
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 125,
+        "coverage_pct": 96.89922480620154,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S014",
+          "S016",
+          "S026",
+          "S027",
+          "S034"
+        ],
+        "evaluations_total": 399,
+        "elapsed_seconds": 0.0007675999995626626
+      },
+      "random_50": {
+        "fitness": 111,
+        "coverage_pct": 86.04651162790698,
+        "selected_count": 7,
+        "selected_site_ids": [
+          "S013",
+          "S024",
+          "S037",
+          "S040",
+          "S046",
+          "S056",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0012979000002815155
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S027",
+            "S030",
+            "S043",
+            "S060"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13644639999984065,
+          "generation_first_best": 56,
+          "evaluations_first_best_upper_bound": 2850,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 94.18,
+          "final_mean_fitness": 115.96
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S013",
+            "S016",
+            "S019",
+            "S026",
+            "S027",
+            "S043",
+            "S044"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2768682000005356,
+          "generation_first_best": 44,
+          "evaluations_first_best_upper_bound": 4500,
+          "initial_best_fitness": 115,
+          "initial_mean_fitness": 94.98,
+          "final_mean_fitness": 113.37
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 128,
+          "coverage_pct": 99.2248062015504,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S005",
+            "S019",
+            "S026",
+            "S027",
+            "S030",
+            "S051",
+            "S060"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1394319999999425,
+          "generation_first_best": 54,
+          "evaluations_first_best_upper_bound": 2750,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 94.18,
+          "final_mean_fitness": 104.26
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 7,
+          "selected_site_ids": [
+            "S016",
+            "S019",
+            "S026",
+            "S027",
+            "S030",
+            "S043",
+            "S060"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3999039000000266,
+          "generation_first_best": 56,
+          "evaluations_first_best_upper_bound": 2850,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 94.18,
+          "final_mean_fitness": 116.22
+        }
+      ]
+    },
+    {
+      "k": 8,
+      "radius_km": 35,
+      "reachable_target_upper_bound": 129,
+      "greedy": {
+        "fitness": 129,
+        "coverage_pct": 100.0,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S005",
+          "S006",
+          "S010",
+          "S014",
+          "S016",
+          "S026",
+          "S027",
+          "S034"
+        ],
+        "evaluations_total": 452,
+        "elapsed_seconds": 0.0007840000007490744
+      },
+      "random_50": {
+        "fitness": 111,
+        "coverage_pct": 86.04651162790698,
+        "selected_count": 8,
+        "selected_site_ids": [
+          "S008",
+          "S018",
+          "S035",
+          "S042",
+          "S044",
+          "S049",
+          "S050",
+          "S057"
+        ],
+        "evaluations_total": 50,
+        "elapsed_seconds": 0.0013294000000314554
+      },
+      "exact": null,
+      "runs": [
+        {
+          "run": 1,
+          "changed": "base",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S012",
+            "S018",
+            "S019",
+            "S029",
+            "S042",
+            "S043",
+            "S051",
+            "S060"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1376829999999245,
+          "generation_first_best": 19,
+          "evaluations_first_best_upper_bound": 1000,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 97.5,
+          "final_mean_fitness": 117.3
+        },
+        {
+          "run": 2,
+          "changed": "poblacion",
+          "config": {
+            "population_size": 100,
+            "generations": 100,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S004",
+            "S016",
+            "S019",
+            "S026",
+            "S027",
+            "S043",
+            "S050",
+            "S060"
+          ],
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.27790989999994054,
+          "generation_first_best": 21,
+          "evaluations_first_best_upper_bound": 2200,
+          "initial_best_fitness": 121,
+          "initial_mean_fitness": 100.07,
+          "final_mean_fitness": 118.21
+        },
+        {
+          "run": 3,
+          "changed": "mutacion",
+          "config": {
+            "population_size": 50,
+            "generations": 100,
+            "mutation_probability": 0.05,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S005",
+            "S013",
+            "S016",
+            "S026",
+            "S027",
+            "S040",
+            "S046",
+            "S053"
+          ],
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1357973000003767,
+          "generation_first_best": 69,
+          "evaluations_first_best_upper_bound": 3500,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 97.5,
+          "final_mean_fitness": 111.34
+        },
+        {
+          "run": 4,
+          "changed": "generaciones",
+          "config": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_probability": 0.02,
+            "crossover_probability": 0.8,
+            "seed": 42,
+            "tournament_size": 3,
+            "elite_count": 2
+          },
+          "fitness": 129,
+          "coverage_pct": 100.0,
+          "selected_count": 8,
+          "selected_site_ids": [
+            "S012",
+            "S018",
+            "S019",
+            "S029",
+            "S042",
+            "S043",
+            "S051",
+            "S060"
+          ],
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.40500649999921734,
+          "generation_first_best": 19,
+          "evaluations_first_best_upper_bound": 1000,
+          "initial_best_fitness": 111,
+          "initial_mean_fitness": 97.5,
+          "final_mean_fitness": 119.0
+        }
+      ]
+    }
+  ]
+}

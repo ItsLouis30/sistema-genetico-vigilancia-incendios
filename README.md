@@ -190,6 +190,8 @@ La interfaz también incluye grafo bipartito, historial local y pantalla de cuat
 
 ### Fase 6 — Experimentos del curso
 
+**Diagnóstico exploratorio completado:** [barrida de K y radio, controles de fitness y referencia exacta](docs/analisis_experimental/diagnostico_v1.md). El caso original `K=8, r=35 km` satura 129/129 celdas. Para las corridas académicas se propone conservar los datos v1 y usar `K=8, r=20 km` como configuración experimental versionada; falta fijarla formalmente y archivar los resultados finales. Los JSON exploratorios no sustituyen ese archivo final.
+
 - [ ] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
 - [ ] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
 - [ ] **6.3.** Comparar cada corrida con aleatorio y voraz; usar exacto solamente donde el tamaño lo permita. Evaluar cobertura frente a **número de evaluaciones y tiempo**, además de cobertura final, porque las cuatro configuraciones tienen costos distintos. No presentar al AG como superior si empata o queda por debajo.

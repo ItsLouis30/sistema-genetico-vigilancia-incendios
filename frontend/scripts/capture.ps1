@@ -3,7 +3,8 @@ param(
   [int]$Width = 1440,
   [int]$Height = 900,
   [string]$Route = '/',
-  [switch]$Smoke
+  [switch]$Smoke,
+  [switch]$ExperimentQa
 )
 
 $ErrorActionPreference = 'Stop'
@@ -25,7 +26,10 @@ try {
   if (-not $ready) { throw 'Los servidores locales no respondieron.' }
   $outputPath = [IO.Path]::GetFullPath($Output)
   New-Item -ItemType Directory -Force -Path (Split-Path $outputPath) | Out-Null
-  if ($Smoke) {
+  if ($ExperimentQa) {
+    & (Get-Command python).Source (Join-Path $frontend 'scripts/experiment_qa.py') $outputPath
+    if ($LASTEXITCODE -ne 0) { throw 'La prueba de cuatro corridas falló.' }
+  } elseif ($Smoke) {
     & (Get-Command python).Source (Join-Path $frontend 'scripts/smoke_ui.py')
     if ($LASTEXITCODE -ne 0) { throw 'La prueba de interfaz falló.' }
   } else {
