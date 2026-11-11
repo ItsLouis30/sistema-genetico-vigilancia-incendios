@@ -1,0 +1,9 @@
+packages:
+  - .
+
+# Espera 24 horas antes de resolver versiones recién publicadas.
+minimumReleaseAge: 1440
+
+# El postinstall de es5-ext no es necesario para esta aplicación.
+allowBuilds:
+  es5-ext: false

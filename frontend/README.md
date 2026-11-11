@@ -15,11 +15,11 @@ En otra terminal:
 
 ```powershell
 cd frontend
-npm ci
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Abre `http://127.0.0.1:5173/`. Vite redirige `/api` y `/health` al puerto 8000. `npm run typecheck` comprueba TypeScript y `npm run build` crea el paquete en `dist/`. Las teselas cartográficas CARTO/OSM requieren internet; el cálculo del AG y los datos congelados son locales. Si falla el mapa base, la interfaz lo indica.
+Abre `http://127.0.0.1:5173/`. Vite redirige `/api` y `/health` al puerto 8000. `pnpm typecheck` comprueba TypeScript y `pnpm build` crea el paquete en `dist/`. Se utiliza `pnpm-lock.yaml` como único lockfile y `packageManager` fija pnpm 11.8.0. `pnpm-workspace.yaml` exige una antigüedad mínima de 24 horas para nuevas resoluciones y bloquea el script de instalación no necesario de `es5-ext`. Las teselas cartográficas CARTO/OSM requieren internet; el cálculo del AG y los datos congelados son locales. Si falla el mapa base, la interfaz lo indica.
 
 ## Pantallas
 
@@ -50,4 +50,4 @@ El resultado se exporta en JSON con trazabilidad y en CSV con los sitios elegido
 - `services/`: cliente HTTP desacoplado.
 - `types/` y `utils/`: contratos, validación e importación/exportación.
 
-La prueba de navegador en este entorno quedó limitada porque el navegador integrado no alcanzó `127.0.0.1:5173`. `npm run typecheck`, `npm run build` y la suite del backend sí se ejecutaron; revisar visualmente desktop y tablet en un navegador local sigue siendo una verificación pendiente.
+La prueba de navegador en este entorno quedó limitada porque el navegador integrado no alcanzó `127.0.0.1:5173`. `pnpm typecheck`, `pnpm build` y la suite del backend sí se ejecutaron; revisar visualmente desktop y tablet en un navegador local sigue siendo una verificación pendiente.
