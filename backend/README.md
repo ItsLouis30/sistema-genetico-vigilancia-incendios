@@ -9,12 +9,16 @@ Los dos modos producen el **mismo modelo `Scenario`**; una matriz determinista a
 | `core/domain.py` | Modelos Pydantic y carga validada del escenario congelado. |
 | `core/coverage.py` | Distancia haversine, matriz y fitness sin doble conteo. |
 | `core/optimization.py` | AG, operadores, reparación, historial y tres referencias. |
+| `core/graph.py` | Grafo bipartito NetworkX derivado de la matriz, con verificación de equivalencia. |
 | `api/schemas.py` | Contratos de solicitudes, respuestas y advertencia de interpretación. |
 | `api/scenarios.py` | Normalización de ambos modos y trazabilidad de manifiestos y hashes. |
 | `api/app.py` y `api/__init__.py` | FastAPI, CORS, cinco rutas y entrada pública `backend.api:app`. |
 | `tests/` | Pruebas de dominio, cobertura, optimización y API; importan directamente desde `core/` y `api/`. |
+| `visualization/` | Figura bipartita didáctica solo para casos pequeños y un ejemplo sintético reproducible. |
 
 Las dependencias van de `api/` hacia `core/`; el motor no importa FastAPI. Los tres módulos reexportadores de la raíz se eliminaron: las pruebas y los ejemplos usan directamente `backend.core`. La entrada de Uvicorn sigue siendo `backend.api:app` mediante `api/__init__.py`.
+
+El [grafo bipartito](../docs/grafo_bipartito.md) es una vista de `CoverageMatrix`, no un segundo cálculo del fitness. `build_coverage_graph(matrix)` crea sitios y celdas como conjuntos disjuntos y una arista por cada entrada verdadera de `a_ij`; `verify_graph_matches_matrix` revisa la equivalencia. Para un ejemplo visual pequeño: `python -m backend.visualization.demo`. El escenario completo se representa preferentemente en el mapa del frontend.
 
 ```powershell
 python -m pip install -r backend/requirements-dev.txt

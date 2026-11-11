@@ -116,16 +116,19 @@ frontend/  React + TypeScript + Vite
    └─ comparación y exportación
           │ HTTP/JSON
 backend/   Python + FastAPI + Pydantic
-   ├─ core/   modelos de dominio, cobertura, AG y métodos de referencia
+   ├─ core/   modelos de dominio, cobertura, grafo bipartito, AG y referencias
    ├─ api/    esquemas de entrada/salida, carga de escenarios y rutas FastAPI
+   ├─ visualization/  diagrama NetworkX para casos pequeños
    └─ tests/  pruebas de contrato, cobertura, optimización y API (estructura conservada)
 data/      copia original, caso procesado, auditoría y manifiestos de procedencia
-docs/      metodología y resultados del informe académico (por crear)
+docs/      metodología del grafo; informe académico y resultados finales pendientes
 ```
 
 **Backend actual:** Python 3.12+, FastAPI y Pydantic; la búsqueda exhaustiva limitada usa la biblioteca estándar. **Frontend planificado:** React, TypeScript, Vite, Leaflet y Plotly. El cálculo del fitness, las semillas y las restricciones viven en el backend; el frontend solo presenta entradas y resultados. El mapa base de OpenStreetMap requiere red, pero el algoritmo y el caso congelado se ejecutan localmente sin servicios pagos. Si se necesita una demo totalmente desconectada, se mostrarán puntos y celdas sobre un plano simple sin teselas externas.
 
 **Contrato API implementado:** `GET /health`, `GET /api/v1/datasets`, `POST /api/v1/scenarios/preview`, `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs`. Las respuestas incluyen unidad del fitness, metadatos y estado observado/derivado/experimental de cada capa.
+
+**Complemento didáctico de grafos:** la matriz de cobertura genera un [grafo bipartito NetworkX](docs/grafo_bipartito.md) de sitios candidatos y celdas objetivo. Cada arista corresponde exactamente a un `True` de la matriz; se comprueba con pruebas de consistencia. El diagrama es para escenarios pequeños y no altera cromosoma, fitness ni operadores del AG.
 
 ## 9. Plan de construcción
 
@@ -169,7 +172,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
 - [x] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
 
-**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. Pasan 31 pruebas en total, incluidas seis de API. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
+**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. La suite actual suma 35 pruebas, incluidas seis de API y cuatro del grafo. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
 
 ### Fase 5 — Frontend y visualización
 
