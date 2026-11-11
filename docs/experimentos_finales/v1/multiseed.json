@@ -1,0 +1,1668 @@
+{
+  "experiment_id": "amazonas_2024_k8_r20_final_v1",
+  "scope": "complementary_separate_from_four_main_runs",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "std_definition": "sample_standard_deviation_ddof_1",
+  "optimum_evaluation_note": "null si no alcanzó el óptimo; media condicional solo sobre éxitos",
+  "configurations": [
+    {
+      "run_number": 1,
+      "config_without_seed": {
+        "run_number": 1,
+        "changed_parameter": "base",
+        "population_size": 50,
+        "generations": 100,
+        "mutation_probability": 0.02
+      },
+      "n": 20,
+      "mean_fitness": 95.6,
+      "std_fitness_sample": 0.8825799501580878,
+      "min_fitness": 93,
+      "max_fitness": 97,
+      "optimal_hits": 2,
+      "optimal_frequency": 0.1,
+      "evaluations_to_optimum_successes": [
+        5036,
+        4690
+      ],
+      "mean_evaluations_to_optimum_among_successes": 4863,
+      "records": [
+        {
+          "seed": 0,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S051",
+            "S053",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12775240000064514
+        },
+        {
+          "seed": 1,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1334790000000794
+        },
+        {
+          "seed": 2,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1286141000000498
+        },
+        {
+          "seed": 3,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12864660000013828
+        },
+        {
+          "seed": 4,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 100,
+            "evaluation_exact": 5036,
+            "evaluation_by_end_of_generation": 5050
+          },
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12878939999973227
+        },
+        {
+          "seed": 5,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S046",
+            "S047",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1270768999993379
+        },
+        {
+          "seed": 6,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S044",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13370000000031723
+        },
+        {
+          "seed": 7,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12677999999959866
+        },
+        {
+          "seed": 8,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S046",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1281446999992113
+        },
+        {
+          "seed": 9,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S031",
+            "S033",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12667189999956463
+        },
+        {
+          "seed": 10,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13978020000013203
+        },
+        {
+          "seed": 11,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12661670000034064
+        },
+        {
+          "seed": 12,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 93,
+            "evaluation_exact": 4690,
+            "evaluation_by_end_of_generation": 4700
+          },
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12755819999983942
+        },
+        {
+          "seed": 13,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S039",
+            "S043",
+            "S050",
+            "S052",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13364259999980277
+        },
+        {
+          "seed": 14,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13252659999943717
+        },
+        {
+          "seed": 15,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12665689999994356
+        },
+        {
+          "seed": 16,
+          "fitness": 93,
+          "coverage_percentage": 72.09302325581395,
+          "selected_site_ids": [
+            "S017",
+            "S030",
+            "S031",
+            "S037",
+            "S046",
+            "S050",
+            "S055",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.15485519999947428
+        },
+        {
+          "seed": 17,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S031",
+            "S037",
+            "S039",
+            "S043",
+            "S046",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12934250000034808
+        },
+        {
+          "seed": 18,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13306389999979729
+        },
+        {
+          "seed": 19,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13187959999959276
+        }
+      ]
+    },
+    {
+      "run_number": 2,
+      "config_without_seed": {
+        "run_number": 2,
+        "changed_parameter": "population_size",
+        "population_size": 100,
+        "generations": 100,
+        "mutation_probability": 0.02
+      },
+      "n": 20,
+      "mean_fitness": 96.45,
+      "std_fitness_sample": 0.8255779474818965,
+      "min_fitness": 94,
+      "max_fitness": 97,
+      "optimal_hits": 12,
+      "optimal_frequency": 0.6,
+      "evaluations_to_optimum_successes": [
+        5722,
+        4752,
+        3755,
+        1995,
+        2580,
+        5635,
+        2344,
+        8623,
+        3542,
+        6164,
+        5658,
+        5007
+      ],
+      "mean_evaluations_to_optimum_among_successes": 4648.083333333333,
+      "records": [
+        {
+          "seed": 0,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 57,
+            "evaluation_exact": 5722,
+            "evaluation_by_end_of_generation": 5800
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2634655000001658
+        },
+        {
+          "seed": 1,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 47,
+            "evaluation_exact": 4752,
+            "evaluation_by_end_of_generation": 4800
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.25593969999954425
+        },
+        {
+          "seed": 2,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 37,
+            "evaluation_exact": 3755,
+            "evaluation_by_end_of_generation": 3800
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2576608999997916
+        },
+        {
+          "seed": 3,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 19,
+            "evaluation_exact": 1995,
+            "evaluation_by_end_of_generation": 2000
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2616024999997535
+        },
+        {
+          "seed": 4,
+          "fitness": 94,
+          "coverage_percentage": 72.86821705426357,
+          "selected_site_ids": [
+            "S004",
+            "S017",
+            "S029",
+            "S031",
+            "S037",
+            "S046",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2614510000003065
+        },
+        {
+          "seed": 5,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S031",
+            "S033",
+            "S037",
+            "S043",
+            "S046",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.25739059999978053
+        },
+        {
+          "seed": 6,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 25,
+            "evaluation_exact": 2580,
+            "evaluation_by_end_of_generation": 2600
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26516040000024077
+        },
+        {
+          "seed": 7,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2569708000000901
+        },
+        {
+          "seed": 8,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 56,
+            "evaluation_exact": 5635,
+            "evaluation_by_end_of_generation": 5700
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.258964399999968
+        },
+        {
+          "seed": 9,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 23,
+            "evaluation_exact": 2344,
+            "evaluation_by_end_of_generation": 2400
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.31718799999998737
+        },
+        {
+          "seed": 10,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 86,
+            "evaluation_exact": 8623,
+            "evaluation_by_end_of_generation": 8700
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26256869999997434
+        },
+        {
+          "seed": 11,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 35,
+            "evaluation_exact": 3542,
+            "evaluation_by_end_of_generation": 3600
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26651609999953507
+        },
+        {
+          "seed": 12,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S046",
+            "S047",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2595551999993404
+        },
+        {
+          "seed": 13,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2658492999998998
+        },
+        {
+          "seed": 14,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26513579999937065
+        },
+        {
+          "seed": 15,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 61,
+            "evaluation_exact": 6164,
+            "evaluation_by_end_of_generation": 6200
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2587702000000718
+        },
+        {
+          "seed": 16,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 56,
+            "evaluation_exact": 5658,
+            "evaluation_by_end_of_generation": 5700
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2660363999993933
+        },
+        {
+          "seed": 17,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 50,
+            "evaluation_exact": 5007,
+            "evaluation_by_end_of_generation": 5100
+          },
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.25795470000048226
+        },
+        {
+          "seed": 18,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.26093800000035117
+        },
+        {
+          "seed": 19,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 10100,
+          "elapsed_seconds": 0.2608875000005355
+        }
+      ]
+    },
+    {
+      "run_number": 3,
+      "config_without_seed": {
+        "run_number": 3,
+        "changed_parameter": "mutation_probability",
+        "population_size": 50,
+        "generations": 100,
+        "mutation_probability": 0.05
+      },
+      "n": 20,
+      "mean_fitness": 94.2,
+      "std_fitness_sample": 2.1667341419992585,
+      "min_fitness": 87,
+      "max_fitness": 97,
+      "optimal_hits": 1,
+      "optimal_frequency": 0.05,
+      "evaluations_to_optimum_successes": [
+        2787
+      ],
+      "mean_evaluations_to_optimum_among_successes": 2787,
+      "records": [
+        {
+          "seed": 0,
+          "fitness": 87,
+          "coverage_percentage": 67.44186046511628,
+          "selected_site_ids": [
+            "S012",
+            "S019",
+            "S030",
+            "S031",
+            "S033",
+            "S036",
+            "S037",
+            "S039"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13169329999982438
+        },
+        {
+          "seed": 1,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12849009999990813
+        },
+        {
+          "seed": 2,
+          "fitness": 92,
+          "coverage_percentage": 71.31782945736434,
+          "selected_site_ids": [
+            "S014",
+            "S023",
+            "S031",
+            "S039",
+            "S043",
+            "S046",
+            "S052",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13006330000007438
+        },
+        {
+          "seed": 3,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1344967999993969
+        },
+        {
+          "seed": 4,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13154839999970136
+        },
+        {
+          "seed": 5,
+          "fitness": 92,
+          "coverage_percentage": 71.31782945736434,
+          "selected_site_ids": [
+            "S004",
+            "S029",
+            "S031",
+            "S037",
+            "S042",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13337830000000395
+        },
+        {
+          "seed": 6,
+          "fitness": 93,
+          "coverage_percentage": 72.09302325581395,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S044",
+            "S048"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13024869999935618
+        },
+        {
+          "seed": 7,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1336261000005834
+        },
+        {
+          "seed": 8,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13472819999969943
+        },
+        {
+          "seed": 9,
+          "fitness": 94,
+          "coverage_percentage": 72.86821705426357,
+          "selected_site_ids": [
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S044",
+            "S046",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12858260000029986
+        },
+        {
+          "seed": 10,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S029",
+            "S031",
+            "S033",
+            "S037",
+            "S043",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12996800000018993
+        },
+        {
+          "seed": 11,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 55,
+            "evaluation_exact": 2787,
+            "evaluation_by_end_of_generation": 2800
+          },
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1326110999998491
+        },
+        {
+          "seed": 12,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S039",
+            "S040",
+            "S043",
+            "S052",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13227229999938572
+        },
+        {
+          "seed": 13,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1297684000001027
+        },
+        {
+          "seed": 14,
+          "fitness": 94,
+          "coverage_percentage": 72.86821705426357,
+          "selected_site_ids": [
+            "S004",
+            "S030",
+            "S031",
+            "S033",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12774609999996756
+        },
+        {
+          "seed": 15,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S043",
+            "S044",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12713590000021213
+        },
+        {
+          "seed": 16,
+          "fitness": 94,
+          "coverage_percentage": 72.86821705426357,
+          "selected_site_ids": [
+            "S029",
+            "S031",
+            "S032",
+            "S033",
+            "S037",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13367310000012367
+        },
+        {
+          "seed": 17,
+          "fitness": 94,
+          "coverage_percentage": 72.86821705426357,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S031",
+            "S035",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.12968670000009297
+        },
+        {
+          "seed": 18,
+          "fitness": 93,
+          "coverage_percentage": 72.09302325581395,
+          "selected_site_ids": [
+            "S019",
+            "S023",
+            "S030",
+            "S032",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.1349950000003446
+        },
+        {
+          "seed": 19,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S044",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 5050,
+          "elapsed_seconds": 0.13024489999952493
+        }
+      ]
+    },
+    {
+      "run_number": 4,
+      "config_without_seed": {
+        "run_number": 4,
+        "changed_parameter": "generations",
+        "population_size": 50,
+        "generations": 300,
+        "mutation_probability": 0.02
+      },
+      "n": 20,
+      "mean_fitness": 96.25,
+      "std_fitness_sample": 0.6386663736585051,
+      "min_fitness": 95,
+      "max_fitness": 97,
+      "optimal_hits": 7,
+      "optimal_frequency": 0.35,
+      "evaluations_to_optimum_successes": [
+        5036,
+        11576,
+        10606,
+        6677,
+        4690,
+        11739,
+        8899
+      ],
+      "mean_evaluations_to_optimum_among_successes": 8460.42857142857,
+      "records": [
+        {
+          "seed": 0,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3817633000007845
+        },
+        {
+          "seed": 1,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3785203999996156
+        },
+        {
+          "seed": 2,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3799477999991723
+        },
+        {
+          "seed": 3,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S030",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3742783999996391
+        },
+        {
+          "seed": 4,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 100,
+            "evaluation_exact": 5036,
+            "evaluation_by_end_of_generation": 5050
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38108960000045045
+        },
+        {
+          "seed": 5,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 231,
+            "evaluation_exact": 11576,
+            "evaluation_by_end_of_generation": 11600
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3765419000001202
+        },
+        {
+          "seed": 6,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 212,
+            "evaluation_exact": 10606,
+            "evaluation_by_end_of_generation": 10650
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.37961470000027475
+        },
+        {
+          "seed": 7,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38430160000007163
+        },
+        {
+          "seed": 8,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S031",
+            "S037",
+            "S043",
+            "S046",
+            "S047",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.37882559999980003
+        },
+        {
+          "seed": 9,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3776263999998264
+        },
+        {
+          "seed": 10,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38208080000003974
+        },
+        {
+          "seed": 11,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 133,
+            "evaluation_exact": 6677,
+            "evaluation_by_end_of_generation": 6700
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.38859080000020185
+        },
+        {
+          "seed": 12,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 93,
+            "evaluation_exact": 4690,
+            "evaluation_by_end_of_generation": 4700
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.383726499999284
+        },
+        {
+          "seed": 13,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.4971961999999621
+        },
+        {
+          "seed": 14,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 234,
+            "evaluation_exact": 11739,
+            "evaluation_by_end_of_generation": 11750
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.49908589999995456
+        },
+        {
+          "seed": 15,
+          "fitness": 97,
+          "coverage_percentage": 75.1937984496124,
+          "selected_site_ids": [
+            "S004",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "first_optimum": {
+            "generation": 177,
+            "evaluation_exact": 8899,
+            "evaluation_by_end_of_generation": 8900
+          },
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3826281999999992
+        },
+        {
+          "seed": 16,
+          "fitness": 95,
+          "coverage_percentage": 73.64341085271317,
+          "selected_site_ids": [
+            "S023",
+            "S030",
+            "S031",
+            "S037",
+            "S039",
+            "S043",
+            "S046",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.388168699999369
+        },
+        {
+          "seed": 17,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3930712000001222
+        },
+        {
+          "seed": 18,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S034",
+            "S037",
+            "S039",
+            "S040",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.39071010000043316
+        },
+        {
+          "seed": 19,
+          "fitness": 96,
+          "coverage_percentage": 74.4186046511628,
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "first_optimum": null,
+          "evaluations_total": 15050,
+          "elapsed_seconds": 0.3777862999995705
+        }
+      ]
+    }
+  ]
+}

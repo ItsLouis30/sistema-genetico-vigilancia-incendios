@@ -43,7 +43,7 @@ Abre `http://127.0.0.1:5173/`. Vite redirige `/api` y `/health` al puerto 8000. 
 
 La página de **Escenario** conserva el editor completo y **Optimización** conserva la explicación del cromosoma y operadores. Ambas son vistas de detalle; el recorrido básico se hace en Panel general. Ejecutar desde Optimización devuelve al mapa con el resultado. El fitness cuenta celdas objetivo **distintas** cubiertas por exactamente `K` sitios, sin contar una celda dos veces. Ni el radio ni el porcentaje prueban visibilidad física o detección de incendios.
 
-En **Cuatro corridas** se muestran cobertura, diferencia entre configuraciones, evaluaciones, convergencia por generación o por evaluaciones, promedio opcional, primera generación del mejor fitness y sitios elegidos. La interpretación se construye con la respuesta real del backend. El análisis exploratorio que motiva una configuración menos saturada está en [`docs/analisis_experimental/diagnostico_v1.md`](../docs/analisis_experimental/diagnostico_v1.md); sus corridas aún no son las definitivas del informe.
+En **Cuatro corridas** se muestran cobertura, diferencia entre configuraciones, evaluaciones, convergencia por generación o por evaluaciones, promedio opcional, primera generación del mejor fitness y sitios elegidos. La interpretación se construye con la respuesta real del backend. El análisis exploratorio que motiva una configuración menos saturada está en [`docs/analisis_experimental/diagnostico_v1.md`](../docs/analisis_experimental/diagnostico_v1.md); el [archivo académico definitivo](../docs/experimentos_finales/v1/informe.md) conserva por separado la configuración K=8, radio 20 km y sus resultados.
 
 ## Contrato y datos
 

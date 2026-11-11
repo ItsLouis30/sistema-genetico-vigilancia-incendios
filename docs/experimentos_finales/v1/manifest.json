@@ -1,0 +1,16 @@
+{
+  "experiment_id": "amazonas_2024_k8_r20_final_v1",
+  "created_utc": "2026-11-11T16:21:03.421056+00:00",
+  "files_sha256": {
+    "config.json": "ddb3b9e90066b35015bd2692e01d95d99f96287351221717f0b3dfeefac1a91c",
+    "reproduce.py": "cb2ff6c6efab43364f5b4f2375f5a66ef098feec153f74af31928b6f5c44808c",
+    "api_response.json": "e2dabee9e01e227c830f53d5470628a6ae02750d7ac24faf44ffc39b615a3cc6",
+    "four_runs.json": "895a868ea6273366dee39170601bd0852b8c3b629368c8dc3ce66a91bb53397a",
+    "baselines_exact.json": "069c020bd9478fd42a008fb1ab657ecdc5f1846ff44518a3b449a18e304d277a",
+    "multiseed.json": "5db417f996295b69ece18e916f7858dbb9df01f72ebad41aaf6a9db0da5f1d76",
+    "figures/convergencia_generaciones.png": "a78a9d4f38bbc580c32cfb625eeb3ba5473d42a2b9d45999e32b9e11d5457f5e",
+    "figures/convergencia_evaluaciones.png": "3502d69f31857448684ceef49a4039d0fe676832b349efd76117170744a99e07",
+    "figures/multisemilla_fitness.png": "5225e02a71b544ac006662c629e1f5702145ee5f202b23e0d7db916f09127f2b",
+    "informe.md": "0f82c8549e8347be0df4c740b41fa2f65f4d4c35e127f98ec16f88bb084f982b"
+  }
+}

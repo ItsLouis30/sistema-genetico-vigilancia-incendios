@@ -2,7 +2,7 @@
 
 Proyecto académico del curso **Sistemas Inteligentes**, Ingeniería de Sistemas, Universidad Nacional Mayor de San Marcos (UNMSM). Integrantes: **por completar**.
 
-**Estado:** caso precargado, núcleo, API y frontend implementados y revisados visualmente; faltan las cuatro corridas finales archivadas del informe. Los valores de demostración descritos abajo no son resultados de esas corridas.
+**Estado:** caso precargado, núcleo, API y frontend implementados; las [cuatro corridas académicas definitivas](docs/experimentos_finales/v1/informe.md) están archivadas y reproducidas. El estudio de tamaño de celda y la redacción final del informe del curso siguen pendientes.
 
 ## 1. Propósito y vínculo con el ODS 13
 
@@ -18,7 +18,7 @@ Una celda se considera **cubierta geométricamente** si está dentro de un radio
 
 - **Región:** Amazonas, Perú.
 - **Caso precargado v1:** registros históricos georreferenciados de incendios de 2024 obtenidos del [servicio ArcGIS de MINAM](https://geoservidorperu.minam.gob.pe/arcgis/rest/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/0). La [instantánea y auditoría reproducible](data/README.md) contienen **559 filas** agrupadas experimentalmente en **129 celdas de aproximadamente 10 km**.
-- **Caso inicial para ensayos:** 60 sitios candidatos hipotéticos derivados de las celdas, elegir `K=8`, radio geométrico experimental `r=35 km`. Son parámetros configurables y sujetos a análisis de sensibilidad, no valores oficiales.
+- **Caso inicial para ensayos:** 60 sitios candidatos hipotéticos derivados de las celdas, elegir `K=8`, radio geométrico experimental `r=35 km`. El [diagnóstico de sensibilidad](docs/analisis_experimental/diagnostico_v1.md) encontró saturación y fijó **`K=8, r=20 km` para las corridas académicas**. Son parámetros experimentales, no valores oficiales.
 - **Dos modos:** precargado (caso MINAM congelado) y manual (el usuario introduce objetivos y sitios candidatos con coordenadas).
 - **Fuera del alcance v1:** predicción de incendios, índice meteorológico de peligro, detección real, instalación de torres, beneficio económico, hectáreas protegidas y decisiones operativas de respuesta.
 
@@ -83,7 +83,7 @@ En una prueba preliminar con **16 candidatas y `K=4`**, la búsqueda exhaustiva 
 
 ## 6. Cuatro corridas experimentales
 
-Se mantendrán **constantes** datos, celdas, 60 candidatas, `K=8`, radio, fitness, selección, cruzamiento, reparación y elitismo. Se cambiará **un parámetro por corrida**:
+Se mantuvieron **constantes** datos, celdas, 60 candidatas, `K=8`, radio **20 km**, fitness, selección, cruzamiento, reparación y elitismo. Se cambió **un parámetro por corrida**:
 
 | Corrida | Población | Generaciones | Mutación por gen | Semilla | Propósito |
 |---|---:|---:|---:|---:|---|
@@ -92,7 +92,7 @@ Se mantendrán **constantes** datos, celdas, 60 candidatas, `K=8`, radio, fitnes
 | 3 | 50 | 100 | 0,05 | 42 | Explorar efecto de mayor mutación. |
 | 4 | 50 | 300 | 0,02 | 42 | Explorar efecto de más generaciones. |
 
-En cada corrida se guardarán mejor cobertura, curva de convergencia, tiempo y número de evaluaciones. Se comparará **calidad y costo computacional**: cobertura final, mejor cobertura alcanzada tras un mismo número de evaluaciones y tiempo por evaluación. Poblaciones mayores y más generaciones consumen más evaluaciones; una mejora en la corrida 2 o 4 **no se atribuirá solo al parámetro cambiado**. **La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias.** Las cuatro corridas son demostrativas; para comparar estabilidad se repetirán las configuraciones con varias semillas (propuesta: 20) y se informará dispersión. También se analizarán por separado cambios de `r`, `K` y tamaño de celda, sin mezclarlos con la comparación principal.
+Cada corrida conserva cobertura, sitios, cromosoma, curvas, primera evaluación, tiempo y evaluaciones totales en el [archivo final v1](docs/experimentos_finales/v1/informe.md). Se compararon calidad y costo computacional, y se ejecutaron **20 semillas adicionales por configuración** en un análisis separado. Poblaciones mayores y más generaciones consumen más evaluaciones; una mejora observada con una semilla no se atribuye automáticamente al parámetro cambiado. La misma semilla reproduce cada configuración, pero no hace idénticas todas sus decisiones aleatorias. Los cambios de radio y `K` se estudiaron aparte; el tamaño de celda queda pendiente.
 
 ## 7. Datos, procedencia y controles
 
@@ -132,7 +132,7 @@ docs/      metodología del grafo; informe académico y resultados finales pendi
 
 ## 9. Plan de construcción
 
-Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–5 están completas; sigue la fase 6, experimentos finales del curso.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran los resultados y las limitaciones.
+Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable existe y supera la comprobación indicada. **Las fases 1–5 y las cuatro corridas de la fase 6 están completas; continúa la fase 7 y queda la sensibilidad del tamaño de celda.** La [auditoría de datos](data/audit_report.md) y la [documentación del backend](backend/README.md) registran resultados y limitaciones.
 
 ### Fase 1 — Datos y caso precargado
 
@@ -162,7 +162,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **3.4.** Registrar semilla, mejor individuo por generación, evaluaciones y tiempo; conservar una población de tamaño constante y soluciones factibles.
 - [x] **3.5.** Probar que cruce/mutación/reparación no cambian élites ni generan cromosomas fuera de `K`, y que una semilla fija reproduce la ejecución. Inspeccionar frecuencias de selección de sitios tras la reparación para detectar sesgos inesperados.
 
-**Fase cerrada:** 25 pruebas de `pytest` (fases 2 y 3) pasan. En un caso manual pequeño el AG devuelve `K` sitios válidos, su historial se reproduce y se contrasta con aleatorio, voraz y óptimo exhaustivo. El caso precargado pasa una prueba corta de factibilidad, sin ejecutar aún las cuatro corridas finales. Detalles y ejemplo: [backend/README.md](backend/README.md). `evaluations` mide soluciones completas para AG, aleatorio y exacto; en voraz mide ganancias marginales, por lo que esa cifra no es directamente equivalente entre métodos.
+**Fase cerrada:** 25 pruebas de `pytest` (fases 2 y 3) pasan. En un caso manual pequeño el AG devuelve `K` sitios válidos, su historial se reproduce y se contrasta con aleatorio, voraz y óptimo exhaustivo. La prueba corta inicial del caso precargado precedió al [experimento final](docs/experimentos_finales/v1/informe.md). Detalles y ejemplo: [backend/README.md](backend/README.md). `evaluations` mide soluciones completas para AG y aleatorio; en voraz mide ganancias marginales, por lo que esa cifra no es directamente equivalente entre métodos.
 
 ### Fase 4 — Backend HTTP
 
@@ -172,7 +172,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **4.4.** Implementar `POST /api/v1/optimize` y `POST /api/v1/experiments/four-runs` con parámetros y resultados trazables.
 - [x] **4.5.** Probar respuestas correctas y errores de validación con `pytest`/cliente de FastAPI.
 
-**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. La suite actual suma 36 pruebas, incluidas siete de API y cuatro del grafo. El endpoint de cuatro corridas se probó con un caso manual pequeño; las corridas finales del caso Amazonas siguen en la fase 6. Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
+**Fase cerrada:** los dos modos consultan el motor por HTTP; las respuestas incluyen unidad del fitness, procedencia, hashes, parámetros y advertencia de interpretación. La suite suma 36 pruebas, incluidas siete de API y cuatro del grafo. El endpoint se probó primero con un caso manual pequeño y después se utilizó para [archivar el caso Amazonas](docs/experimentos_finales/v1/informe.md). Comando de instalación, ejecución y cuerpos de ejemplo: [backend/README.md](backend/README.md).
 
 ### Fase 5 — Frontend y visualización
 
@@ -182,7 +182,7 @@ Las fases se hacen **en orden**. Se marca una casilla solo cuando el entregable 
 - [x] **5.4.** Mostrar solución, celdas cubiertas/no cubiertas, gráfico de convergencia y comparación AG/aleatorio/voraz/exacto pequeño.
 - [x] **5.5.** Exportar resultados y configuración en JSON/CSV; comprobar que las etiquetas no afirman detección o protección real.
 
-La interfaz también incluye grafo bipartito, historial local y pantalla de cuatro corridas. La compilación, las pruebas del backend y una prueba funcional de navegador pasan. El rediseño se revisó a 1440 px y 1024 px con [capturas antes/después](design/DESIGN.md). La prueba de cuatro corridas usó un escenario manual pequeño y no constituye el experimento final del caso Amazonas.
+La interfaz también incluye grafo bipartito, historial local y pantalla de cuatro corridas. La compilación, las pruebas del backend y una prueba funcional de navegador pasan. El rediseño se revisó a 1440 px y 1024 px con [capturas antes/después](design/DESIGN.md). Las pruebas de navegador no reemplazan el [archivo final reproducible de Amazonas](docs/experimentos_finales/v1/informe.md).
 
 **Ampliación didáctica opcional:** permitir selección por ruleta en el panel avanzado una vez que el flujo principal funcione. Si se añade, sus probabilidades deben usar fitness no negativo y tratar explícitamente el caso en que todos los individuos tengan fitness cero (selección uniforme). El valor predeterminado seguirá siendo torneo; las cuatro corridas principales mantendrán torneo fijo. Una comparación torneo/ruleta requerirá un experimento separado con varias semillas.
 
@@ -190,15 +190,15 @@ La interfaz también incluye grafo bipartito, historial local y pantalla de cuat
 
 ### Fase 6 — Experimentos del curso
 
-**Diagnóstico exploratorio completado:** [barrida de K y radio, controles de fitness y referencia exacta](docs/analisis_experimental/diagnostico_v1.md). El caso original `K=8, r=35 km` satura 129/129 celdas. Para las corridas académicas se propone conservar los datos v1 y usar `K=8, r=20 km` como configuración experimental versionada; falta fijarla formalmente y archivar los resultados finales. Los JSON exploratorios no sustituyen ese archivo final.
+**Corridas finales archivadas:** [configuración, respuesta API, certificado exacto, 20 semillas, figuras e informe](docs/experimentos_finales/v1/informe.md). El [diagnóstico exploratorio](docs/analisis_experimental/diagnostico_v1.md) justificó cambiar solo el radio del caso original de 35 a 20 km para evitar saturación. Los JSON exploratorios permanecen separados del archivo final.
 
-- [ ] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
-- [ ] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
-- [ ] **6.3.** Comparar cada corrida con aleatorio y voraz; usar exacto solamente donde el tamaño lo permita. Evaluar cobertura frente a **número de evaluaciones y tiempo**, además de cobertura final, porque las cuatro configuraciones tienen costos distintos. No presentar al AG como superior si empata o queda por debajo.
-- [ ] **6.4.** Hacer sensibilidad independiente a tamaño de celda, radio y `K`; registrar cómo cambian cobertura e interpretación.
-- [ ] **6.5.** Si se hacen afirmaciones de estabilidad, repetir con varias semillas y presentar distribución, no solo una ejecución.
+- [x] **6.1.** Fijar y documentar la versión del caso final (datos, celdas, candidatas, `K`, radio y operadores).
+- [x] **6.2.** Ejecutar las **cuatro corridas** de la sección 6; archivar parámetros, semilla, curvas, fitness, evaluaciones y tiempos.
+- [x] **6.3.** Comparar cada corrida con aleatorio y voraz; certificar el óptimo con MILP en un análisis separado. Evaluar cobertura frente a **número de evaluaciones y tiempo**, además de cobertura final. No presentar al AG como superior si empata o queda por debajo.
+- [ ] **6.4.** Sensibilidad de radio y `K` completada; falta el estudio independiente del **tamaño de celda**, que generaría otra versión de celdas y candidatas.
+- [x] **6.5.** Ejecutar 20 semillas adicionales por configuración y presentar distribución, separada de las cuatro corridas principales; evitar afirmaciones estadísticas no probadas.
 
-**Fase cerrada cuando:** tablas y gráficos se regeneran desde scripts y archivos de configuración versionados.
+**Las cuatro corridas y sus tablas y gráficos están cerrados y son reproducibles.** La casilla 6.4 mantiene visible el estudio de tamaño de celda pendiente; no altera el archivo académico v1.
 
 ### Fase 7 — Informe y revisión final
 

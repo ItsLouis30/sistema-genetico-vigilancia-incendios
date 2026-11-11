@@ -1,0 +1,7752 @@
+{
+  "scenario": {
+    "schema_version": "1.0.0",
+    "mode": "preloaded",
+    "targets": [
+      {
+        "id": "T001",
+        "latitude": -5.82344684,
+        "longitude": -78.67469379,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -872,
+          -65
+        ],
+        "source_objectids": [
+          37210
+        ]
+      },
+      {
+        "id": "T002",
+        "latitude": -6.04053493,
+        "longitude": -78.58675883,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -871,
+          -68
+        ],
+        "source_objectids": [
+          44467
+        ]
+      },
+      {
+        "id": "T003",
+        "latitude": -5.95777729,
+        "longitude": -78.60327897,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -871,
+          -67
+        ],
+        "source_objectids": [
+          44506,
+          48020
+        ]
+      },
+      {
+        "id": "T004",
+        "latitude": -5.87185017,
+        "longitude": -78.62041386,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -871,
+          -66
+        ],
+        "source_objectids": [
+          44518,
+          44545,
+          44552,
+          48048,
+          48059,
+          48068
+        ]
+      },
+      {
+        "id": "T005",
+        "latitude": -5.81001743,
+        "longitude": -78.63579725,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -871,
+          -65
+        ],
+        "source_objectids": [
+          44560,
+          44561,
+          44565,
+          44572,
+          44589,
+          47178,
+          48073
+        ]
+      },
+      {
+        "id": "T006",
+        "latitude": -6.04494242,
+        "longitude": -78.55204301,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -68
+        ],
+        "source_objectids": [
+          37206,
+          37382,
+          44461,
+          44471,
+          47137
+        ]
+      },
+      {
+        "id": "T007",
+        "latitude": -6.01050177,
+        "longitude": -78.53727198,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -67
+        ],
+        "source_objectids": [
+          48005,
+          48007
+        ]
+      },
+      {
+        "id": "T008",
+        "latitude": -5.8604558,
+        "longitude": -78.55418055,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -66
+        ],
+        "source_objectids": [
+          44546,
+          44548,
+          48054,
+          48067
+        ]
+      },
+      {
+        "id": "T009",
+        "latitude": -5.82930234,
+        "longitude": -78.53720021,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -65
+        ],
+        "source_objectids": [
+          44556,
+          44558,
+          44563,
+          48072
+        ]
+      },
+      {
+        "id": "T010",
+        "latitude": -5.73278554,
+        "longitude": -78.49328048,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -64
+        ],
+        "source_objectids": [
+          48093
+        ]
+      },
+      {
+        "id": "T011",
+        "latitude": -5.61935564,
+        "longitude": -78.52450295,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -63
+        ],
+        "source_objectids": [
+          44625,
+          44628,
+          44633,
+          48111
+        ]
+      },
+      {
+        "id": "T012",
+        "latitude": -5.51529719,
+        "longitude": -78.53094301,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -62
+        ],
+        "source_objectids": [
+          44643,
+          44647,
+          44661,
+          44664,
+          44665
+        ]
+      },
+      {
+        "id": "T013",
+        "latitude": -5.44810171,
+        "longitude": -78.49842659,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -870,
+          -61
+        ],
+        "source_objectids": [
+          44671,
+          44692,
+          48130
+        ]
+      },
+      {
+        "id": "T014",
+        "latitude": -6.06451337,
+        "longitude": -78.47321375,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -68
+        ],
+        "source_objectids": [
+          39132,
+          44445,
+          47984,
+          47988,
+          47992,
+          47994
+        ]
+      },
+      {
+        "id": "T015",
+        "latitude": -5.85156351,
+        "longitude": -78.4630527,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -66
+        ],
+        "source_objectids": [
+          44542,
+          44547,
+          44550,
+          48064
+        ]
+      },
+      {
+        "id": "T016",
+        "latitude": -5.82223173,
+        "longitude": -78.42599418,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -65
+        ],
+        "source_objectids": [
+          44553,
+          44568
+        ]
+      },
+      {
+        "id": "T017",
+        "latitude": -5.71092381,
+        "longitude": -78.46936625,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -64
+        ],
+        "source_objectids": [
+          44609,
+          44612,
+          44614,
+          44616,
+          47215,
+          48096
+        ]
+      },
+      {
+        "id": "T018",
+        "latitude": -5.62312619,
+        "longitude": -78.4481511,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -63
+        ],
+        "source_objectids": [
+          37213,
+          40848,
+          44624,
+          48110,
+          48114,
+          48115
+        ]
+      },
+      {
+        "id": "T019",
+        "latitude": -5.51376695,
+        "longitude": -78.46487271,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -62
+        ],
+        "source_objectids": [
+          40748,
+          40749,
+          44652,
+          44655,
+          44657,
+          44658,
+          44660,
+          48122,
+          48128,
+          48129
+        ]
+      },
+      {
+        "id": "T020",
+        "latitude": -5.47365404,
+        "longitude": -78.45339589,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -869,
+          -61
+        ],
+        "source_objectids": [
+          44666,
+          44670
+        ]
+      },
+      {
+        "id": "T021",
+        "latitude": -6.26882084,
+        "longitude": -78.34927543,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -868,
+          -70
+        ],
+        "source_objectids": [
+          37105
+        ]
+      },
+      {
+        "id": "T022",
+        "latitude": -6.16013793,
+        "longitude": -78.3384455,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -868,
+          -69
+        ],
+        "source_objectids": [
+          44392,
+          47090
+        ]
+      },
+      {
+        "id": "T023",
+        "latitude": -6.03146102,
+        "longitude": -78.37422189,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -868,
+          -68
+        ],
+        "source_objectids": [
+          39135,
+          39138,
+          47997
+        ]
+      },
+      {
+        "id": "T024",
+        "latitude": -5.85996103,
+        "longitude": -78.38198626,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -868,
+          -66
+        ],
+        "source_objectids": [
+          44538,
+          44543
+        ]
+      },
+      {
+        "id": "T025",
+        "latitude": -5.81801676,
+        "longitude": -78.36015297,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -868,
+          -65
+        ],
+        "source_objectids": [
+          44554,
+          44564,
+          44582,
+          47172
+        ]
+      },
+      {
+        "id": "T026",
+        "latitude": -6.38984862,
+        "longitude": -78.2361611,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -72
+        ],
+        "source_objectids": [
+          44275
+        ]
+      },
+      {
+        "id": "T027",
+        "latitude": -6.33588832,
+        "longitude": -78.25322551,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -71
+        ],
+        "source_objectids": [
+          37085,
+          37093
+        ]
+      },
+      {
+        "id": "T028",
+        "latitude": -6.26354892,
+        "longitude": -78.28548743,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -70
+        ],
+        "source_objectids": [
+          37100,
+          37104,
+          44344,
+          47923,
+          47935
+        ]
+      },
+      {
+        "id": "T029",
+        "latitude": -6.12785524,
+        "longitude": -78.25203929,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -69
+        ],
+        "source_objectids": [
+          44398
+        ]
+      },
+      {
+        "id": "T030",
+        "latitude": -6.04855333,
+        "longitude": -78.29044227,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -68
+        ],
+        "source_objectids": [
+          37381,
+          37397,
+          44454
+        ]
+      },
+      {
+        "id": "T031",
+        "latitude": -5.96031678,
+        "longitude": -78.22427887,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -67
+        ],
+        "source_objectids": [
+          44502
+        ]
+      },
+      {
+        "id": "T032",
+        "latitude": -5.87520483,
+        "longitude": -78.2474723,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -66
+        ],
+        "source_objectids": [
+          48057,
+          48058,
+          48063
+        ]
+      },
+      {
+        "id": "T033",
+        "latitude": -5.8015721,
+        "longitude": -78.27241141,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -867,
+          -65
+        ],
+        "source_objectids": [
+          44559,
+          44567,
+          44577,
+          44597
+        ]
+      },
+      {
+        "id": "T034",
+        "latitude": -6.39471626,
+        "longitude": -78.16026768,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -72
+        ],
+        "source_objectids": [
+          47897,
+          47898
+        ]
+      },
+      {
+        "id": "T035",
+        "latitude": -6.32115085,
+        "longitude": -78.17358591,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -71
+        ],
+        "source_objectids": [
+          37089,
+          37090,
+          37098,
+          44307,
+          44318,
+          47909
+        ]
+      },
+      {
+        "id": "T036",
+        "latitude": -6.26217292,
+        "longitude": -78.1811528,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -70
+        ],
+        "source_objectids": [
+          37103,
+          44329,
+          47062,
+          47063,
+          47064,
+          47065,
+          47066,
+          47067
+        ]
+      },
+      {
+        "id": "T037",
+        "latitude": -6.12622468,
+        "longitude": -78.18316214,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -69
+        ],
+        "source_objectids": [
+          44404,
+          44405,
+          47962
+        ]
+      },
+      {
+        "id": "T038",
+        "latitude": -6.081523,
+        "longitude": -78.18860172,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -68
+        ],
+        "source_objectids": [
+          44414,
+          44421,
+          44426,
+          44433,
+          44440,
+          47975,
+          47991,
+          48003
+        ]
+      },
+      {
+        "id": "T039",
+        "latitude": -5.97718975,
+        "longitude": -78.19145849,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -67
+        ],
+        "source_objectids": [
+          44482,
+          44483,
+          44488,
+          44495,
+          44503,
+          48035,
+          48036
+        ]
+      },
+      {
+        "id": "T040",
+        "latitude": -5.88596996,
+        "longitude": -78.19717999,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -866,
+          -66
+        ],
+        "source_objectids": [
+          44509,
+          44522,
+          44532,
+          44544,
+          44549,
+          48047,
+          48051,
+          48060
+        ]
+      },
+      {
+        "id": "T041",
+        "latitude": -6.56756228,
+        "longitude": -78.04255088,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -74
+        ],
+        "source_objectids": [
+          47857
+        ]
+      },
+      {
+        "id": "T042",
+        "latitude": -6.52197476,
+        "longitude": -78.07886273,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -73
+        ],
+        "source_objectids": [
+          44176,
+          46967,
+          47862,
+          47864,
+          47866,
+          47878
+        ]
+      },
+      {
+        "id": "T043",
+        "latitude": -6.40411461,
+        "longitude": -78.0450507,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -72
+        ],
+        "source_objectids": [
+          44264,
+          44267
+        ]
+      },
+      {
+        "id": "T044",
+        "latitude": -6.32038677,
+        "longitude": -78.0427517,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -71
+        ],
+        "source_objectids": [
+          44316
+        ]
+      },
+      {
+        "id": "T045",
+        "latitude": -6.25161962,
+        "longitude": -78.06959759,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -70
+        ],
+        "source_objectids": [
+          44338,
+          44340,
+          44349
+        ]
+      },
+      {
+        "id": "T046",
+        "latitude": -6.15447839,
+        "longitude": -78.06874955,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -69
+        ],
+        "source_objectids": [
+          44373,
+          47951,
+          47956,
+          47958
+        ]
+      },
+      {
+        "id": "T047",
+        "latitude": -6.04469581,
+        "longitude": -78.11067436,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -68
+        ],
+        "source_objectids": [
+          37109,
+          44463,
+          48002
+        ]
+      },
+      {
+        "id": "T048",
+        "latitude": -5.94078435,
+        "longitude": -78.08175063,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -67
+        ],
+        "source_objectids": [
+          39146,
+          39147,
+          39148,
+          39149,
+          44504,
+          48033,
+          48039
+        ]
+      },
+      {
+        "id": "T049",
+        "latitude": -5.91252817,
+        "longitude": -78.08698658,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -66
+        ],
+        "source_objectids": [
+          37121,
+          37122,
+          39150,
+          44510,
+          44524,
+          44533,
+          47165,
+          48043,
+          48044,
+          48046
+        ]
+      },
+      {
+        "id": "T050",
+        "latitude": -4.90257771,
+        "longitude": -78.06872642,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -55
+        ],
+        "source_objectids": [
+          44763,
+          44764
+        ]
+      },
+      {
+        "id": "T051",
+        "latitude": -4.70510776,
+        "longitude": -78.05885798,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -865,
+          -53
+        ],
+        "source_objectids": [
+          40879
+        ]
+      },
+      {
+        "id": "T052",
+        "latitude": -6.83847348,
+        "longitude": -77.95613505,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -77
+        ],
+        "source_objectids": [
+          43931
+        ]
+      },
+      {
+        "id": "T053",
+        "latitude": -6.666804,
+        "longitude": -78.00076093,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -75
+        ],
+        "source_objectids": [
+          44110,
+          47839
+        ]
+      },
+      {
+        "id": "T054",
+        "latitude": -6.60411997,
+        "longitude": -77.9794121,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -74
+        ],
+        "source_objectids": [
+          44116,
+          44118,
+          44122,
+          44140,
+          44155,
+          46921,
+          47849,
+          47850,
+          47851,
+          47858
+        ]
+      },
+      {
+        "id": "T055",
+        "latitude": -6.51907722,
+        "longitude": -78.00038937,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -73
+        ],
+        "source_objectids": [
+          39040,
+          44172,
+          46962,
+          46968,
+          46974,
+          47863,
+          47876,
+          47877
+        ]
+      },
+      {
+        "id": "T056",
+        "latitude": -6.41366304,
+        "longitude": -78.0219769,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -72
+        ],
+        "source_objectids": [
+          39076,
+          44233,
+          44249,
+          44270,
+          44272
+        ]
+      },
+      {
+        "id": "T057",
+        "latitude": -6.35353664,
+        "longitude": -77.98483757,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -71
+        ],
+        "source_objectids": [
+          37377,
+          39081,
+          39084,
+          39087,
+          40684,
+          40686,
+          40687,
+          40688,
+          40689,
+          40691,
+          44277,
+          44298
+        ]
+      },
+      {
+        "id": "T058",
+        "latitude": -6.21021724,
+        "longitude": -77.96401672,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -70
+        ],
+        "source_objectids": [
+          39091,
+          44354
+        ]
+      },
+      {
+        "id": "T059",
+        "latitude": -6.1588984,
+        "longitude": -77.99515233,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -69
+        ],
+        "source_objectids": [
+          39094,
+          40708,
+          40711,
+          44363,
+          44369,
+          44370,
+          44372,
+          44381,
+          44399,
+          47954,
+          47960,
+          47970
+        ]
+      },
+      {
+        "id": "T060",
+        "latitude": -6.05509091,
+        "longitude": -77.96919656,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -68
+        ],
+        "source_objectids": [
+          39131,
+          44453,
+          44458,
+          44474,
+          47976,
+          47999
+        ]
+      },
+      {
+        "id": "T061",
+        "latitude": -5.97888186,
+        "longitude": -77.99325883,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -67
+        ],
+        "source_objectids": [
+          37115,
+          37116,
+          37117,
+          37118,
+          37119,
+          37120,
+          39141,
+          39142,
+          39144,
+          39145,
+          44485,
+          44507,
+          48004,
+          48017,
+          48018,
+          48021,
+          48022,
+          48023,
+          48024,
+          48025,
+          48026,
+          48028,
+          48031
+        ]
+      },
+      {
+        "id": "T062",
+        "latitude": -5.91544869,
+        "longitude": -78.00187513,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -66
+        ],
+        "source_objectids": [
+          39153,
+          44513,
+          44521
+        ]
+      },
+      {
+        "id": "T063",
+        "latitude": -5.7893765,
+        "longitude": -77.96954385,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -65
+        ],
+        "source_objectids": [
+          44578,
+          44580
+        ]
+      },
+      {
+        "id": "T064",
+        "latitude": -5.60501332,
+        "longitude": -78.00228323,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -63
+        ],
+        "source_objectids": [
+          44636,
+          47222
+        ]
+      },
+      {
+        "id": "T065",
+        "latitude": -4.77078252,
+        "longitude": -78.02562715,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -54
+        ],
+        "source_objectids": [
+          44767,
+          44768
+        ]
+      },
+      {
+        "id": "T066",
+        "latitude": -4.76055914,
+        "longitude": -78.01314503,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -864,
+          -53
+        ],
+        "source_objectids": [
+          44769
+        ]
+      },
+      {
+        "id": "T067",
+        "latitude": -6.93371129,
+        "longitude": -77.90219363,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -78
+        ],
+        "source_objectids": [
+          43838,
+          43844,
+          47769,
+          47774
+        ]
+      },
+      {
+        "id": "T068",
+        "latitude": -6.86429602,
+        "longitude": -77.90385476,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -77
+        ],
+        "source_objectids": [
+          43862,
+          43878,
+          43923,
+          47787,
+          47788
+        ]
+      },
+      {
+        "id": "T069",
+        "latitude": -6.79544289,
+        "longitude": -77.90689835,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -76
+        ],
+        "source_objectids": [
+          43940,
+          44026
+        ]
+      },
+      {
+        "id": "T070",
+        "latitude": -6.68674415,
+        "longitude": -77.91580358,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -75
+        ],
+        "source_objectids": [
+          47837
+        ]
+      },
+      {
+        "id": "T071",
+        "latitude": -6.59812398,
+        "longitude": -77.92809147,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -74
+        ],
+        "source_objectids": [
+          40650,
+          40652,
+          40653,
+          46914
+        ]
+      },
+      {
+        "id": "T072",
+        "latitude": -6.51687865,
+        "longitude": -77.90812021,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -73
+        ],
+        "source_objectids": [
+          40936,
+          44184,
+          46975,
+          47861,
+          47867,
+          47869,
+          47871,
+          47881
+        ]
+      },
+      {
+        "id": "T073",
+        "latitude": -6.41283767,
+        "longitude": -77.90156565,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -72
+        ],
+        "source_objectids": [
+          37396,
+          39079,
+          40672,
+          40674,
+          40676,
+          40677,
+          44228,
+          47891
+        ]
+      },
+      {
+        "id": "T074",
+        "latitude": -6.33100795,
+        "longitude": -77.90262214,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -71
+        ],
+        "source_objectids": [
+          40690,
+          40692,
+          40693,
+          40694,
+          40695,
+          44284,
+          44299,
+          44317,
+          44321,
+          44324,
+          44325,
+          47901
+        ]
+      },
+      {
+        "id": "T075",
+        "latitude": -6.24025148,
+        "longitude": -77.90079219,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -70
+        ],
+        "source_objectids": [
+          37108,
+          37432,
+          40700,
+          40703,
+          44331,
+          44343,
+          44352,
+          44358,
+          47925,
+          47931
+        ]
+      },
+      {
+        "id": "T076",
+        "latitude": -6.16360758,
+        "longitude": -77.90192527,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -69
+        ],
+        "source_objectids": [
+          39093,
+          39100,
+          39102,
+          39110,
+          40705,
+          40706,
+          40825,
+          44366,
+          44378,
+          44401,
+          44411,
+          47944
+        ]
+      },
+      {
+        "id": "T077",
+        "latitude": -6.05788041,
+        "longitude": -77.91113827,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -68
+        ],
+        "source_objectids": [
+          37157,
+          44437,
+          44450,
+          44452,
+          44460,
+          44465,
+          44477
+        ]
+      },
+      {
+        "id": "T078",
+        "latitude": -6.00438761,
+        "longitude": -77.92638553,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -67
+        ],
+        "source_objectids": [
+          37113,
+          37114,
+          48009,
+          48010,
+          48011,
+          48012,
+          48014
+        ]
+      },
+      {
+        "id": "T079",
+        "latitude": -5.89382039,
+        "longitude": -77.92698069,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -66
+        ],
+        "source_objectids": [
+          39154,
+          39155,
+          44517
+        ]
+      },
+      {
+        "id": "T080",
+        "latitude": -5.78609803,
+        "longitude": -77.90069563,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -65
+        ],
+        "source_objectids": [
+          40724,
+          44569,
+          44570,
+          47177,
+          48088
+        ]
+      },
+      {
+        "id": "T081",
+        "latitude": -5.74423448,
+        "longitude": -77.90993479,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -64
+        ],
+        "source_objectids": [
+          40726,
+          40728,
+          48090,
+          48091
+        ]
+      },
+      {
+        "id": "T082",
+        "latitude": -4.78036685,
+        "longitude": -77.94355859,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -863,
+          -54
+        ],
+        "source_objectids": [
+          44766
+        ]
+      },
+      {
+        "id": "T083",
+        "latitude": -6.94145323,
+        "longitude": -77.81954687,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -78
+        ],
+        "source_objectids": [
+          43832,
+          47767,
+          47775
+        ]
+      },
+      {
+        "id": "T084",
+        "latitude": -6.87550049,
+        "longitude": -77.81980653,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -77
+        ],
+        "source_objectids": [
+          43859,
+          43924
+        ]
+      },
+      {
+        "id": "T085",
+        "latitude": -6.66998244,
+        "longitude": -77.82586364,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -75
+        ],
+        "source_objectids": [
+          44088,
+          44098,
+          44100,
+          47841
+        ]
+      },
+      {
+        "id": "T086",
+        "latitude": -6.58931163,
+        "longitude": -77.81511749,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -74
+        ],
+        "source_objectids": [
+          39008,
+          39009,
+          39010,
+          44120,
+          44138,
+          44141,
+          44143,
+          44157,
+          46908,
+          47859
+        ]
+      },
+      {
+        "id": "T087",
+        "latitude": -6.5147029,
+        "longitude": -77.81191071,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -73
+        ],
+        "source_objectids": [
+          44171,
+          44180,
+          46966,
+          47868,
+          47873,
+          47880
+        ]
+      },
+      {
+        "id": "T088",
+        "latitude": -6.42415946,
+        "longitude": -77.84743461,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -72
+        ],
+        "source_objectids": [
+          39065,
+          40679,
+          40868,
+          47007,
+          47022,
+          47885
+        ]
+      },
+      {
+        "id": "T089",
+        "latitude": -6.32887069,
+        "longitude": -77.82258557,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -71
+        ],
+        "source_objectids": [
+          37378,
+          37379,
+          40683,
+          44296,
+          44322,
+          44323,
+          47916
+        ]
+      },
+      {
+        "id": "T090",
+        "latitude": -6.24011758,
+        "longitude": -77.81680185,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -70
+        ],
+        "source_objectids": [
+          37383,
+          37430,
+          37431,
+          39090,
+          40698,
+          40701,
+          40702,
+          44334,
+          47932,
+          47933
+        ]
+      },
+      {
+        "id": "T091",
+        "latitude": -6.13483131,
+        "longitude": -77.80021143,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -69
+        ],
+        "source_objectids": [
+          39092,
+          40710,
+          44406,
+          44409,
+          47122
+        ]
+      },
+      {
+        "id": "T092",
+        "latitude": -6.0698414,
+        "longitude": -77.82456005,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -68
+        ],
+        "source_objectids": [
+          37162,
+          37205,
+          44418,
+          44423,
+          44425,
+          44432,
+          44435,
+          44438,
+          44443,
+          44447,
+          44468,
+          44472,
+          44473,
+          47993,
+          47995
+        ]
+      },
+      {
+        "id": "T093",
+        "latitude": -5.97458759,
+        "longitude": -77.79561231,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -67
+        ],
+        "source_objectids": [
+          44497
+        ]
+      },
+      {
+        "id": "T094",
+        "latitude": -5.91116779,
+        "longitude": -77.81600575,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -66
+        ],
+        "source_objectids": [
+          39151,
+          39152,
+          44514,
+          44520,
+          44529
+        ]
+      },
+      {
+        "id": "T095",
+        "latitude": -5.77582742,
+        "longitude": -77.82863357,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -65
+        ],
+        "source_objectids": [
+          44593,
+          47182
+        ]
+      },
+      {
+        "id": "T096",
+        "latitude": -4.74191071,
+        "longitude": -77.83345016,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -862,
+          -53
+        ],
+        "source_objectids": [
+          44770,
+          44771
+        ]
+      },
+      {
+        "id": "T097",
+        "latitude": -6.96128671,
+        "longitude": -77.76062344,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -78
+        ],
+        "source_objectids": [
+          43816
+        ]
+      },
+      {
+        "id": "T098",
+        "latitude": -6.91631275,
+        "longitude": -77.75282287,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -77
+        ],
+        "source_objectids": [
+          43851
+        ]
+      },
+      {
+        "id": "T099",
+        "latitude": -6.81479033,
+        "longitude": -77.7642386,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -76
+        ],
+        "source_objectids": [
+          43953
+        ]
+      },
+      {
+        "id": "T100",
+        "latitude": -6.66909304,
+        "longitude": -77.74758237,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -75
+        ],
+        "source_objectids": [
+          44096
+        ]
+      },
+      {
+        "id": "T101",
+        "latitude": -6.58801212,
+        "longitude": -77.74667514,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -74
+        ],
+        "source_objectids": [
+          39006,
+          39007,
+          44115,
+          47853,
+          47854,
+          47855
+        ]
+      },
+      {
+        "id": "T102",
+        "latitude": -6.53625859,
+        "longitude": -77.75415521,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -73
+        ],
+        "source_objectids": [
+          39016,
+          39019,
+          39021,
+          39022,
+          39027,
+          39033
+        ]
+      },
+      {
+        "id": "T103",
+        "latitude": -6.3114253,
+        "longitude": -77.73374002,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -71
+        ],
+        "source_objectids": [
+          37380,
+          44791,
+          44792,
+          44793,
+          47039,
+          47051
+        ]
+      },
+      {
+        "id": "T104",
+        "latitude": -6.23765828,
+        "longitude": -77.750296,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -70
+        ],
+        "source_objectids": [
+          40704,
+          44330,
+          44335,
+          47071,
+          47930,
+          47942
+        ]
+      },
+      {
+        "id": "T105",
+        "latitude": -6.15448318,
+        "longitude": -77.73304404,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -69
+        ],
+        "source_objectids": [
+          44379,
+          44790
+        ]
+      },
+      {
+        "id": "T106",
+        "latitude": -6.05639751,
+        "longitude": -77.74307649,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -68
+        ],
+        "source_objectids": [
+          37110,
+          44424,
+          44442,
+          44476
+        ]
+      },
+      {
+        "id": "T107",
+        "latitude": -6.01523798,
+        "longitude": -77.74020997,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -67
+        ],
+        "source_objectids": [
+          44481
+        ]
+      },
+      {
+        "id": "T108",
+        "latitude": -5.88859265,
+        "longitude": -77.7618739,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -66
+        ],
+        "source_objectids": [
+          44511,
+          44530,
+          44541
+        ]
+      },
+      {
+        "id": "T109",
+        "latitude": -4.60897745,
+        "longitude": -77.72603126,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -861,
+          -52
+        ],
+        "source_objectids": [
+          44774,
+          44776
+        ]
+      },
+      {
+        "id": "T110",
+        "latitude": -6.49009834,
+        "longitude": -77.6230926,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -73
+        ],
+        "source_objectids": [
+          40669,
+          46978,
+          46988,
+          46996
+        ]
+      },
+      {
+        "id": "T111",
+        "latitude": -6.46171956,
+        "longitude": -77.64934256,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -72
+        ],
+        "source_objectids": [
+          40670
+        ]
+      },
+      {
+        "id": "T112",
+        "latitude": -6.31449422,
+        "longitude": -77.6459515,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -71
+        ],
+        "source_objectids": [
+          44328,
+          47037,
+          47040,
+          47044,
+          47047,
+          47048
+        ]
+      },
+      {
+        "id": "T113",
+        "latitude": -6.24281724,
+        "longitude": -77.64808784,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -70
+        ],
+        "source_objectids": [
+          44333,
+          47080
+        ]
+      },
+      {
+        "id": "T114",
+        "latitude": -6.15047742,
+        "longitude": -77.64488749,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -69
+        ],
+        "source_objectids": [
+          39103,
+          39104,
+          39108,
+          39109,
+          44391
+        ]
+      },
+      {
+        "id": "T115",
+        "latitude": -6.04653135,
+        "longitude": -77.63459374,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -860,
+          -68
+        ],
+        "source_objectids": [
+          37111,
+          37112,
+          39127,
+          39137,
+          44439,
+          44449
+        ]
+      },
+      {
+        "id": "T116",
+        "latitude": -6.60415993,
+        "longitude": -77.52173043,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -74
+        ],
+        "source_objectids": [
+          40646,
+          40859,
+          46918,
+          46928
+        ]
+      },
+      {
+        "id": "T117",
+        "latitude": -6.499551,
+        "longitude": -77.53304279,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -73
+        ],
+        "source_objectids": [
+          40657,
+          44218
+        ]
+      },
+      {
+        "id": "T118",
+        "latitude": -6.42525915,
+        "longitude": -77.51259894,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -72
+        ],
+        "source_objectids": [
+          46998,
+          47020
+        ]
+      },
+      {
+        "id": "T119",
+        "latitude": -6.2956364,
+        "longitude": -77.54553869,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -71
+        ],
+        "source_objectids": [
+          47056
+        ]
+      },
+      {
+        "id": "T120",
+        "latitude": -6.12835398,
+        "longitude": -77.55194143,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -69
+        ],
+        "source_objectids": [
+          39111,
+          39115,
+          44375,
+          44402,
+          44403,
+          44408
+        ]
+      },
+      {
+        "id": "T121",
+        "latitude": -6.08446287,
+        "longitude": -77.54426581,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -859,
+          -68
+        ],
+        "source_objectids": [
+          39121,
+          39122,
+          39126,
+          44416,
+          44434
+        ]
+      },
+      {
+        "id": "T122",
+        "latitude": -6.6374822,
+        "longitude": -77.44969108,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -858,
+          -74
+        ],
+        "source_objectids": [
+          40639
+        ]
+      },
+      {
+        "id": "T123",
+        "latitude": -6.49687925,
+        "longitude": -77.44549175,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -858,
+          -73
+        ],
+        "source_objectids": [
+          40659,
+          44192,
+          44215,
+          44801,
+          46982
+        ]
+      },
+      {
+        "id": "T124",
+        "latitude": -6.43939674,
+        "longitude": -77.43501491,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -858,
+          -72
+        ],
+        "source_objectids": [
+          44242
+        ]
+      },
+      {
+        "id": "T125",
+        "latitude": -6.27163432,
+        "longitude": -77.47071669,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -858,
+          -70
+        ],
+        "source_objectids": [
+          47061
+        ]
+      },
+      {
+        "id": "T126",
+        "latitude": -6.12860842,
+        "longitude": -77.49099605,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -858,
+          -69
+        ],
+        "source_objectids": [
+          44396
+        ]
+      },
+      {
+        "id": "T127",
+        "latitude": -6.50577305,
+        "longitude": -77.39265747,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -857,
+          -73
+        ],
+        "source_objectids": [
+          44196,
+          46977,
+          46989
+        ]
+      },
+      {
+        "id": "T128",
+        "latitude": -6.42228054,
+        "longitude": -77.37092961,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -857,
+          -72
+        ],
+        "source_objectids": [
+          44234,
+          44246,
+          44262,
+          47018
+        ]
+      },
+      {
+        "id": "T129",
+        "latitude": -6.21175404,
+        "longitude": -77.2478666,
+        "weight": 1,
+        "data_kind": "derived_from_observed_records",
+        "grid_index": [
+          -856,
+          -70
+        ],
+        "source_objectids": [
+          47073,
+          47083
+        ]
+      }
+    ],
+    "candidate_sites": [
+      {
+        "id": "S001",
+        "latitude": -5.82344684,
+        "longitude": -78.67469379,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T001",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S002",
+        "latitude": -4.60897745,
+        "longitude": -77.72603126,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T109",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S003",
+        "latitude": -6.21175404,
+        "longitude": -77.2478666,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T129",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S004",
+        "latitude": -6.93371129,
+        "longitude": -77.90219363,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T067",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S005",
+        "latitude": -5.78609803,
+        "longitude": -77.90069563,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T080",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S006",
+        "latitude": -6.33588832,
+        "longitude": -78.25322551,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T027",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S007",
+        "latitude": -6.3114253,
+        "longitude": -77.73374002,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T103",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S008",
+        "latitude": -4.90257771,
+        "longitude": -78.06872642,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T050",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S009",
+        "latitude": -6.6374822,
+        "longitude": -77.44969108,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T122",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S010",
+        "latitude": -5.44810171,
+        "longitude": -78.49842659,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T013",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S011",
+        "latitude": -5.8015721,
+        "longitude": -78.27241141,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T033",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S012",
+        "latitude": -6.60411997,
+        "longitude": -77.9794121,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T054",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S013",
+        "latitude": -6.06451337,
+        "longitude": -78.47321375,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T014",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S014",
+        "latitude": -6.1588984,
+        "longitude": -77.99515233,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T059",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S015",
+        "latitude": -6.08446287,
+        "longitude": -77.54426581,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T121",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S016",
+        "latitude": -6.66909304,
+        "longitude": -77.74758237,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T100",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S017",
+        "latitude": -5.94078435,
+        "longitude": -78.08175063,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T048",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S018",
+        "latitude": -6.42228054,
+        "longitude": -77.37092961,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T128",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S019",
+        "latitude": -5.71092381,
+        "longitude": -78.46936625,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T017",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S020",
+        "latitude": -5.97458759,
+        "longitude": -77.79561231,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T093",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S021",
+        "latitude": -6.40411461,
+        "longitude": -78.0450507,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T043",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S022",
+        "latitude": -6.49009834,
+        "longitude": -77.6230926,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T110",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S023",
+        "latitude": -6.12785524,
+        "longitude": -78.25203929,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T029",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S024",
+        "latitude": -5.60501332,
+        "longitude": -78.00228323,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T064",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S025",
+        "latitude": -4.70510776,
+        "longitude": -78.05885798,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T051",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S026",
+        "latitude": -6.2956364,
+        "longitude": -77.54553869,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T119",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S027",
+        "latitude": -4.74191071,
+        "longitude": -77.83345016,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T096",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S028",
+        "latitude": -6.5147029,
+        "longitude": -77.81191071,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T087",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S029",
+        "latitude": -6.13483131,
+        "longitude": -77.80021143,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T091",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S030",
+        "latitude": -6.33100795,
+        "longitude": -77.90262214,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T074",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S031",
+        "latitude": -5.95777729,
+        "longitude": -78.60327897,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T003",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S032",
+        "latitude": -6.91631275,
+        "longitude": -77.75282287,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T098",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S033",
+        "latitude": -5.96031678,
+        "longitude": -78.22427887,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T031",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S034",
+        "latitude": -5.85156351,
+        "longitude": -78.4630527,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T015",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S035",
+        "latitude": -6.79544289,
+        "longitude": -77.90689835,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T069",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S036",
+        "latitude": -6.00438761,
+        "longitude": -77.92638553,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T078",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S037",
+        "latitude": -6.42525915,
+        "longitude": -77.51259894,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T118",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S038",
+        "latitude": -6.52197476,
+        "longitude": -78.07886273,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T042",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S039",
+        "latitude": -6.15047742,
+        "longitude": -77.64488749,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T114",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S040",
+        "latitude": -6.25161962,
+        "longitude": -78.06959759,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T045",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S041",
+        "latitude": -6.26882084,
+        "longitude": -78.34927543,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T021",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S042",
+        "latitude": -4.78036685,
+        "longitude": -77.94355859,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T082",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S043",
+        "latitude": -5.89382039,
+        "longitude": -77.92698069,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T079",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S044",
+        "latitude": -6.39471626,
+        "longitude": -78.16026768,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T034",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S045",
+        "latitude": -6.04469581,
+        "longitude": -78.11067436,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T047",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S046",
+        "latitude": -5.61935564,
+        "longitude": -78.52450295,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T011",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S047",
+        "latitude": -6.24011758,
+        "longitude": -77.81680185,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T090",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S048",
+        "latitude": -6.68674415,
+        "longitude": -77.91580358,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T070",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S049",
+        "latitude": -6.03146102,
+        "longitude": -78.37422189,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T023",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S050",
+        "latitude": -6.26217292,
+        "longitude": -78.1811528,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T036",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S051",
+        "latitude": -6.81479033,
+        "longitude": -77.7642386,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T099",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S052",
+        "latitude": -6.49687925,
+        "longitude": -77.44549175,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T123",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S053",
+        "latitude": -6.04653135,
+        "longitude": -77.63459374,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T115",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S054",
+        "latitude": -6.42415946,
+        "longitude": -77.84743461,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T088",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S055",
+        "latitude": -6.05639751,
+        "longitude": -77.74307649,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T106",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S056",
+        "latitude": -6.51687865,
+        "longitude": -77.90812021,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T072",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S057",
+        "latitude": -6.16360758,
+        "longitude": -77.90192527,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T076",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S058",
+        "latitude": -6.24281724,
+        "longitude": -77.64808784,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T113",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S059",
+        "latitude": -5.88859265,
+        "longitude": -77.7618739,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T108",
+        "site_feasibility": "not_validated"
+      },
+      {
+        "id": "S060",
+        "latitude": -6.16013793,
+        "longitude": -78.3384455,
+        "data_kind": "experimental_candidate",
+        "derived_from_target_id": "T022",
+        "site_feasibility": "not_validated"
+      }
+    ],
+    "parameters": {
+      "k": 8,
+      "radius_km": 20.0,
+      "cell_size_km": 10.0
+    },
+    "scenario_id": "amazonas_minam_2024_cells10km_candidates60_v1",
+    "region": "Amazonas, Perú",
+    "derivation": {
+      "grid": "x=111.32*lon*cos(-6°), y=111.32*lat; floor(x/10), floor(y/10)",
+      "target_point": "media de coordenadas de registros dentro de cada celda",
+      "candidate_rule": "farthest-first determinista entre centroides de celdas; primer sitio=min(longitud,latitud,id)",
+      "coverage_semantics": "geométrica experimental; no visibilidad ni detección"
+    },
+    "source_snapshot_id": "minam_amazonas_2024_v1",
+    "source_query": "NOMBDEP = 'AMAZONAS' AND FEC_EMERGE LIKE '%2024'",
+    "observed_record_count": 559
+  },
+  "trace": {
+    "scenario_id": "amazonas_minam_2024_cells10km_candidates60_v1",
+    "scenario_sha256": "4b42d68305266b260a7082889f08f6ec6847a9e0b828c0c847dd119034ed8a25",
+    "source_snapshot_id": "minam_amazonas_2024_v1",
+    "source_snapshot_manifest_sha256": "608ed5ab493960f76b98dfb5a5cb4905b9bbd1bdb0988e4dfc83da8e7ff4087c",
+    "processed_scenario_sha256": "bbb5026389c5d0ee5f32f7b550df5a202dc13a236f9851678667a6a1f54f705a",
+    "data_origin": "minam_2024_derived",
+    "radius_kind": "experimental",
+    "fitness_unit": "distinct_historical_target_cells"
+  },
+  "runs": [
+    {
+      "run_number": 1,
+      "changed_parameter": "base",
+      "result": {
+        "method": "genetic",
+        "coverage": {
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "covered_target_ids": [
+            "T003",
+            "T004",
+            "T005",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T015",
+            "T016",
+            "T017",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T036",
+            "T037",
+            "T038",
+            "T039",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T047",
+            "T048",
+            "T049",
+            "T052",
+            "T053",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T060",
+            "T061",
+            "T062",
+            "T063",
+            "T067",
+            "T068",
+            "T069",
+            "T070",
+            "T071",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T093",
+            "T094",
+            "T095",
+            "T097",
+            "T098",
+            "T101",
+            "T102",
+            "T103",
+            "T104",
+            "T105",
+            "T106",
+            "T107",
+            "T108",
+            "T110",
+            "T111",
+            "T112",
+            "T113",
+            "T114",
+            "T115",
+            "T116",
+            "T117",
+            "T118",
+            "T119",
+            "T120",
+            "T121",
+            "T123",
+            "T124",
+            "T125",
+            "T126",
+            "T127",
+            "T128"
+          ],
+          "uncovered_target_ids": [
+            "T001",
+            "T002",
+            "T006",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T018",
+            "T019",
+            "T020",
+            "T026",
+            "T027",
+            "T032",
+            "T033",
+            "T034",
+            "T035",
+            "T040",
+            "T045",
+            "T046",
+            "T050",
+            "T051",
+            "T059",
+            "T064",
+            "T065",
+            "T066",
+            "T082",
+            "T092",
+            "T096",
+            "T099",
+            "T100",
+            "T109",
+            "T122",
+            "T129"
+          ],
+          "covered_count": 96,
+          "total_targets": 129,
+          "coverage_percentage": 74.4186046511628,
+          "fitness": 96
+        },
+        "chromosome": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evaluations": 5050,
+        "elapsed_seconds": 0.12794880000001285,
+        "seed": 42,
+        "config": {
+          "population_size": 50,
+          "generations": 100,
+          "mutation_probability": 0.02,
+          "crossover_probability": 0.8,
+          "seed": 42,
+          "tournament_size": 3,
+          "elite_count": 2
+        },
+        "history": [
+          {
+            "generation": 0,
+            "best_fitness": 74,
+            "mean_fitness": 58.46,
+            "evaluations": 50
+          },
+          {
+            "generation": 1,
+            "best_fitness": 74,
+            "mean_fitness": 64.16,
+            "evaluations": 100
+          },
+          {
+            "generation": 2,
+            "best_fitness": 82,
+            "mean_fitness": 66.56,
+            "evaluations": 150
+          },
+          {
+            "generation": 3,
+            "best_fitness": 82,
+            "mean_fitness": 68.72,
+            "evaluations": 200
+          },
+          {
+            "generation": 4,
+            "best_fitness": 88,
+            "mean_fitness": 70.4,
+            "evaluations": 250
+          },
+          {
+            "generation": 5,
+            "best_fitness": 88,
+            "mean_fitness": 71.92,
+            "evaluations": 300
+          },
+          {
+            "generation": 6,
+            "best_fitness": 88,
+            "mean_fitness": 74.24,
+            "evaluations": 350
+          },
+          {
+            "generation": 7,
+            "best_fitness": 88,
+            "mean_fitness": 72.64,
+            "evaluations": 400
+          },
+          {
+            "generation": 8,
+            "best_fitness": 88,
+            "mean_fitness": 76.46,
+            "evaluations": 450
+          },
+          {
+            "generation": 9,
+            "best_fitness": 88,
+            "mean_fitness": 75.58,
+            "evaluations": 500
+          },
+          {
+            "generation": 10,
+            "best_fitness": 88,
+            "mean_fitness": 77.06,
+            "evaluations": 550
+          },
+          {
+            "generation": 11,
+            "best_fitness": 88,
+            "mean_fitness": 76.6,
+            "evaluations": 600
+          },
+          {
+            "generation": 12,
+            "best_fitness": 88,
+            "mean_fitness": 78.94,
+            "evaluations": 650
+          },
+          {
+            "generation": 13,
+            "best_fitness": 88,
+            "mean_fitness": 78.86,
+            "evaluations": 700
+          },
+          {
+            "generation": 14,
+            "best_fitness": 92,
+            "mean_fitness": 78.56,
+            "evaluations": 750
+          },
+          {
+            "generation": 15,
+            "best_fitness": 92,
+            "mean_fitness": 79.02,
+            "evaluations": 800
+          },
+          {
+            "generation": 16,
+            "best_fitness": 92,
+            "mean_fitness": 80.3,
+            "evaluations": 850
+          },
+          {
+            "generation": 17,
+            "best_fitness": 92,
+            "mean_fitness": 79.98,
+            "evaluations": 900
+          },
+          {
+            "generation": 18,
+            "best_fitness": 92,
+            "mean_fitness": 79.96,
+            "evaluations": 950
+          },
+          {
+            "generation": 19,
+            "best_fitness": 92,
+            "mean_fitness": 79.96,
+            "evaluations": 1000
+          },
+          {
+            "generation": 20,
+            "best_fitness": 92,
+            "mean_fitness": 82.6,
+            "evaluations": 1050
+          },
+          {
+            "generation": 21,
+            "best_fitness": 92,
+            "mean_fitness": 82.78,
+            "evaluations": 1100
+          },
+          {
+            "generation": 22,
+            "best_fitness": 93,
+            "mean_fitness": 81.62,
+            "evaluations": 1150
+          },
+          {
+            "generation": 23,
+            "best_fitness": 93,
+            "mean_fitness": 82.94,
+            "evaluations": 1200
+          },
+          {
+            "generation": 24,
+            "best_fitness": 93,
+            "mean_fitness": 81.76,
+            "evaluations": 1250
+          },
+          {
+            "generation": 25,
+            "best_fitness": 93,
+            "mean_fitness": 80.84,
+            "evaluations": 1300
+          },
+          {
+            "generation": 26,
+            "best_fitness": 93,
+            "mean_fitness": 82.82,
+            "evaluations": 1350
+          },
+          {
+            "generation": 27,
+            "best_fitness": 93,
+            "mean_fitness": 83.34,
+            "evaluations": 1400
+          },
+          {
+            "generation": 28,
+            "best_fitness": 93,
+            "mean_fitness": 82.76,
+            "evaluations": 1450
+          },
+          {
+            "generation": 29,
+            "best_fitness": 93,
+            "mean_fitness": 82.98,
+            "evaluations": 1500
+          },
+          {
+            "generation": 30,
+            "best_fitness": 93,
+            "mean_fitness": 81.46,
+            "evaluations": 1550
+          },
+          {
+            "generation": 31,
+            "best_fitness": 93,
+            "mean_fitness": 83.96,
+            "evaluations": 1600
+          },
+          {
+            "generation": 32,
+            "best_fitness": 94,
+            "mean_fitness": 82.88,
+            "evaluations": 1650
+          },
+          {
+            "generation": 33,
+            "best_fitness": 95,
+            "mean_fitness": 82.84,
+            "evaluations": 1700
+          },
+          {
+            "generation": 34,
+            "best_fitness": 95,
+            "mean_fitness": 83.52,
+            "evaluations": 1750
+          },
+          {
+            "generation": 35,
+            "best_fitness": 95,
+            "mean_fitness": 83.3,
+            "evaluations": 1800
+          },
+          {
+            "generation": 36,
+            "best_fitness": 95,
+            "mean_fitness": 80.44,
+            "evaluations": 1850
+          },
+          {
+            "generation": 37,
+            "best_fitness": 95,
+            "mean_fitness": 82.68,
+            "evaluations": 1900
+          },
+          {
+            "generation": 38,
+            "best_fitness": 95,
+            "mean_fitness": 82.74,
+            "evaluations": 1950
+          },
+          {
+            "generation": 39,
+            "best_fitness": 95,
+            "mean_fitness": 84.22,
+            "evaluations": 2000
+          },
+          {
+            "generation": 40,
+            "best_fitness": 95,
+            "mean_fitness": 84.12,
+            "evaluations": 2050
+          },
+          {
+            "generation": 41,
+            "best_fitness": 95,
+            "mean_fitness": 85.52,
+            "evaluations": 2100
+          },
+          {
+            "generation": 42,
+            "best_fitness": 95,
+            "mean_fitness": 85.7,
+            "evaluations": 2150
+          },
+          {
+            "generation": 43,
+            "best_fitness": 95,
+            "mean_fitness": 86.16,
+            "evaluations": 2200
+          },
+          {
+            "generation": 44,
+            "best_fitness": 95,
+            "mean_fitness": 84.38,
+            "evaluations": 2250
+          },
+          {
+            "generation": 45,
+            "best_fitness": 95,
+            "mean_fitness": 85.18,
+            "evaluations": 2300
+          },
+          {
+            "generation": 46,
+            "best_fitness": 96,
+            "mean_fitness": 84.84,
+            "evaluations": 2350
+          },
+          {
+            "generation": 47,
+            "best_fitness": 96,
+            "mean_fitness": 85.0,
+            "evaluations": 2400
+          },
+          {
+            "generation": 48,
+            "best_fitness": 96,
+            "mean_fitness": 82.3,
+            "evaluations": 2450
+          },
+          {
+            "generation": 49,
+            "best_fitness": 96,
+            "mean_fitness": 84.26,
+            "evaluations": 2500
+          },
+          {
+            "generation": 50,
+            "best_fitness": 96,
+            "mean_fitness": 85.38,
+            "evaluations": 2550
+          },
+          {
+            "generation": 51,
+            "best_fitness": 96,
+            "mean_fitness": 86.34,
+            "evaluations": 2600
+          },
+          {
+            "generation": 52,
+            "best_fitness": 96,
+            "mean_fitness": 85.66,
+            "evaluations": 2650
+          },
+          {
+            "generation": 53,
+            "best_fitness": 96,
+            "mean_fitness": 85.7,
+            "evaluations": 2700
+          },
+          {
+            "generation": 54,
+            "best_fitness": 96,
+            "mean_fitness": 84.76,
+            "evaluations": 2750
+          },
+          {
+            "generation": 55,
+            "best_fitness": 96,
+            "mean_fitness": 85.7,
+            "evaluations": 2800
+          },
+          {
+            "generation": 56,
+            "best_fitness": 96,
+            "mean_fitness": 84.58,
+            "evaluations": 2850
+          },
+          {
+            "generation": 57,
+            "best_fitness": 96,
+            "mean_fitness": 82.42,
+            "evaluations": 2900
+          },
+          {
+            "generation": 58,
+            "best_fitness": 96,
+            "mean_fitness": 81.74,
+            "evaluations": 2950
+          },
+          {
+            "generation": 59,
+            "best_fitness": 96,
+            "mean_fitness": 82.36,
+            "evaluations": 3000
+          },
+          {
+            "generation": 60,
+            "best_fitness": 96,
+            "mean_fitness": 86.56,
+            "evaluations": 3050
+          },
+          {
+            "generation": 61,
+            "best_fitness": 96,
+            "mean_fitness": 87.2,
+            "evaluations": 3100
+          },
+          {
+            "generation": 62,
+            "best_fitness": 96,
+            "mean_fitness": 86.56,
+            "evaluations": 3150
+          },
+          {
+            "generation": 63,
+            "best_fitness": 96,
+            "mean_fitness": 85.48,
+            "evaluations": 3200
+          },
+          {
+            "generation": 64,
+            "best_fitness": 96,
+            "mean_fitness": 86.7,
+            "evaluations": 3250
+          },
+          {
+            "generation": 65,
+            "best_fitness": 96,
+            "mean_fitness": 87.62,
+            "evaluations": 3300
+          },
+          {
+            "generation": 66,
+            "best_fitness": 96,
+            "mean_fitness": 83.86,
+            "evaluations": 3350
+          },
+          {
+            "generation": 67,
+            "best_fitness": 96,
+            "mean_fitness": 85.08,
+            "evaluations": 3400
+          },
+          {
+            "generation": 68,
+            "best_fitness": 96,
+            "mean_fitness": 86.78,
+            "evaluations": 3450
+          },
+          {
+            "generation": 69,
+            "best_fitness": 96,
+            "mean_fitness": 84.48,
+            "evaluations": 3500
+          },
+          {
+            "generation": 70,
+            "best_fitness": 96,
+            "mean_fitness": 84.64,
+            "evaluations": 3550
+          },
+          {
+            "generation": 71,
+            "best_fitness": 96,
+            "mean_fitness": 84.2,
+            "evaluations": 3600
+          },
+          {
+            "generation": 72,
+            "best_fitness": 96,
+            "mean_fitness": 83.66,
+            "evaluations": 3650
+          },
+          {
+            "generation": 73,
+            "best_fitness": 96,
+            "mean_fitness": 84.42,
+            "evaluations": 3700
+          },
+          {
+            "generation": 74,
+            "best_fitness": 96,
+            "mean_fitness": 85.44,
+            "evaluations": 3750
+          },
+          {
+            "generation": 75,
+            "best_fitness": 96,
+            "mean_fitness": 87.26,
+            "evaluations": 3800
+          },
+          {
+            "generation": 76,
+            "best_fitness": 96,
+            "mean_fitness": 84.88,
+            "evaluations": 3850
+          },
+          {
+            "generation": 77,
+            "best_fitness": 96,
+            "mean_fitness": 84.56,
+            "evaluations": 3900
+          },
+          {
+            "generation": 78,
+            "best_fitness": 96,
+            "mean_fitness": 84.86,
+            "evaluations": 3950
+          },
+          {
+            "generation": 79,
+            "best_fitness": 96,
+            "mean_fitness": 84.88,
+            "evaluations": 4000
+          },
+          {
+            "generation": 80,
+            "best_fitness": 96,
+            "mean_fitness": 83.98,
+            "evaluations": 4050
+          },
+          {
+            "generation": 81,
+            "best_fitness": 96,
+            "mean_fitness": 83.38,
+            "evaluations": 4100
+          },
+          {
+            "generation": 82,
+            "best_fitness": 96,
+            "mean_fitness": 82.74,
+            "evaluations": 4150
+          },
+          {
+            "generation": 83,
+            "best_fitness": 96,
+            "mean_fitness": 85.38,
+            "evaluations": 4200
+          },
+          {
+            "generation": 84,
+            "best_fitness": 96,
+            "mean_fitness": 84.56,
+            "evaluations": 4250
+          },
+          {
+            "generation": 85,
+            "best_fitness": 96,
+            "mean_fitness": 84.18,
+            "evaluations": 4300
+          },
+          {
+            "generation": 86,
+            "best_fitness": 96,
+            "mean_fitness": 85.46,
+            "evaluations": 4350
+          },
+          {
+            "generation": 87,
+            "best_fitness": 96,
+            "mean_fitness": 84.7,
+            "evaluations": 4400
+          },
+          {
+            "generation": 88,
+            "best_fitness": 96,
+            "mean_fitness": 83.54,
+            "evaluations": 4450
+          },
+          {
+            "generation": 89,
+            "best_fitness": 96,
+            "mean_fitness": 83.48,
+            "evaluations": 4500
+          },
+          {
+            "generation": 90,
+            "best_fitness": 96,
+            "mean_fitness": 82.48,
+            "evaluations": 4550
+          },
+          {
+            "generation": 91,
+            "best_fitness": 96,
+            "mean_fitness": 82.98,
+            "evaluations": 4600
+          },
+          {
+            "generation": 92,
+            "best_fitness": 96,
+            "mean_fitness": 82.68,
+            "evaluations": 4650
+          },
+          {
+            "generation": 93,
+            "best_fitness": 96,
+            "mean_fitness": 80.92,
+            "evaluations": 4700
+          },
+          {
+            "generation": 94,
+            "best_fitness": 96,
+            "mean_fitness": 81.22,
+            "evaluations": 4750
+          },
+          {
+            "generation": 95,
+            "best_fitness": 96,
+            "mean_fitness": 82.44,
+            "evaluations": 4800
+          },
+          {
+            "generation": 96,
+            "best_fitness": 96,
+            "mean_fitness": 80.7,
+            "evaluations": 4850
+          },
+          {
+            "generation": 97,
+            "best_fitness": 96,
+            "mean_fitness": 82.3,
+            "evaluations": 4900
+          },
+          {
+            "generation": 98,
+            "best_fitness": 96,
+            "mean_fitness": 84.72,
+            "evaluations": 4950
+          },
+          {
+            "generation": 99,
+            "best_fitness": 96,
+            "mean_fitness": 86.5,
+            "evaluations": 5000
+          },
+          {
+            "generation": 100,
+            "best_fitness": 96,
+            "mean_fitness": 85.72,
+            "evaluations": 5050
+          }
+        ],
+        "repair_method": "uniform_random_cardinality"
+      }
+    },
+    {
+      "run_number": 2,
+      "changed_parameter": "population_size",
+      "result": {
+        "method": "genetic",
+        "coverage": {
+          "selected_site_ids": [
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S051",
+            "S056"
+          ],
+          "covered_target_ids": [
+            "T003",
+            "T004",
+            "T005",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T015",
+            "T016",
+            "T017",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T032",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T039",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T053",
+            "T054",
+            "T055",
+            "T056",
+            "T058",
+            "T060",
+            "T061",
+            "T062",
+            "T063",
+            "T068",
+            "T069",
+            "T070",
+            "T071",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T097",
+            "T098",
+            "T099",
+            "T100",
+            "T101",
+            "T102",
+            "T103",
+            "T104",
+            "T105",
+            "T108",
+            "T110",
+            "T111",
+            "T112",
+            "T113",
+            "T116",
+            "T117",
+            "T118",
+            "T119",
+            "T123",
+            "T124",
+            "T125",
+            "T127",
+            "T128"
+          ],
+          "uncovered_target_ids": [
+            "T001",
+            "T002",
+            "T006",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T018",
+            "T019",
+            "T020",
+            "T022",
+            "T050",
+            "T051",
+            "T052",
+            "T057",
+            "T059",
+            "T064",
+            "T065",
+            "T066",
+            "T067",
+            "T082",
+            "T096",
+            "T106",
+            "T107",
+            "T109",
+            "T114",
+            "T115",
+            "T120",
+            "T121",
+            "T122",
+            "T126",
+            "T129"
+          ],
+          "covered_count": 97,
+          "total_targets": 129,
+          "coverage_percentage": 75.1937984496124,
+          "fitness": 97
+        },
+        "chromosome": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evaluations": 10100,
+        "elapsed_seconds": 0.2557966000003944,
+        "seed": 42,
+        "config": {
+          "population_size": 100,
+          "generations": 100,
+          "mutation_probability": 0.02,
+          "crossover_probability": 0.8,
+          "seed": 42,
+          "tournament_size": 3,
+          "elite_count": 2
+        },
+        "history": [
+          {
+            "generation": 0,
+            "best_fitness": 79,
+            "mean_fitness": 60.3,
+            "evaluations": 100
+          },
+          {
+            "generation": 1,
+            "best_fitness": 79,
+            "mean_fitness": 64.82,
+            "evaluations": 200
+          },
+          {
+            "generation": 2,
+            "best_fitness": 82,
+            "mean_fitness": 67.7,
+            "evaluations": 300
+          },
+          {
+            "generation": 3,
+            "best_fitness": 87,
+            "mean_fitness": 69.71,
+            "evaluations": 400
+          },
+          {
+            "generation": 4,
+            "best_fitness": 87,
+            "mean_fitness": 70.8,
+            "evaluations": 500
+          },
+          {
+            "generation": 5,
+            "best_fitness": 87,
+            "mean_fitness": 72.89,
+            "evaluations": 600
+          },
+          {
+            "generation": 6,
+            "best_fitness": 88,
+            "mean_fitness": 72.43,
+            "evaluations": 700
+          },
+          {
+            "generation": 7,
+            "best_fitness": 90,
+            "mean_fitness": 72.59,
+            "evaluations": 800
+          },
+          {
+            "generation": 8,
+            "best_fitness": 90,
+            "mean_fitness": 75.29,
+            "evaluations": 900
+          },
+          {
+            "generation": 9,
+            "best_fitness": 90,
+            "mean_fitness": 75.09,
+            "evaluations": 1000
+          },
+          {
+            "generation": 10,
+            "best_fitness": 90,
+            "mean_fitness": 75.58,
+            "evaluations": 1100
+          },
+          {
+            "generation": 11,
+            "best_fitness": 92,
+            "mean_fitness": 78.41,
+            "evaluations": 1200
+          },
+          {
+            "generation": 12,
+            "best_fitness": 92,
+            "mean_fitness": 79.94,
+            "evaluations": 1300
+          },
+          {
+            "generation": 13,
+            "best_fitness": 92,
+            "mean_fitness": 77.73,
+            "evaluations": 1400
+          },
+          {
+            "generation": 14,
+            "best_fitness": 92,
+            "mean_fitness": 80.1,
+            "evaluations": 1500
+          },
+          {
+            "generation": 15,
+            "best_fitness": 94,
+            "mean_fitness": 79.81,
+            "evaluations": 1600
+          },
+          {
+            "generation": 16,
+            "best_fitness": 96,
+            "mean_fitness": 81.68,
+            "evaluations": 1700
+          },
+          {
+            "generation": 17,
+            "best_fitness": 96,
+            "mean_fitness": 79.79,
+            "evaluations": 1800
+          },
+          {
+            "generation": 18,
+            "best_fitness": 96,
+            "mean_fitness": 80.22,
+            "evaluations": 1900
+          },
+          {
+            "generation": 19,
+            "best_fitness": 96,
+            "mean_fitness": 81.13,
+            "evaluations": 2000
+          },
+          {
+            "generation": 20,
+            "best_fitness": 96,
+            "mean_fitness": 80.75,
+            "evaluations": 2100
+          },
+          {
+            "generation": 21,
+            "best_fitness": 96,
+            "mean_fitness": 82.25,
+            "evaluations": 2200
+          },
+          {
+            "generation": 22,
+            "best_fitness": 97,
+            "mean_fitness": 80.98,
+            "evaluations": 2300
+          },
+          {
+            "generation": 23,
+            "best_fitness": 97,
+            "mean_fitness": 81.43,
+            "evaluations": 2400
+          },
+          {
+            "generation": 24,
+            "best_fitness": 97,
+            "mean_fitness": 82.33,
+            "evaluations": 2500
+          },
+          {
+            "generation": 25,
+            "best_fitness": 97,
+            "mean_fitness": 81.81,
+            "evaluations": 2600
+          },
+          {
+            "generation": 26,
+            "best_fitness": 97,
+            "mean_fitness": 82.92,
+            "evaluations": 2700
+          },
+          {
+            "generation": 27,
+            "best_fitness": 97,
+            "mean_fitness": 82.84,
+            "evaluations": 2800
+          },
+          {
+            "generation": 28,
+            "best_fitness": 97,
+            "mean_fitness": 84.13,
+            "evaluations": 2900
+          },
+          {
+            "generation": 29,
+            "best_fitness": 97,
+            "mean_fitness": 83.59,
+            "evaluations": 3000
+          },
+          {
+            "generation": 30,
+            "best_fitness": 97,
+            "mean_fitness": 83.96,
+            "evaluations": 3100
+          },
+          {
+            "generation": 31,
+            "best_fitness": 97,
+            "mean_fitness": 82.78,
+            "evaluations": 3200
+          },
+          {
+            "generation": 32,
+            "best_fitness": 97,
+            "mean_fitness": 83.86,
+            "evaluations": 3300
+          },
+          {
+            "generation": 33,
+            "best_fitness": 97,
+            "mean_fitness": 83.86,
+            "evaluations": 3400
+          },
+          {
+            "generation": 34,
+            "best_fitness": 97,
+            "mean_fitness": 83.73,
+            "evaluations": 3500
+          },
+          {
+            "generation": 35,
+            "best_fitness": 97,
+            "mean_fitness": 84.16,
+            "evaluations": 3600
+          },
+          {
+            "generation": 36,
+            "best_fitness": 97,
+            "mean_fitness": 83.64,
+            "evaluations": 3700
+          },
+          {
+            "generation": 37,
+            "best_fitness": 97,
+            "mean_fitness": 83.6,
+            "evaluations": 3800
+          },
+          {
+            "generation": 38,
+            "best_fitness": 97,
+            "mean_fitness": 82.67,
+            "evaluations": 3900
+          },
+          {
+            "generation": 39,
+            "best_fitness": 97,
+            "mean_fitness": 82.78,
+            "evaluations": 4000
+          },
+          {
+            "generation": 40,
+            "best_fitness": 97,
+            "mean_fitness": 82.68,
+            "evaluations": 4100
+          },
+          {
+            "generation": 41,
+            "best_fitness": 97,
+            "mean_fitness": 83.08,
+            "evaluations": 4200
+          },
+          {
+            "generation": 42,
+            "best_fitness": 97,
+            "mean_fitness": 82.17,
+            "evaluations": 4300
+          },
+          {
+            "generation": 43,
+            "best_fitness": 97,
+            "mean_fitness": 83.25,
+            "evaluations": 4400
+          },
+          {
+            "generation": 44,
+            "best_fitness": 97,
+            "mean_fitness": 82.41,
+            "evaluations": 4500
+          },
+          {
+            "generation": 45,
+            "best_fitness": 97,
+            "mean_fitness": 82.71,
+            "evaluations": 4600
+          },
+          {
+            "generation": 46,
+            "best_fitness": 97,
+            "mean_fitness": 83.36,
+            "evaluations": 4700
+          },
+          {
+            "generation": 47,
+            "best_fitness": 97,
+            "mean_fitness": 82.83,
+            "evaluations": 4800
+          },
+          {
+            "generation": 48,
+            "best_fitness": 97,
+            "mean_fitness": 83.68,
+            "evaluations": 4900
+          },
+          {
+            "generation": 49,
+            "best_fitness": 97,
+            "mean_fitness": 83.81,
+            "evaluations": 5000
+          },
+          {
+            "generation": 50,
+            "best_fitness": 97,
+            "mean_fitness": 82.36,
+            "evaluations": 5100
+          },
+          {
+            "generation": 51,
+            "best_fitness": 97,
+            "mean_fitness": 82.62,
+            "evaluations": 5200
+          },
+          {
+            "generation": 52,
+            "best_fitness": 97,
+            "mean_fitness": 82.23,
+            "evaluations": 5300
+          },
+          {
+            "generation": 53,
+            "best_fitness": 97,
+            "mean_fitness": 81.91,
+            "evaluations": 5400
+          },
+          {
+            "generation": 54,
+            "best_fitness": 97,
+            "mean_fitness": 82.11,
+            "evaluations": 5500
+          },
+          {
+            "generation": 55,
+            "best_fitness": 97,
+            "mean_fitness": 82.23,
+            "evaluations": 5600
+          },
+          {
+            "generation": 56,
+            "best_fitness": 97,
+            "mean_fitness": 82.7,
+            "evaluations": 5700
+          },
+          {
+            "generation": 57,
+            "best_fitness": 97,
+            "mean_fitness": 83.64,
+            "evaluations": 5800
+          },
+          {
+            "generation": 58,
+            "best_fitness": 97,
+            "mean_fitness": 83.22,
+            "evaluations": 5900
+          },
+          {
+            "generation": 59,
+            "best_fitness": 97,
+            "mean_fitness": 83.68,
+            "evaluations": 6000
+          },
+          {
+            "generation": 60,
+            "best_fitness": 97,
+            "mean_fitness": 84.14,
+            "evaluations": 6100
+          },
+          {
+            "generation": 61,
+            "best_fitness": 97,
+            "mean_fitness": 83.11,
+            "evaluations": 6200
+          },
+          {
+            "generation": 62,
+            "best_fitness": 97,
+            "mean_fitness": 82.18,
+            "evaluations": 6300
+          },
+          {
+            "generation": 63,
+            "best_fitness": 97,
+            "mean_fitness": 82.12,
+            "evaluations": 6400
+          },
+          {
+            "generation": 64,
+            "best_fitness": 97,
+            "mean_fitness": 82.49,
+            "evaluations": 6500
+          },
+          {
+            "generation": 65,
+            "best_fitness": 97,
+            "mean_fitness": 82.33,
+            "evaluations": 6600
+          },
+          {
+            "generation": 66,
+            "best_fitness": 97,
+            "mean_fitness": 81.79,
+            "evaluations": 6700
+          },
+          {
+            "generation": 67,
+            "best_fitness": 97,
+            "mean_fitness": 82.52,
+            "evaluations": 6800
+          },
+          {
+            "generation": 68,
+            "best_fitness": 97,
+            "mean_fitness": 83.34,
+            "evaluations": 6900
+          },
+          {
+            "generation": 69,
+            "best_fitness": 97,
+            "mean_fitness": 82.7,
+            "evaluations": 7000
+          },
+          {
+            "generation": 70,
+            "best_fitness": 97,
+            "mean_fitness": 84.09,
+            "evaluations": 7100
+          },
+          {
+            "generation": 71,
+            "best_fitness": 97,
+            "mean_fitness": 83.54,
+            "evaluations": 7200
+          },
+          {
+            "generation": 72,
+            "best_fitness": 97,
+            "mean_fitness": 82.5,
+            "evaluations": 7300
+          },
+          {
+            "generation": 73,
+            "best_fitness": 97,
+            "mean_fitness": 82.86,
+            "evaluations": 7400
+          },
+          {
+            "generation": 74,
+            "best_fitness": 97,
+            "mean_fitness": 83.09,
+            "evaluations": 7500
+          },
+          {
+            "generation": 75,
+            "best_fitness": 97,
+            "mean_fitness": 82.53,
+            "evaluations": 7600
+          },
+          {
+            "generation": 76,
+            "best_fitness": 97,
+            "mean_fitness": 82.06,
+            "evaluations": 7700
+          },
+          {
+            "generation": 77,
+            "best_fitness": 97,
+            "mean_fitness": 82.8,
+            "evaluations": 7800
+          },
+          {
+            "generation": 78,
+            "best_fitness": 97,
+            "mean_fitness": 83.5,
+            "evaluations": 7900
+          },
+          {
+            "generation": 79,
+            "best_fitness": 97,
+            "mean_fitness": 83.48,
+            "evaluations": 8000
+          },
+          {
+            "generation": 80,
+            "best_fitness": 97,
+            "mean_fitness": 83.92,
+            "evaluations": 8100
+          },
+          {
+            "generation": 81,
+            "best_fitness": 97,
+            "mean_fitness": 82.88,
+            "evaluations": 8200
+          },
+          {
+            "generation": 82,
+            "best_fitness": 97,
+            "mean_fitness": 83.08,
+            "evaluations": 8300
+          },
+          {
+            "generation": 83,
+            "best_fitness": 97,
+            "mean_fitness": 82.31,
+            "evaluations": 8400
+          },
+          {
+            "generation": 84,
+            "best_fitness": 97,
+            "mean_fitness": 81.91,
+            "evaluations": 8500
+          },
+          {
+            "generation": 85,
+            "best_fitness": 97,
+            "mean_fitness": 82.47,
+            "evaluations": 8600
+          },
+          {
+            "generation": 86,
+            "best_fitness": 97,
+            "mean_fitness": 84.02,
+            "evaluations": 8700
+          },
+          {
+            "generation": 87,
+            "best_fitness": 97,
+            "mean_fitness": 82.69,
+            "evaluations": 8800
+          },
+          {
+            "generation": 88,
+            "best_fitness": 97,
+            "mean_fitness": 82.09,
+            "evaluations": 8900
+          },
+          {
+            "generation": 89,
+            "best_fitness": 97,
+            "mean_fitness": 82.97,
+            "evaluations": 9000
+          },
+          {
+            "generation": 90,
+            "best_fitness": 97,
+            "mean_fitness": 83.46,
+            "evaluations": 9100
+          },
+          {
+            "generation": 91,
+            "best_fitness": 97,
+            "mean_fitness": 83.65,
+            "evaluations": 9200
+          },
+          {
+            "generation": 92,
+            "best_fitness": 97,
+            "mean_fitness": 84.38,
+            "evaluations": 9300
+          },
+          {
+            "generation": 93,
+            "best_fitness": 97,
+            "mean_fitness": 82.95,
+            "evaluations": 9400
+          },
+          {
+            "generation": 94,
+            "best_fitness": 97,
+            "mean_fitness": 82.7,
+            "evaluations": 9500
+          },
+          {
+            "generation": 95,
+            "best_fitness": 97,
+            "mean_fitness": 82.95,
+            "evaluations": 9600
+          },
+          {
+            "generation": 96,
+            "best_fitness": 97,
+            "mean_fitness": 84.17,
+            "evaluations": 9700
+          },
+          {
+            "generation": 97,
+            "best_fitness": 97,
+            "mean_fitness": 83.86,
+            "evaluations": 9800
+          },
+          {
+            "generation": 98,
+            "best_fitness": 97,
+            "mean_fitness": 81.52,
+            "evaluations": 9900
+          },
+          {
+            "generation": 99,
+            "best_fitness": 97,
+            "mean_fitness": 81.51,
+            "evaluations": 10000
+          },
+          {
+            "generation": 100,
+            "best_fitness": 97,
+            "mean_fitness": 82.59,
+            "evaluations": 10100
+          }
+        ],
+        "repair_method": "uniform_random_cardinality"
+      }
+    },
+    {
+      "run_number": 3,
+      "changed_parameter": "mutation_probability",
+      "result": {
+        "method": "genetic",
+        "coverage": {
+          "selected_site_ids": [
+            "S015",
+            "S033",
+            "S034",
+            "S037",
+            "S043",
+            "S047",
+            "S050",
+            "S056"
+          ],
+          "covered_target_ids": [
+            "T003",
+            "T004",
+            "T005",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T015",
+            "T016",
+            "T017",
+            "T021",
+            "T023",
+            "T024",
+            "T025",
+            "T026",
+            "T027",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T032",
+            "T033",
+            "T034",
+            "T035",
+            "T036",
+            "T037",
+            "T038",
+            "T039",
+            "T040",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T045",
+            "T046",
+            "T047",
+            "T048",
+            "T049",
+            "T053",
+            "T054",
+            "T055",
+            "T056",
+            "T058",
+            "T060",
+            "T061",
+            "T062",
+            "T063",
+            "T070",
+            "T071",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T092",
+            "T093",
+            "T094",
+            "T095",
+            "T101",
+            "T102",
+            "T103",
+            "T104",
+            "T105",
+            "T108",
+            "T110",
+            "T111",
+            "T112",
+            "T113",
+            "T114",
+            "T115",
+            "T116",
+            "T117",
+            "T118",
+            "T119",
+            "T120",
+            "T121",
+            "T123",
+            "T124",
+            "T125",
+            "T126",
+            "T127",
+            "T128"
+          ],
+          "uncovered_target_ids": [
+            "T001",
+            "T002",
+            "T006",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T018",
+            "T019",
+            "T020",
+            "T022",
+            "T050",
+            "T051",
+            "T052",
+            "T057",
+            "T059",
+            "T064",
+            "T065",
+            "T066",
+            "T067",
+            "T068",
+            "T069",
+            "T082",
+            "T083",
+            "T084",
+            "T096",
+            "T097",
+            "T098",
+            "T099",
+            "T100",
+            "T106",
+            "T107",
+            "T109",
+            "T122",
+            "T129"
+          ],
+          "covered_count": 94,
+          "total_targets": 129,
+          "coverage_percentage": 72.86821705426357,
+          "fitness": 94
+        },
+        "chromosome": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evaluations": 5050,
+        "elapsed_seconds": 0.12943129999985103,
+        "seed": 42,
+        "config": {
+          "population_size": 50,
+          "generations": 100,
+          "mutation_probability": 0.05,
+          "crossover_probability": 0.8,
+          "seed": 42,
+          "tournament_size": 3,
+          "elite_count": 2
+        },
+        "history": [
+          {
+            "generation": 0,
+            "best_fitness": 74,
+            "mean_fitness": 58.46,
+            "evaluations": 50
+          },
+          {
+            "generation": 1,
+            "best_fitness": 77,
+            "mean_fitness": 61.74,
+            "evaluations": 100
+          },
+          {
+            "generation": 2,
+            "best_fitness": 78,
+            "mean_fitness": 64.4,
+            "evaluations": 150
+          },
+          {
+            "generation": 3,
+            "best_fitness": 81,
+            "mean_fitness": 66.98,
+            "evaluations": 200
+          },
+          {
+            "generation": 4,
+            "best_fitness": 81,
+            "mean_fitness": 68.34,
+            "evaluations": 250
+          },
+          {
+            "generation": 5,
+            "best_fitness": 82,
+            "mean_fitness": 69.62,
+            "evaluations": 300
+          },
+          {
+            "generation": 6,
+            "best_fitness": 82,
+            "mean_fitness": 67.38,
+            "evaluations": 350
+          },
+          {
+            "generation": 7,
+            "best_fitness": 82,
+            "mean_fitness": 68.74,
+            "evaluations": 400
+          },
+          {
+            "generation": 8,
+            "best_fitness": 89,
+            "mean_fitness": 69.64,
+            "evaluations": 450
+          },
+          {
+            "generation": 9,
+            "best_fitness": 89,
+            "mean_fitness": 69.42,
+            "evaluations": 500
+          },
+          {
+            "generation": 10,
+            "best_fitness": 89,
+            "mean_fitness": 69.56,
+            "evaluations": 550
+          },
+          {
+            "generation": 11,
+            "best_fitness": 89,
+            "mean_fitness": 70.3,
+            "evaluations": 600
+          },
+          {
+            "generation": 12,
+            "best_fitness": 89,
+            "mean_fitness": 69.1,
+            "evaluations": 650
+          },
+          {
+            "generation": 13,
+            "best_fitness": 92,
+            "mean_fitness": 69.3,
+            "evaluations": 700
+          },
+          {
+            "generation": 14,
+            "best_fitness": 92,
+            "mean_fitness": 70.44,
+            "evaluations": 750
+          },
+          {
+            "generation": 15,
+            "best_fitness": 92,
+            "mean_fitness": 70.44,
+            "evaluations": 800
+          },
+          {
+            "generation": 16,
+            "best_fitness": 92,
+            "mean_fitness": 73.52,
+            "evaluations": 850
+          },
+          {
+            "generation": 17,
+            "best_fitness": 92,
+            "mean_fitness": 75.54,
+            "evaluations": 900
+          },
+          {
+            "generation": 18,
+            "best_fitness": 92,
+            "mean_fitness": 71.8,
+            "evaluations": 950
+          },
+          {
+            "generation": 19,
+            "best_fitness": 92,
+            "mean_fitness": 71.0,
+            "evaluations": 1000
+          },
+          {
+            "generation": 20,
+            "best_fitness": 92,
+            "mean_fitness": 74.74,
+            "evaluations": 1050
+          },
+          {
+            "generation": 21,
+            "best_fitness": 92,
+            "mean_fitness": 74.18,
+            "evaluations": 1100
+          },
+          {
+            "generation": 22,
+            "best_fitness": 92,
+            "mean_fitness": 74.32,
+            "evaluations": 1150
+          },
+          {
+            "generation": 23,
+            "best_fitness": 92,
+            "mean_fitness": 73.82,
+            "evaluations": 1200
+          },
+          {
+            "generation": 24,
+            "best_fitness": 92,
+            "mean_fitness": 74.74,
+            "evaluations": 1250
+          },
+          {
+            "generation": 25,
+            "best_fitness": 92,
+            "mean_fitness": 73.92,
+            "evaluations": 1300
+          },
+          {
+            "generation": 26,
+            "best_fitness": 92,
+            "mean_fitness": 72.14,
+            "evaluations": 1350
+          },
+          {
+            "generation": 27,
+            "best_fitness": 92,
+            "mean_fitness": 72.04,
+            "evaluations": 1400
+          },
+          {
+            "generation": 28,
+            "best_fitness": 92,
+            "mean_fitness": 73.2,
+            "evaluations": 1450
+          },
+          {
+            "generation": 29,
+            "best_fitness": 92,
+            "mean_fitness": 71.6,
+            "evaluations": 1500
+          },
+          {
+            "generation": 30,
+            "best_fitness": 92,
+            "mean_fitness": 73.08,
+            "evaluations": 1550
+          },
+          {
+            "generation": 31,
+            "best_fitness": 92,
+            "mean_fitness": 73.52,
+            "evaluations": 1600
+          },
+          {
+            "generation": 32,
+            "best_fitness": 92,
+            "mean_fitness": 71.72,
+            "evaluations": 1650
+          },
+          {
+            "generation": 33,
+            "best_fitness": 92,
+            "mean_fitness": 72.16,
+            "evaluations": 1700
+          },
+          {
+            "generation": 34,
+            "best_fitness": 92,
+            "mean_fitness": 73.18,
+            "evaluations": 1750
+          },
+          {
+            "generation": 35,
+            "best_fitness": 92,
+            "mean_fitness": 74.86,
+            "evaluations": 1800
+          },
+          {
+            "generation": 36,
+            "best_fitness": 92,
+            "mean_fitness": 74.6,
+            "evaluations": 1850
+          },
+          {
+            "generation": 37,
+            "best_fitness": 92,
+            "mean_fitness": 74.62,
+            "evaluations": 1900
+          },
+          {
+            "generation": 38,
+            "best_fitness": 92,
+            "mean_fitness": 74.04,
+            "evaluations": 1950
+          },
+          {
+            "generation": 39,
+            "best_fitness": 92,
+            "mean_fitness": 74.92,
+            "evaluations": 2000
+          },
+          {
+            "generation": 40,
+            "best_fitness": 92,
+            "mean_fitness": 74.42,
+            "evaluations": 2050
+          },
+          {
+            "generation": 41,
+            "best_fitness": 92,
+            "mean_fitness": 74.04,
+            "evaluations": 2100
+          },
+          {
+            "generation": 42,
+            "best_fitness": 92,
+            "mean_fitness": 74.18,
+            "evaluations": 2150
+          },
+          {
+            "generation": 43,
+            "best_fitness": 92,
+            "mean_fitness": 71.32,
+            "evaluations": 2200
+          },
+          {
+            "generation": 44,
+            "best_fitness": 92,
+            "mean_fitness": 72.16,
+            "evaluations": 2250
+          },
+          {
+            "generation": 45,
+            "best_fitness": 92,
+            "mean_fitness": 73.14,
+            "evaluations": 2300
+          },
+          {
+            "generation": 46,
+            "best_fitness": 92,
+            "mean_fitness": 73.7,
+            "evaluations": 2350
+          },
+          {
+            "generation": 47,
+            "best_fitness": 93,
+            "mean_fitness": 73.82,
+            "evaluations": 2400
+          },
+          {
+            "generation": 48,
+            "best_fitness": 93,
+            "mean_fitness": 73.38,
+            "evaluations": 2450
+          },
+          {
+            "generation": 49,
+            "best_fitness": 93,
+            "mean_fitness": 71.6,
+            "evaluations": 2500
+          },
+          {
+            "generation": 50,
+            "best_fitness": 93,
+            "mean_fitness": 71.2,
+            "evaluations": 2550
+          },
+          {
+            "generation": 51,
+            "best_fitness": 93,
+            "mean_fitness": 69.84,
+            "evaluations": 2600
+          },
+          {
+            "generation": 52,
+            "best_fitness": 93,
+            "mean_fitness": 72.8,
+            "evaluations": 2650
+          },
+          {
+            "generation": 53,
+            "best_fitness": 93,
+            "mean_fitness": 72.2,
+            "evaluations": 2700
+          },
+          {
+            "generation": 54,
+            "best_fitness": 93,
+            "mean_fitness": 72.98,
+            "evaluations": 2750
+          },
+          {
+            "generation": 55,
+            "best_fitness": 93,
+            "mean_fitness": 73.82,
+            "evaluations": 2800
+          },
+          {
+            "generation": 56,
+            "best_fitness": 93,
+            "mean_fitness": 71.64,
+            "evaluations": 2850
+          },
+          {
+            "generation": 57,
+            "best_fitness": 93,
+            "mean_fitness": 70.76,
+            "evaluations": 2900
+          },
+          {
+            "generation": 58,
+            "best_fitness": 93,
+            "mean_fitness": 71.6,
+            "evaluations": 2950
+          },
+          {
+            "generation": 59,
+            "best_fitness": 93,
+            "mean_fitness": 73.56,
+            "evaluations": 3000
+          },
+          {
+            "generation": 60,
+            "best_fitness": 93,
+            "mean_fitness": 73.28,
+            "evaluations": 3050
+          },
+          {
+            "generation": 61,
+            "best_fitness": 93,
+            "mean_fitness": 73.48,
+            "evaluations": 3100
+          },
+          {
+            "generation": 62,
+            "best_fitness": 93,
+            "mean_fitness": 73.34,
+            "evaluations": 3150
+          },
+          {
+            "generation": 63,
+            "best_fitness": 94,
+            "mean_fitness": 70.6,
+            "evaluations": 3200
+          },
+          {
+            "generation": 64,
+            "best_fitness": 94,
+            "mean_fitness": 70.88,
+            "evaluations": 3250
+          },
+          {
+            "generation": 65,
+            "best_fitness": 94,
+            "mean_fitness": 70.58,
+            "evaluations": 3300
+          },
+          {
+            "generation": 66,
+            "best_fitness": 94,
+            "mean_fitness": 71.26,
+            "evaluations": 3350
+          },
+          {
+            "generation": 67,
+            "best_fitness": 94,
+            "mean_fitness": 70.88,
+            "evaluations": 3400
+          },
+          {
+            "generation": 68,
+            "best_fitness": 94,
+            "mean_fitness": 71.02,
+            "evaluations": 3450
+          },
+          {
+            "generation": 69,
+            "best_fitness": 94,
+            "mean_fitness": 72.0,
+            "evaluations": 3500
+          },
+          {
+            "generation": 70,
+            "best_fitness": 94,
+            "mean_fitness": 70.46,
+            "evaluations": 3550
+          },
+          {
+            "generation": 71,
+            "best_fitness": 94,
+            "mean_fitness": 69.76,
+            "evaluations": 3600
+          },
+          {
+            "generation": 72,
+            "best_fitness": 94,
+            "mean_fitness": 69.42,
+            "evaluations": 3650
+          },
+          {
+            "generation": 73,
+            "best_fitness": 94,
+            "mean_fitness": 69.8,
+            "evaluations": 3700
+          },
+          {
+            "generation": 74,
+            "best_fitness": 94,
+            "mean_fitness": 71.56,
+            "evaluations": 3750
+          },
+          {
+            "generation": 75,
+            "best_fitness": 94,
+            "mean_fitness": 71.5,
+            "evaluations": 3800
+          },
+          {
+            "generation": 76,
+            "best_fitness": 94,
+            "mean_fitness": 71.56,
+            "evaluations": 3850
+          },
+          {
+            "generation": 77,
+            "best_fitness": 94,
+            "mean_fitness": 70.32,
+            "evaluations": 3900
+          },
+          {
+            "generation": 78,
+            "best_fitness": 94,
+            "mean_fitness": 71.34,
+            "evaluations": 3950
+          },
+          {
+            "generation": 79,
+            "best_fitness": 94,
+            "mean_fitness": 71.5,
+            "evaluations": 4000
+          },
+          {
+            "generation": 80,
+            "best_fitness": 94,
+            "mean_fitness": 70.78,
+            "evaluations": 4050
+          },
+          {
+            "generation": 81,
+            "best_fitness": 94,
+            "mean_fitness": 70.56,
+            "evaluations": 4100
+          },
+          {
+            "generation": 82,
+            "best_fitness": 94,
+            "mean_fitness": 72.52,
+            "evaluations": 4150
+          },
+          {
+            "generation": 83,
+            "best_fitness": 94,
+            "mean_fitness": 71.22,
+            "evaluations": 4200
+          },
+          {
+            "generation": 84,
+            "best_fitness": 94,
+            "mean_fitness": 72.82,
+            "evaluations": 4250
+          },
+          {
+            "generation": 85,
+            "best_fitness": 94,
+            "mean_fitness": 72.0,
+            "evaluations": 4300
+          },
+          {
+            "generation": 86,
+            "best_fitness": 94,
+            "mean_fitness": 71.58,
+            "evaluations": 4350
+          },
+          {
+            "generation": 87,
+            "best_fitness": 94,
+            "mean_fitness": 74.46,
+            "evaluations": 4400
+          },
+          {
+            "generation": 88,
+            "best_fitness": 94,
+            "mean_fitness": 74.64,
+            "evaluations": 4450
+          },
+          {
+            "generation": 89,
+            "best_fitness": 94,
+            "mean_fitness": 75.62,
+            "evaluations": 4500
+          },
+          {
+            "generation": 90,
+            "best_fitness": 94,
+            "mean_fitness": 74.38,
+            "evaluations": 4550
+          },
+          {
+            "generation": 91,
+            "best_fitness": 94,
+            "mean_fitness": 74.24,
+            "evaluations": 4600
+          },
+          {
+            "generation": 92,
+            "best_fitness": 94,
+            "mean_fitness": 73.34,
+            "evaluations": 4650
+          },
+          {
+            "generation": 93,
+            "best_fitness": 94,
+            "mean_fitness": 72.64,
+            "evaluations": 4700
+          },
+          {
+            "generation": 94,
+            "best_fitness": 94,
+            "mean_fitness": 73.14,
+            "evaluations": 4750
+          },
+          {
+            "generation": 95,
+            "best_fitness": 94,
+            "mean_fitness": 72.86,
+            "evaluations": 4800
+          },
+          {
+            "generation": 96,
+            "best_fitness": 94,
+            "mean_fitness": 72.64,
+            "evaluations": 4850
+          },
+          {
+            "generation": 97,
+            "best_fitness": 94,
+            "mean_fitness": 71.94,
+            "evaluations": 4900
+          },
+          {
+            "generation": 98,
+            "best_fitness": 94,
+            "mean_fitness": 71.64,
+            "evaluations": 4950
+          },
+          {
+            "generation": 99,
+            "best_fitness": 94,
+            "mean_fitness": 71.3,
+            "evaluations": 5000
+          },
+          {
+            "generation": 100,
+            "best_fitness": 94,
+            "mean_fitness": 72.34,
+            "evaluations": 5050
+          }
+        ],
+        "repair_method": "uniform_random_cardinality"
+      }
+    },
+    {
+      "run_number": 4,
+      "changed_parameter": "generations",
+      "result": {
+        "method": "genetic",
+        "coverage": {
+          "selected_site_ids": [
+            "S004",
+            "S023",
+            "S030",
+            "S034",
+            "S037",
+            "S039",
+            "S043",
+            "S056"
+          ],
+          "covered_target_ids": [
+            "T003",
+            "T004",
+            "T005",
+            "T007",
+            "T008",
+            "T009",
+            "T010",
+            "T015",
+            "T016",
+            "T017",
+            "T021",
+            "T022",
+            "T023",
+            "T024",
+            "T025",
+            "T028",
+            "T029",
+            "T030",
+            "T031",
+            "T036",
+            "T037",
+            "T038",
+            "T039",
+            "T041",
+            "T042",
+            "T043",
+            "T044",
+            "T047",
+            "T048",
+            "T049",
+            "T052",
+            "T053",
+            "T054",
+            "T055",
+            "T056",
+            "T057",
+            "T058",
+            "T060",
+            "T061",
+            "T062",
+            "T063",
+            "T067",
+            "T068",
+            "T069",
+            "T070",
+            "T071",
+            "T072",
+            "T073",
+            "T074",
+            "T075",
+            "T076",
+            "T077",
+            "T078",
+            "T079",
+            "T080",
+            "T081",
+            "T083",
+            "T084",
+            "T085",
+            "T086",
+            "T087",
+            "T088",
+            "T089",
+            "T090",
+            "T091",
+            "T093",
+            "T094",
+            "T095",
+            "T097",
+            "T098",
+            "T101",
+            "T102",
+            "T103",
+            "T104",
+            "T105",
+            "T106",
+            "T107",
+            "T108",
+            "T110",
+            "T111",
+            "T112",
+            "T113",
+            "T114",
+            "T115",
+            "T116",
+            "T117",
+            "T118",
+            "T119",
+            "T120",
+            "T121",
+            "T123",
+            "T124",
+            "T125",
+            "T126",
+            "T127",
+            "T128"
+          ],
+          "uncovered_target_ids": [
+            "T001",
+            "T002",
+            "T006",
+            "T011",
+            "T012",
+            "T013",
+            "T014",
+            "T018",
+            "T019",
+            "T020",
+            "T026",
+            "T027",
+            "T032",
+            "T033",
+            "T034",
+            "T035",
+            "T040",
+            "T045",
+            "T046",
+            "T050",
+            "T051",
+            "T059",
+            "T064",
+            "T065",
+            "T066",
+            "T082",
+            "T092",
+            "T096",
+            "T099",
+            "T100",
+            "T109",
+            "T122",
+            "T129"
+          ],
+          "covered_count": 96,
+          "total_targets": 129,
+          "coverage_percentage": 74.4186046511628,
+          "fitness": 96
+        },
+        "chromosome": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "evaluations": 15050,
+        "elapsed_seconds": 0.37462240000058955,
+        "seed": 42,
+        "config": {
+          "population_size": 50,
+          "generations": 300,
+          "mutation_probability": 0.02,
+          "crossover_probability": 0.8,
+          "seed": 42,
+          "tournament_size": 3,
+          "elite_count": 2
+        },
+        "history": [
+          {
+            "generation": 0,
+            "best_fitness": 74,
+            "mean_fitness": 58.46,
+            "evaluations": 50
+          },
+          {
+            "generation": 1,
+            "best_fitness": 74,
+            "mean_fitness": 64.16,
+            "evaluations": 100
+          },
+          {
+            "generation": 2,
+            "best_fitness": 82,
+            "mean_fitness": 66.56,
+            "evaluations": 150
+          },
+          {
+            "generation": 3,
+            "best_fitness": 82,
+            "mean_fitness": 68.72,
+            "evaluations": 200
+          },
+          {
+            "generation": 4,
+            "best_fitness": 88,
+            "mean_fitness": 70.4,
+            "evaluations": 250
+          },
+          {
+            "generation": 5,
+            "best_fitness": 88,
+            "mean_fitness": 71.92,
+            "evaluations": 300
+          },
+          {
+            "generation": 6,
+            "best_fitness": 88,
+            "mean_fitness": 74.24,
+            "evaluations": 350
+          },
+          {
+            "generation": 7,
+            "best_fitness": 88,
+            "mean_fitness": 72.64,
+            "evaluations": 400
+          },
+          {
+            "generation": 8,
+            "best_fitness": 88,
+            "mean_fitness": 76.46,
+            "evaluations": 450
+          },
+          {
+            "generation": 9,
+            "best_fitness": 88,
+            "mean_fitness": 75.58,
+            "evaluations": 500
+          },
+          {
+            "generation": 10,
+            "best_fitness": 88,
+            "mean_fitness": 77.06,
+            "evaluations": 550
+          },
+          {
+            "generation": 11,
+            "best_fitness": 88,
+            "mean_fitness": 76.6,
+            "evaluations": 600
+          },
+          {
+            "generation": 12,
+            "best_fitness": 88,
+            "mean_fitness": 78.94,
+            "evaluations": 650
+          },
+          {
+            "generation": 13,
+            "best_fitness": 88,
+            "mean_fitness": 78.86,
+            "evaluations": 700
+          },
+          {
+            "generation": 14,
+            "best_fitness": 92,
+            "mean_fitness": 78.56,
+            "evaluations": 750
+          },
+          {
+            "generation": 15,
+            "best_fitness": 92,
+            "mean_fitness": 79.02,
+            "evaluations": 800
+          },
+          {
+            "generation": 16,
+            "best_fitness": 92,
+            "mean_fitness": 80.3,
+            "evaluations": 850
+          },
+          {
+            "generation": 17,
+            "best_fitness": 92,
+            "mean_fitness": 79.98,
+            "evaluations": 900
+          },
+          {
+            "generation": 18,
+            "best_fitness": 92,
+            "mean_fitness": 79.96,
+            "evaluations": 950
+          },
+          {
+            "generation": 19,
+            "best_fitness": 92,
+            "mean_fitness": 79.96,
+            "evaluations": 1000
+          },
+          {
+            "generation": 20,
+            "best_fitness": 92,
+            "mean_fitness": 82.6,
+            "evaluations": 1050
+          },
+          {
+            "generation": 21,
+            "best_fitness": 92,
+            "mean_fitness": 82.78,
+            "evaluations": 1100
+          },
+          {
+            "generation": 22,
+            "best_fitness": 93,
+            "mean_fitness": 81.62,
+            "evaluations": 1150
+          },
+          {
+            "generation": 23,
+            "best_fitness": 93,
+            "mean_fitness": 82.94,
+            "evaluations": 1200
+          },
+          {
+            "generation": 24,
+            "best_fitness": 93,
+            "mean_fitness": 81.76,
+            "evaluations": 1250
+          },
+          {
+            "generation": 25,
+            "best_fitness": 93,
+            "mean_fitness": 80.84,
+            "evaluations": 1300
+          },
+          {
+            "generation": 26,
+            "best_fitness": 93,
+            "mean_fitness": 82.82,
+            "evaluations": 1350
+          },
+          {
+            "generation": 27,
+            "best_fitness": 93,
+            "mean_fitness": 83.34,
+            "evaluations": 1400
+          },
+          {
+            "generation": 28,
+            "best_fitness": 93,
+            "mean_fitness": 82.76,
+            "evaluations": 1450
+          },
+          {
+            "generation": 29,
+            "best_fitness": 93,
+            "mean_fitness": 82.98,
+            "evaluations": 1500
+          },
+          {
+            "generation": 30,
+            "best_fitness": 93,
+            "mean_fitness": 81.46,
+            "evaluations": 1550
+          },
+          {
+            "generation": 31,
+            "best_fitness": 93,
+            "mean_fitness": 83.96,
+            "evaluations": 1600
+          },
+          {
+            "generation": 32,
+            "best_fitness": 94,
+            "mean_fitness": 82.88,
+            "evaluations": 1650
+          },
+          {
+            "generation": 33,
+            "best_fitness": 95,
+            "mean_fitness": 82.84,
+            "evaluations": 1700
+          },
+          {
+            "generation": 34,
+            "best_fitness": 95,
+            "mean_fitness": 83.52,
+            "evaluations": 1750
+          },
+          {
+            "generation": 35,
+            "best_fitness": 95,
+            "mean_fitness": 83.3,
+            "evaluations": 1800
+          },
+          {
+            "generation": 36,
+            "best_fitness": 95,
+            "mean_fitness": 80.44,
+            "evaluations": 1850
+          },
+          {
+            "generation": 37,
+            "best_fitness": 95,
+            "mean_fitness": 82.68,
+            "evaluations": 1900
+          },
+          {
+            "generation": 38,
+            "best_fitness": 95,
+            "mean_fitness": 82.74,
+            "evaluations": 1950
+          },
+          {
+            "generation": 39,
+            "best_fitness": 95,
+            "mean_fitness": 84.22,
+            "evaluations": 2000
+          },
+          {
+            "generation": 40,
+            "best_fitness": 95,
+            "mean_fitness": 84.12,
+            "evaluations": 2050
+          },
+          {
+            "generation": 41,
+            "best_fitness": 95,
+            "mean_fitness": 85.52,
+            "evaluations": 2100
+          },
+          {
+            "generation": 42,
+            "best_fitness": 95,
+            "mean_fitness": 85.7,
+            "evaluations": 2150
+          },
+          {
+            "generation": 43,
+            "best_fitness": 95,
+            "mean_fitness": 86.16,
+            "evaluations": 2200
+          },
+          {
+            "generation": 44,
+            "best_fitness": 95,
+            "mean_fitness": 84.38,
+            "evaluations": 2250
+          },
+          {
+            "generation": 45,
+            "best_fitness": 95,
+            "mean_fitness": 85.18,
+            "evaluations": 2300
+          },
+          {
+            "generation": 46,
+            "best_fitness": 96,
+            "mean_fitness": 84.84,
+            "evaluations": 2350
+          },
+          {
+            "generation": 47,
+            "best_fitness": 96,
+            "mean_fitness": 85.0,
+            "evaluations": 2400
+          },
+          {
+            "generation": 48,
+            "best_fitness": 96,
+            "mean_fitness": 82.3,
+            "evaluations": 2450
+          },
+          {
+            "generation": 49,
+            "best_fitness": 96,
+            "mean_fitness": 84.26,
+            "evaluations": 2500
+          },
+          {
+            "generation": 50,
+            "best_fitness": 96,
+            "mean_fitness": 85.38,
+            "evaluations": 2550
+          },
+          {
+            "generation": 51,
+            "best_fitness": 96,
+            "mean_fitness": 86.34,
+            "evaluations": 2600
+          },
+          {
+            "generation": 52,
+            "best_fitness": 96,
+            "mean_fitness": 85.66,
+            "evaluations": 2650
+          },
+          {
+            "generation": 53,
+            "best_fitness": 96,
+            "mean_fitness": 85.7,
+            "evaluations": 2700
+          },
+          {
+            "generation": 54,
+            "best_fitness": 96,
+            "mean_fitness": 84.76,
+            "evaluations": 2750
+          },
+          {
+            "generation": 55,
+            "best_fitness": 96,
+            "mean_fitness": 85.7,
+            "evaluations": 2800
+          },
+          {
+            "generation": 56,
+            "best_fitness": 96,
+            "mean_fitness": 84.58,
+            "evaluations": 2850
+          },
+          {
+            "generation": 57,
+            "best_fitness": 96,
+            "mean_fitness": 82.42,
+            "evaluations": 2900
+          },
+          {
+            "generation": 58,
+            "best_fitness": 96,
+            "mean_fitness": 81.74,
+            "evaluations": 2950
+          },
+          {
+            "generation": 59,
+            "best_fitness": 96,
+            "mean_fitness": 82.36,
+            "evaluations": 3000
+          },
+          {
+            "generation": 60,
+            "best_fitness": 96,
+            "mean_fitness": 86.56,
+            "evaluations": 3050
+          },
+          {
+            "generation": 61,
+            "best_fitness": 96,
+            "mean_fitness": 87.2,
+            "evaluations": 3100
+          },
+          {
+            "generation": 62,
+            "best_fitness": 96,
+            "mean_fitness": 86.56,
+            "evaluations": 3150
+          },
+          {
+            "generation": 63,
+            "best_fitness": 96,
+            "mean_fitness": 85.48,
+            "evaluations": 3200
+          },
+          {
+            "generation": 64,
+            "best_fitness": 96,
+            "mean_fitness": 86.7,
+            "evaluations": 3250
+          },
+          {
+            "generation": 65,
+            "best_fitness": 96,
+            "mean_fitness": 87.62,
+            "evaluations": 3300
+          },
+          {
+            "generation": 66,
+            "best_fitness": 96,
+            "mean_fitness": 83.86,
+            "evaluations": 3350
+          },
+          {
+            "generation": 67,
+            "best_fitness": 96,
+            "mean_fitness": 85.08,
+            "evaluations": 3400
+          },
+          {
+            "generation": 68,
+            "best_fitness": 96,
+            "mean_fitness": 86.78,
+            "evaluations": 3450
+          },
+          {
+            "generation": 69,
+            "best_fitness": 96,
+            "mean_fitness": 84.48,
+            "evaluations": 3500
+          },
+          {
+            "generation": 70,
+            "best_fitness": 96,
+            "mean_fitness": 84.64,
+            "evaluations": 3550
+          },
+          {
+            "generation": 71,
+            "best_fitness": 96,
+            "mean_fitness": 84.2,
+            "evaluations": 3600
+          },
+          {
+            "generation": 72,
+            "best_fitness": 96,
+            "mean_fitness": 83.66,
+            "evaluations": 3650
+          },
+          {
+            "generation": 73,
+            "best_fitness": 96,
+            "mean_fitness": 84.42,
+            "evaluations": 3700
+          },
+          {
+            "generation": 74,
+            "best_fitness": 96,
+            "mean_fitness": 85.44,
+            "evaluations": 3750
+          },
+          {
+            "generation": 75,
+            "best_fitness": 96,
+            "mean_fitness": 87.26,
+            "evaluations": 3800
+          },
+          {
+            "generation": 76,
+            "best_fitness": 96,
+            "mean_fitness": 84.88,
+            "evaluations": 3850
+          },
+          {
+            "generation": 77,
+            "best_fitness": 96,
+            "mean_fitness": 84.56,
+            "evaluations": 3900
+          },
+          {
+            "generation": 78,
+            "best_fitness": 96,
+            "mean_fitness": 84.86,
+            "evaluations": 3950
+          },
+          {
+            "generation": 79,
+            "best_fitness": 96,
+            "mean_fitness": 84.88,
+            "evaluations": 4000
+          },
+          {
+            "generation": 80,
+            "best_fitness": 96,
+            "mean_fitness": 83.98,
+            "evaluations": 4050
+          },
+          {
+            "generation": 81,
+            "best_fitness": 96,
+            "mean_fitness": 83.38,
+            "evaluations": 4100
+          },
+          {
+            "generation": 82,
+            "best_fitness": 96,
+            "mean_fitness": 82.74,
+            "evaluations": 4150
+          },
+          {
+            "generation": 83,
+            "best_fitness": 96,
+            "mean_fitness": 85.38,
+            "evaluations": 4200
+          },
+          {
+            "generation": 84,
+            "best_fitness": 96,
+            "mean_fitness": 84.56,
+            "evaluations": 4250
+          },
+          {
+            "generation": 85,
+            "best_fitness": 96,
+            "mean_fitness": 84.18,
+            "evaluations": 4300
+          },
+          {
+            "generation": 86,
+            "best_fitness": 96,
+            "mean_fitness": 85.46,
+            "evaluations": 4350
+          },
+          {
+            "generation": 87,
+            "best_fitness": 96,
+            "mean_fitness": 84.7,
+            "evaluations": 4400
+          },
+          {
+            "generation": 88,
+            "best_fitness": 96,
+            "mean_fitness": 83.54,
+            "evaluations": 4450
+          },
+          {
+            "generation": 89,
+            "best_fitness": 96,
+            "mean_fitness": 83.48,
+            "evaluations": 4500
+          },
+          {
+            "generation": 90,
+            "best_fitness": 96,
+            "mean_fitness": 82.48,
+            "evaluations": 4550
+          },
+          {
+            "generation": 91,
+            "best_fitness": 96,
+            "mean_fitness": 82.98,
+            "evaluations": 4600
+          },
+          {
+            "generation": 92,
+            "best_fitness": 96,
+            "mean_fitness": 82.68,
+            "evaluations": 4650
+          },
+          {
+            "generation": 93,
+            "best_fitness": 96,
+            "mean_fitness": 80.92,
+            "evaluations": 4700
+          },
+          {
+            "generation": 94,
+            "best_fitness": 96,
+            "mean_fitness": 81.22,
+            "evaluations": 4750
+          },
+          {
+            "generation": 95,
+            "best_fitness": 96,
+            "mean_fitness": 82.44,
+            "evaluations": 4800
+          },
+          {
+            "generation": 96,
+            "best_fitness": 96,
+            "mean_fitness": 80.7,
+            "evaluations": 4850
+          },
+          {
+            "generation": 97,
+            "best_fitness": 96,
+            "mean_fitness": 82.3,
+            "evaluations": 4900
+          },
+          {
+            "generation": 98,
+            "best_fitness": 96,
+            "mean_fitness": 84.72,
+            "evaluations": 4950
+          },
+          {
+            "generation": 99,
+            "best_fitness": 96,
+            "mean_fitness": 86.5,
+            "evaluations": 5000
+          },
+          {
+            "generation": 100,
+            "best_fitness": 96,
+            "mean_fitness": 85.72,
+            "evaluations": 5050
+          },
+          {
+            "generation": 101,
+            "best_fitness": 96,
+            "mean_fitness": 84.58,
+            "evaluations": 5100
+          },
+          {
+            "generation": 102,
+            "best_fitness": 96,
+            "mean_fitness": 84.2,
+            "evaluations": 5150
+          },
+          {
+            "generation": 103,
+            "best_fitness": 96,
+            "mean_fitness": 84.82,
+            "evaluations": 5200
+          },
+          {
+            "generation": 104,
+            "best_fitness": 96,
+            "mean_fitness": 85.26,
+            "evaluations": 5250
+          },
+          {
+            "generation": 105,
+            "best_fitness": 96,
+            "mean_fitness": 84.22,
+            "evaluations": 5300
+          },
+          {
+            "generation": 106,
+            "best_fitness": 96,
+            "mean_fitness": 84.86,
+            "evaluations": 5350
+          },
+          {
+            "generation": 107,
+            "best_fitness": 96,
+            "mean_fitness": 84.76,
+            "evaluations": 5400
+          },
+          {
+            "generation": 108,
+            "best_fitness": 96,
+            "mean_fitness": 84.4,
+            "evaluations": 5450
+          },
+          {
+            "generation": 109,
+            "best_fitness": 96,
+            "mean_fitness": 84.74,
+            "evaluations": 5500
+          },
+          {
+            "generation": 110,
+            "best_fitness": 96,
+            "mean_fitness": 84.06,
+            "evaluations": 5550
+          },
+          {
+            "generation": 111,
+            "best_fitness": 96,
+            "mean_fitness": 83.1,
+            "evaluations": 5600
+          },
+          {
+            "generation": 112,
+            "best_fitness": 96,
+            "mean_fitness": 83.36,
+            "evaluations": 5650
+          },
+          {
+            "generation": 113,
+            "best_fitness": 96,
+            "mean_fitness": 85.26,
+            "evaluations": 5700
+          },
+          {
+            "generation": 114,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 5750
+          },
+          {
+            "generation": 115,
+            "best_fitness": 96,
+            "mean_fitness": 84.62,
+            "evaluations": 5800
+          },
+          {
+            "generation": 116,
+            "best_fitness": 96,
+            "mean_fitness": 85.84,
+            "evaluations": 5850
+          },
+          {
+            "generation": 117,
+            "best_fitness": 96,
+            "mean_fitness": 85.74,
+            "evaluations": 5900
+          },
+          {
+            "generation": 118,
+            "best_fitness": 96,
+            "mean_fitness": 85.96,
+            "evaluations": 5950
+          },
+          {
+            "generation": 119,
+            "best_fitness": 96,
+            "mean_fitness": 86.36,
+            "evaluations": 6000
+          },
+          {
+            "generation": 120,
+            "best_fitness": 96,
+            "mean_fitness": 86.12,
+            "evaluations": 6050
+          },
+          {
+            "generation": 121,
+            "best_fitness": 96,
+            "mean_fitness": 86.1,
+            "evaluations": 6100
+          },
+          {
+            "generation": 122,
+            "best_fitness": 96,
+            "mean_fitness": 85.8,
+            "evaluations": 6150
+          },
+          {
+            "generation": 123,
+            "best_fitness": 96,
+            "mean_fitness": 85.28,
+            "evaluations": 6200
+          },
+          {
+            "generation": 124,
+            "best_fitness": 96,
+            "mean_fitness": 86.48,
+            "evaluations": 6250
+          },
+          {
+            "generation": 125,
+            "best_fitness": 96,
+            "mean_fitness": 86.0,
+            "evaluations": 6300
+          },
+          {
+            "generation": 126,
+            "best_fitness": 96,
+            "mean_fitness": 84.2,
+            "evaluations": 6350
+          },
+          {
+            "generation": 127,
+            "best_fitness": 96,
+            "mean_fitness": 84.64,
+            "evaluations": 6400
+          },
+          {
+            "generation": 128,
+            "best_fitness": 96,
+            "mean_fitness": 85.3,
+            "evaluations": 6450
+          },
+          {
+            "generation": 129,
+            "best_fitness": 96,
+            "mean_fitness": 84.2,
+            "evaluations": 6500
+          },
+          {
+            "generation": 130,
+            "best_fitness": 96,
+            "mean_fitness": 86.08,
+            "evaluations": 6550
+          },
+          {
+            "generation": 131,
+            "best_fitness": 96,
+            "mean_fitness": 84.4,
+            "evaluations": 6600
+          },
+          {
+            "generation": 132,
+            "best_fitness": 96,
+            "mean_fitness": 84.5,
+            "evaluations": 6650
+          },
+          {
+            "generation": 133,
+            "best_fitness": 96,
+            "mean_fitness": 86.7,
+            "evaluations": 6700
+          },
+          {
+            "generation": 134,
+            "best_fitness": 96,
+            "mean_fitness": 85.94,
+            "evaluations": 6750
+          },
+          {
+            "generation": 135,
+            "best_fitness": 96,
+            "mean_fitness": 85.8,
+            "evaluations": 6800
+          },
+          {
+            "generation": 136,
+            "best_fitness": 96,
+            "mean_fitness": 84.52,
+            "evaluations": 6850
+          },
+          {
+            "generation": 137,
+            "best_fitness": 96,
+            "mean_fitness": 87.26,
+            "evaluations": 6900
+          },
+          {
+            "generation": 138,
+            "best_fitness": 96,
+            "mean_fitness": 88.76,
+            "evaluations": 6950
+          },
+          {
+            "generation": 139,
+            "best_fitness": 96,
+            "mean_fitness": 88.4,
+            "evaluations": 7000
+          },
+          {
+            "generation": 140,
+            "best_fitness": 96,
+            "mean_fitness": 88.08,
+            "evaluations": 7050
+          },
+          {
+            "generation": 141,
+            "best_fitness": 96,
+            "mean_fitness": 87.94,
+            "evaluations": 7100
+          },
+          {
+            "generation": 142,
+            "best_fitness": 96,
+            "mean_fitness": 86.56,
+            "evaluations": 7150
+          },
+          {
+            "generation": 143,
+            "best_fitness": 96,
+            "mean_fitness": 85.18,
+            "evaluations": 7200
+          },
+          {
+            "generation": 144,
+            "best_fitness": 96,
+            "mean_fitness": 85.44,
+            "evaluations": 7250
+          },
+          {
+            "generation": 145,
+            "best_fitness": 96,
+            "mean_fitness": 85.3,
+            "evaluations": 7300
+          },
+          {
+            "generation": 146,
+            "best_fitness": 96,
+            "mean_fitness": 84.64,
+            "evaluations": 7350
+          },
+          {
+            "generation": 147,
+            "best_fitness": 96,
+            "mean_fitness": 83.42,
+            "evaluations": 7400
+          },
+          {
+            "generation": 148,
+            "best_fitness": 96,
+            "mean_fitness": 85.54,
+            "evaluations": 7450
+          },
+          {
+            "generation": 149,
+            "best_fitness": 96,
+            "mean_fitness": 86.6,
+            "evaluations": 7500
+          },
+          {
+            "generation": 150,
+            "best_fitness": 96,
+            "mean_fitness": 85.14,
+            "evaluations": 7550
+          },
+          {
+            "generation": 151,
+            "best_fitness": 96,
+            "mean_fitness": 85.64,
+            "evaluations": 7600
+          },
+          {
+            "generation": 152,
+            "best_fitness": 96,
+            "mean_fitness": 86.76,
+            "evaluations": 7650
+          },
+          {
+            "generation": 153,
+            "best_fitness": 96,
+            "mean_fitness": 85.26,
+            "evaluations": 7700
+          },
+          {
+            "generation": 154,
+            "best_fitness": 96,
+            "mean_fitness": 85.82,
+            "evaluations": 7750
+          },
+          {
+            "generation": 155,
+            "best_fitness": 96,
+            "mean_fitness": 85.28,
+            "evaluations": 7800
+          },
+          {
+            "generation": 156,
+            "best_fitness": 96,
+            "mean_fitness": 83.2,
+            "evaluations": 7850
+          },
+          {
+            "generation": 157,
+            "best_fitness": 96,
+            "mean_fitness": 81.96,
+            "evaluations": 7900
+          },
+          {
+            "generation": 158,
+            "best_fitness": 96,
+            "mean_fitness": 84.86,
+            "evaluations": 7950
+          },
+          {
+            "generation": 159,
+            "best_fitness": 96,
+            "mean_fitness": 86.42,
+            "evaluations": 8000
+          },
+          {
+            "generation": 160,
+            "best_fitness": 96,
+            "mean_fitness": 86.16,
+            "evaluations": 8050
+          },
+          {
+            "generation": 161,
+            "best_fitness": 96,
+            "mean_fitness": 84.9,
+            "evaluations": 8100
+          },
+          {
+            "generation": 162,
+            "best_fitness": 96,
+            "mean_fitness": 82.96,
+            "evaluations": 8150
+          },
+          {
+            "generation": 163,
+            "best_fitness": 96,
+            "mean_fitness": 84.8,
+            "evaluations": 8200
+          },
+          {
+            "generation": 164,
+            "best_fitness": 96,
+            "mean_fitness": 84.36,
+            "evaluations": 8250
+          },
+          {
+            "generation": 165,
+            "best_fitness": 96,
+            "mean_fitness": 85.28,
+            "evaluations": 8300
+          },
+          {
+            "generation": 166,
+            "best_fitness": 96,
+            "mean_fitness": 83.66,
+            "evaluations": 8350
+          },
+          {
+            "generation": 167,
+            "best_fitness": 96,
+            "mean_fitness": 84.66,
+            "evaluations": 8400
+          },
+          {
+            "generation": 168,
+            "best_fitness": 96,
+            "mean_fitness": 86.36,
+            "evaluations": 8450
+          },
+          {
+            "generation": 169,
+            "best_fitness": 96,
+            "mean_fitness": 85.04,
+            "evaluations": 8500
+          },
+          {
+            "generation": 170,
+            "best_fitness": 96,
+            "mean_fitness": 83.54,
+            "evaluations": 8550
+          },
+          {
+            "generation": 171,
+            "best_fitness": 96,
+            "mean_fitness": 85.9,
+            "evaluations": 8600
+          },
+          {
+            "generation": 172,
+            "best_fitness": 96,
+            "mean_fitness": 85.42,
+            "evaluations": 8650
+          },
+          {
+            "generation": 173,
+            "best_fitness": 96,
+            "mean_fitness": 86.66,
+            "evaluations": 8700
+          },
+          {
+            "generation": 174,
+            "best_fitness": 96,
+            "mean_fitness": 86.38,
+            "evaluations": 8750
+          },
+          {
+            "generation": 175,
+            "best_fitness": 96,
+            "mean_fitness": 83.4,
+            "evaluations": 8800
+          },
+          {
+            "generation": 176,
+            "best_fitness": 96,
+            "mean_fitness": 85.24,
+            "evaluations": 8850
+          },
+          {
+            "generation": 177,
+            "best_fitness": 96,
+            "mean_fitness": 85.64,
+            "evaluations": 8900
+          },
+          {
+            "generation": 178,
+            "best_fitness": 96,
+            "mean_fitness": 85.24,
+            "evaluations": 8950
+          },
+          {
+            "generation": 179,
+            "best_fitness": 96,
+            "mean_fitness": 86.06,
+            "evaluations": 9000
+          },
+          {
+            "generation": 180,
+            "best_fitness": 96,
+            "mean_fitness": 84.18,
+            "evaluations": 9050
+          },
+          {
+            "generation": 181,
+            "best_fitness": 96,
+            "mean_fitness": 84.48,
+            "evaluations": 9100
+          },
+          {
+            "generation": 182,
+            "best_fitness": 96,
+            "mean_fitness": 83.66,
+            "evaluations": 9150
+          },
+          {
+            "generation": 183,
+            "best_fitness": 96,
+            "mean_fitness": 82.78,
+            "evaluations": 9200
+          },
+          {
+            "generation": 184,
+            "best_fitness": 96,
+            "mean_fitness": 82.7,
+            "evaluations": 9250
+          },
+          {
+            "generation": 185,
+            "best_fitness": 96,
+            "mean_fitness": 84.68,
+            "evaluations": 9300
+          },
+          {
+            "generation": 186,
+            "best_fitness": 96,
+            "mean_fitness": 83.9,
+            "evaluations": 9350
+          },
+          {
+            "generation": 187,
+            "best_fitness": 96,
+            "mean_fitness": 84.36,
+            "evaluations": 9400
+          },
+          {
+            "generation": 188,
+            "best_fitness": 96,
+            "mean_fitness": 84.06,
+            "evaluations": 9450
+          },
+          {
+            "generation": 189,
+            "best_fitness": 96,
+            "mean_fitness": 85.12,
+            "evaluations": 9500
+          },
+          {
+            "generation": 190,
+            "best_fitness": 96,
+            "mean_fitness": 84.3,
+            "evaluations": 9550
+          },
+          {
+            "generation": 191,
+            "best_fitness": 96,
+            "mean_fitness": 84.68,
+            "evaluations": 9600
+          },
+          {
+            "generation": 192,
+            "best_fitness": 96,
+            "mean_fitness": 85.36,
+            "evaluations": 9650
+          },
+          {
+            "generation": 193,
+            "best_fitness": 96,
+            "mean_fitness": 85.1,
+            "evaluations": 9700
+          },
+          {
+            "generation": 194,
+            "best_fitness": 96,
+            "mean_fitness": 84.54,
+            "evaluations": 9750
+          },
+          {
+            "generation": 195,
+            "best_fitness": 96,
+            "mean_fitness": 84.46,
+            "evaluations": 9800
+          },
+          {
+            "generation": 196,
+            "best_fitness": 96,
+            "mean_fitness": 83.1,
+            "evaluations": 9850
+          },
+          {
+            "generation": 197,
+            "best_fitness": 96,
+            "mean_fitness": 84.16,
+            "evaluations": 9900
+          },
+          {
+            "generation": 198,
+            "best_fitness": 96,
+            "mean_fitness": 84.3,
+            "evaluations": 9950
+          },
+          {
+            "generation": 199,
+            "best_fitness": 96,
+            "mean_fitness": 85.38,
+            "evaluations": 10000
+          },
+          {
+            "generation": 200,
+            "best_fitness": 96,
+            "mean_fitness": 84.84,
+            "evaluations": 10050
+          },
+          {
+            "generation": 201,
+            "best_fitness": 96,
+            "mean_fitness": 84.78,
+            "evaluations": 10100
+          },
+          {
+            "generation": 202,
+            "best_fitness": 96,
+            "mean_fitness": 84.08,
+            "evaluations": 10150
+          },
+          {
+            "generation": 203,
+            "best_fitness": 96,
+            "mean_fitness": 85.44,
+            "evaluations": 10200
+          },
+          {
+            "generation": 204,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 10250
+          },
+          {
+            "generation": 205,
+            "best_fitness": 96,
+            "mean_fitness": 84.26,
+            "evaluations": 10300
+          },
+          {
+            "generation": 206,
+            "best_fitness": 96,
+            "mean_fitness": 82.7,
+            "evaluations": 10350
+          },
+          {
+            "generation": 207,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 10400
+          },
+          {
+            "generation": 208,
+            "best_fitness": 96,
+            "mean_fitness": 84.62,
+            "evaluations": 10450
+          },
+          {
+            "generation": 209,
+            "best_fitness": 96,
+            "mean_fitness": 84.44,
+            "evaluations": 10500
+          },
+          {
+            "generation": 210,
+            "best_fitness": 96,
+            "mean_fitness": 82.88,
+            "evaluations": 10550
+          },
+          {
+            "generation": 211,
+            "best_fitness": 96,
+            "mean_fitness": 85.44,
+            "evaluations": 10600
+          },
+          {
+            "generation": 212,
+            "best_fitness": 96,
+            "mean_fitness": 84.42,
+            "evaluations": 10650
+          },
+          {
+            "generation": 213,
+            "best_fitness": 96,
+            "mean_fitness": 85.84,
+            "evaluations": 10700
+          },
+          {
+            "generation": 214,
+            "best_fitness": 96,
+            "mean_fitness": 84.14,
+            "evaluations": 10750
+          },
+          {
+            "generation": 215,
+            "best_fitness": 96,
+            "mean_fitness": 84.18,
+            "evaluations": 10800
+          },
+          {
+            "generation": 216,
+            "best_fitness": 96,
+            "mean_fitness": 84.24,
+            "evaluations": 10850
+          },
+          {
+            "generation": 217,
+            "best_fitness": 96,
+            "mean_fitness": 85.94,
+            "evaluations": 10900
+          },
+          {
+            "generation": 218,
+            "best_fitness": 96,
+            "mean_fitness": 85.26,
+            "evaluations": 10950
+          },
+          {
+            "generation": 219,
+            "best_fitness": 96,
+            "mean_fitness": 86.6,
+            "evaluations": 11000
+          },
+          {
+            "generation": 220,
+            "best_fitness": 96,
+            "mean_fitness": 87.58,
+            "evaluations": 11050
+          },
+          {
+            "generation": 221,
+            "best_fitness": 96,
+            "mean_fitness": 85.1,
+            "evaluations": 11100
+          },
+          {
+            "generation": 222,
+            "best_fitness": 96,
+            "mean_fitness": 85.82,
+            "evaluations": 11150
+          },
+          {
+            "generation": 223,
+            "best_fitness": 96,
+            "mean_fitness": 83.6,
+            "evaluations": 11200
+          },
+          {
+            "generation": 224,
+            "best_fitness": 96,
+            "mean_fitness": 83.58,
+            "evaluations": 11250
+          },
+          {
+            "generation": 225,
+            "best_fitness": 96,
+            "mean_fitness": 85.36,
+            "evaluations": 11300
+          },
+          {
+            "generation": 226,
+            "best_fitness": 96,
+            "mean_fitness": 84.64,
+            "evaluations": 11350
+          },
+          {
+            "generation": 227,
+            "best_fitness": 96,
+            "mean_fitness": 86.38,
+            "evaluations": 11400
+          },
+          {
+            "generation": 228,
+            "best_fitness": 96,
+            "mean_fitness": 83.78,
+            "evaluations": 11450
+          },
+          {
+            "generation": 229,
+            "best_fitness": 96,
+            "mean_fitness": 84.48,
+            "evaluations": 11500
+          },
+          {
+            "generation": 230,
+            "best_fitness": 96,
+            "mean_fitness": 85.32,
+            "evaluations": 11550
+          },
+          {
+            "generation": 231,
+            "best_fitness": 96,
+            "mean_fitness": 85.14,
+            "evaluations": 11600
+          },
+          {
+            "generation": 232,
+            "best_fitness": 96,
+            "mean_fitness": 83.84,
+            "evaluations": 11650
+          },
+          {
+            "generation": 233,
+            "best_fitness": 96,
+            "mean_fitness": 85.32,
+            "evaluations": 11700
+          },
+          {
+            "generation": 234,
+            "best_fitness": 96,
+            "mean_fitness": 83.46,
+            "evaluations": 11750
+          },
+          {
+            "generation": 235,
+            "best_fitness": 96,
+            "mean_fitness": 86.34,
+            "evaluations": 11800
+          },
+          {
+            "generation": 236,
+            "best_fitness": 96,
+            "mean_fitness": 87.08,
+            "evaluations": 11850
+          },
+          {
+            "generation": 237,
+            "best_fitness": 96,
+            "mean_fitness": 87.02,
+            "evaluations": 11900
+          },
+          {
+            "generation": 238,
+            "best_fitness": 96,
+            "mean_fitness": 85.48,
+            "evaluations": 11950
+          },
+          {
+            "generation": 239,
+            "best_fitness": 96,
+            "mean_fitness": 83.58,
+            "evaluations": 12000
+          },
+          {
+            "generation": 240,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 12050
+          },
+          {
+            "generation": 241,
+            "best_fitness": 96,
+            "mean_fitness": 84.12,
+            "evaluations": 12100
+          },
+          {
+            "generation": 242,
+            "best_fitness": 96,
+            "mean_fitness": 86.62,
+            "evaluations": 12150
+          },
+          {
+            "generation": 243,
+            "best_fitness": 96,
+            "mean_fitness": 84.78,
+            "evaluations": 12200
+          },
+          {
+            "generation": 244,
+            "best_fitness": 96,
+            "mean_fitness": 86.4,
+            "evaluations": 12250
+          },
+          {
+            "generation": 245,
+            "best_fitness": 96,
+            "mean_fitness": 83.62,
+            "evaluations": 12300
+          },
+          {
+            "generation": 246,
+            "best_fitness": 96,
+            "mean_fitness": 83.26,
+            "evaluations": 12350
+          },
+          {
+            "generation": 247,
+            "best_fitness": 96,
+            "mean_fitness": 84.88,
+            "evaluations": 12400
+          },
+          {
+            "generation": 248,
+            "best_fitness": 96,
+            "mean_fitness": 84.38,
+            "evaluations": 12450
+          },
+          {
+            "generation": 249,
+            "best_fitness": 96,
+            "mean_fitness": 83.98,
+            "evaluations": 12500
+          },
+          {
+            "generation": 250,
+            "best_fitness": 96,
+            "mean_fitness": 81.94,
+            "evaluations": 12550
+          },
+          {
+            "generation": 251,
+            "best_fitness": 96,
+            "mean_fitness": 83.8,
+            "evaluations": 12600
+          },
+          {
+            "generation": 252,
+            "best_fitness": 96,
+            "mean_fitness": 84.76,
+            "evaluations": 12650
+          },
+          {
+            "generation": 253,
+            "best_fitness": 96,
+            "mean_fitness": 84.1,
+            "evaluations": 12700
+          },
+          {
+            "generation": 254,
+            "best_fitness": 96,
+            "mean_fitness": 84.7,
+            "evaluations": 12750
+          },
+          {
+            "generation": 255,
+            "best_fitness": 96,
+            "mean_fitness": 84.94,
+            "evaluations": 12800
+          },
+          {
+            "generation": 256,
+            "best_fitness": 96,
+            "mean_fitness": 83.06,
+            "evaluations": 12850
+          },
+          {
+            "generation": 257,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 12900
+          },
+          {
+            "generation": 258,
+            "best_fitness": 96,
+            "mean_fitness": 83.84,
+            "evaluations": 12950
+          },
+          {
+            "generation": 259,
+            "best_fitness": 96,
+            "mean_fitness": 83.38,
+            "evaluations": 13000
+          },
+          {
+            "generation": 260,
+            "best_fitness": 96,
+            "mean_fitness": 84.22,
+            "evaluations": 13050
+          },
+          {
+            "generation": 261,
+            "best_fitness": 96,
+            "mean_fitness": 83.16,
+            "evaluations": 13100
+          },
+          {
+            "generation": 262,
+            "best_fitness": 96,
+            "mean_fitness": 83.62,
+            "evaluations": 13150
+          },
+          {
+            "generation": 263,
+            "best_fitness": 96,
+            "mean_fitness": 83.08,
+            "evaluations": 13200
+          },
+          {
+            "generation": 264,
+            "best_fitness": 96,
+            "mean_fitness": 82.98,
+            "evaluations": 13250
+          },
+          {
+            "generation": 265,
+            "best_fitness": 96,
+            "mean_fitness": 83.16,
+            "evaluations": 13300
+          },
+          {
+            "generation": 266,
+            "best_fitness": 96,
+            "mean_fitness": 82.48,
+            "evaluations": 13350
+          },
+          {
+            "generation": 267,
+            "best_fitness": 96,
+            "mean_fitness": 85.18,
+            "evaluations": 13400
+          },
+          {
+            "generation": 268,
+            "best_fitness": 96,
+            "mean_fitness": 85.48,
+            "evaluations": 13450
+          },
+          {
+            "generation": 269,
+            "best_fitness": 96,
+            "mean_fitness": 84.18,
+            "evaluations": 13500
+          },
+          {
+            "generation": 270,
+            "best_fitness": 96,
+            "mean_fitness": 85.2,
+            "evaluations": 13550
+          },
+          {
+            "generation": 271,
+            "best_fitness": 96,
+            "mean_fitness": 85.1,
+            "evaluations": 13600
+          },
+          {
+            "generation": 272,
+            "best_fitness": 96,
+            "mean_fitness": 84.74,
+            "evaluations": 13650
+          },
+          {
+            "generation": 273,
+            "best_fitness": 96,
+            "mean_fitness": 85.8,
+            "evaluations": 13700
+          },
+          {
+            "generation": 274,
+            "best_fitness": 96,
+            "mean_fitness": 84.86,
+            "evaluations": 13750
+          },
+          {
+            "generation": 275,
+            "best_fitness": 96,
+            "mean_fitness": 83.6,
+            "evaluations": 13800
+          },
+          {
+            "generation": 276,
+            "best_fitness": 96,
+            "mean_fitness": 84.14,
+            "evaluations": 13850
+          },
+          {
+            "generation": 277,
+            "best_fitness": 96,
+            "mean_fitness": 83.92,
+            "evaluations": 13900
+          },
+          {
+            "generation": 278,
+            "best_fitness": 96,
+            "mean_fitness": 83.68,
+            "evaluations": 13950
+          },
+          {
+            "generation": 279,
+            "best_fitness": 96,
+            "mean_fitness": 83.58,
+            "evaluations": 14000
+          },
+          {
+            "generation": 280,
+            "best_fitness": 96,
+            "mean_fitness": 81.78,
+            "evaluations": 14050
+          },
+          {
+            "generation": 281,
+            "best_fitness": 96,
+            "mean_fitness": 82.5,
+            "evaluations": 14100
+          },
+          {
+            "generation": 282,
+            "best_fitness": 96,
+            "mean_fitness": 83.68,
+            "evaluations": 14150
+          },
+          {
+            "generation": 283,
+            "best_fitness": 96,
+            "mean_fitness": 82.32,
+            "evaluations": 14200
+          },
+          {
+            "generation": 284,
+            "best_fitness": 96,
+            "mean_fitness": 84.74,
+            "evaluations": 14250
+          },
+          {
+            "generation": 285,
+            "best_fitness": 96,
+            "mean_fitness": 85.54,
+            "evaluations": 14300
+          },
+          {
+            "generation": 286,
+            "best_fitness": 96,
+            "mean_fitness": 86.96,
+            "evaluations": 14350
+          },
+          {
+            "generation": 287,
+            "best_fitness": 96,
+            "mean_fitness": 86.66,
+            "evaluations": 14400
+          },
+          {
+            "generation": 288,
+            "best_fitness": 96,
+            "mean_fitness": 86.22,
+            "evaluations": 14450
+          },
+          {
+            "generation": 289,
+            "best_fitness": 96,
+            "mean_fitness": 85.0,
+            "evaluations": 14500
+          },
+          {
+            "generation": 290,
+            "best_fitness": 96,
+            "mean_fitness": 85.64,
+            "evaluations": 14550
+          },
+          {
+            "generation": 291,
+            "best_fitness": 96,
+            "mean_fitness": 83.88,
+            "evaluations": 14600
+          },
+          {
+            "generation": 292,
+            "best_fitness": 96,
+            "mean_fitness": 83.76,
+            "evaluations": 14650
+          },
+          {
+            "generation": 293,
+            "best_fitness": 96,
+            "mean_fitness": 84.04,
+            "evaluations": 14700
+          },
+          {
+            "generation": 294,
+            "best_fitness": 96,
+            "mean_fitness": 82.22,
+            "evaluations": 14750
+          },
+          {
+            "generation": 295,
+            "best_fitness": 96,
+            "mean_fitness": 83.2,
+            "evaluations": 14800
+          },
+          {
+            "generation": 296,
+            "best_fitness": 96,
+            "mean_fitness": 83.92,
+            "evaluations": 14850
+          },
+          {
+            "generation": 297,
+            "best_fitness": 96,
+            "mean_fitness": 84.5,
+            "evaluations": 14900
+          },
+          {
+            "generation": 298,
+            "best_fitness": 96,
+            "mean_fitness": 84.78,
+            "evaluations": 14950
+          },
+          {
+            "generation": 299,
+            "best_fitness": 96,
+            "mean_fitness": 82.62,
+            "evaluations": 15000
+          },
+          {
+            "generation": 300,
+            "best_fitness": 96,
+            "mean_fitness": 84.62,
+            "evaluations": 15050
+          }
+        ],
+        "repair_method": "uniform_random_cardinality"
+      }
+    }
+  ],
+  "random": {
+    "method": "random",
+    "coverage": {
+      "selected_site_ids": [
+        "S001",
+        "S017",
+        "S019",
+        "S025",
+        "S030",
+        "S051",
+        "S056",
+        "S060"
+      ],
+      "covered_target_ids": [
+        "T001",
+        "T003",
+        "T004",
+        "T005",
+        "T008",
+        "T009",
+        "T010",
+        "T011",
+        "T014",
+        "T015",
+        "T016",
+        "T017",
+        "T018",
+        "T021",
+        "T022",
+        "T023",
+        "T024",
+        "T025",
+        "T028",
+        "T029",
+        "T030",
+        "T031",
+        "T032",
+        "T037",
+        "T038",
+        "T039",
+        "T040",
+        "T041",
+        "T042",
+        "T043",
+        "T044",
+        "T047",
+        "T048",
+        "T049",
+        "T051",
+        "T053",
+        "T054",
+        "T055",
+        "T056",
+        "T057",
+        "T058",
+        "T060",
+        "T061",
+        "T062",
+        "T065",
+        "T066",
+        "T068",
+        "T069",
+        "T070",
+        "T071",
+        "T072",
+        "T073",
+        "T074",
+        "T075",
+        "T076",
+        "T078",
+        "T079",
+        "T082",
+        "T083",
+        "T084",
+        "T085",
+        "T086",
+        "T087",
+        "T088",
+        "T089",
+        "T090",
+        "T097",
+        "T098",
+        "T099",
+        "T100",
+        "T101",
+        "T102",
+        "T103",
+        "T104"
+      ],
+      "uncovered_target_ids": [
+        "T002",
+        "T006",
+        "T007",
+        "T012",
+        "T013",
+        "T019",
+        "T020",
+        "T026",
+        "T027",
+        "T033",
+        "T034",
+        "T035",
+        "T036",
+        "T045",
+        "T046",
+        "T050",
+        "T052",
+        "T059",
+        "T063",
+        "T064",
+        "T067",
+        "T077",
+        "T080",
+        "T081",
+        "T091",
+        "T092",
+        "T093",
+        "T094",
+        "T095",
+        "T096",
+        "T105",
+        "T106",
+        "T107",
+        "T108",
+        "T109",
+        "T110",
+        "T111",
+        "T112",
+        "T113",
+        "T114",
+        "T115",
+        "T116",
+        "T117",
+        "T118",
+        "T119",
+        "T120",
+        "T121",
+        "T122",
+        "T123",
+        "T124",
+        "T125",
+        "T126",
+        "T127",
+        "T128",
+        "T129"
+      ],
+      "covered_count": 74,
+      "total_targets": 129,
+      "coverage_percentage": 57.36434108527132,
+      "fitness": 74
+    },
+    "chromosome": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "evaluations": 50,
+    "elapsed_seconds": 0.0015688000003137859,
+    "seed": 42,
+    "config": null,
+    "history": [],
+    "repair_method": null
+  },
+  "greedy": {
+    "method": "greedy_marginal",
+    "coverage": {
+      "selected_site_ids": [
+        "S004",
+        "S023",
+        "S030",
+        "S034",
+        "S037",
+        "S039",
+        "S043",
+        "S056"
+      ],
+      "covered_target_ids": [
+        "T003",
+        "T004",
+        "T005",
+        "T007",
+        "T008",
+        "T009",
+        "T010",
+        "T015",
+        "T016",
+        "T017",
+        "T021",
+        "T022",
+        "T023",
+        "T024",
+        "T025",
+        "T028",
+        "T029",
+        "T030",
+        "T031",
+        "T036",
+        "T037",
+        "T038",
+        "T039",
+        "T041",
+        "T042",
+        "T043",
+        "T044",
+        "T047",
+        "T048",
+        "T049",
+        "T052",
+        "T053",
+        "T054",
+        "T055",
+        "T056",
+        "T057",
+        "T058",
+        "T060",
+        "T061",
+        "T062",
+        "T063",
+        "T067",
+        "T068",
+        "T069",
+        "T070",
+        "T071",
+        "T072",
+        "T073",
+        "T074",
+        "T075",
+        "T076",
+        "T077",
+        "T078",
+        "T079",
+        "T080",
+        "T081",
+        "T083",
+        "T084",
+        "T085",
+        "T086",
+        "T087",
+        "T088",
+        "T089",
+        "T090",
+        "T091",
+        "T093",
+        "T094",
+        "T095",
+        "T097",
+        "T098",
+        "T101",
+        "T102",
+        "T103",
+        "T104",
+        "T105",
+        "T106",
+        "T107",
+        "T108",
+        "T110",
+        "T111",
+        "T112",
+        "T113",
+        "T114",
+        "T115",
+        "T116",
+        "T117",
+        "T118",
+        "T119",
+        "T120",
+        "T121",
+        "T123",
+        "T124",
+        "T125",
+        "T126",
+        "T127",
+        "T128"
+      ],
+      "uncovered_target_ids": [
+        "T001",
+        "T002",
+        "T006",
+        "T011",
+        "T012",
+        "T013",
+        "T014",
+        "T018",
+        "T019",
+        "T020",
+        "T026",
+        "T027",
+        "T032",
+        "T033",
+        "T034",
+        "T035",
+        "T040",
+        "T045",
+        "T046",
+        "T050",
+        "T051",
+        "T059",
+        "T064",
+        "T065",
+        "T066",
+        "T082",
+        "T092",
+        "T096",
+        "T099",
+        "T100",
+        "T109",
+        "T122",
+        "T129"
+      ],
+      "covered_count": 96,
+      "total_targets": 129,
+      "coverage_percentage": 74.4186046511628,
+      "fitness": 96
+    },
+    "chromosome": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "evaluations": 452,
+    "elapsed_seconds": 0.0007777999999234453,
+    "seed": null,
+    "config": null,
+    "history": [],
+    "repair_method": null
+  },
+  "exact": null,
+  "interpretation": "Cobertura geométrica de celdas históricas con un radio experimental; no demuestra visibilidad, detección ni incendios evitados."
+}
